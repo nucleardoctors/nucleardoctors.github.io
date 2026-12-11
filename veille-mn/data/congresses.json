@@ -1,4 +1,187 @@
 {
-  "updated": "2026-12-11T14:00:00+01:00",
-  "congresses": []
+ "updated": "2026-12-11T15:30:00+01:00",
+ "congresses": [
+  {
+   "name": "Human Amyloid Imaging (HAI) 2027",
+   "specialty": "neuro",
+   "start": "2027-01-13",
+   "end": "2027-01-15",
+   "city": "",
+   "country": "",
+   "url": "https://www.dementiaresearcher.nihr.ac.uk/event/human-amyloid-imaging-conference/",
+   "verified": false
+  },
+  {
+   "name": "SNMMI Mid-Winter Meeting 2027",
+   "specialty": "general",
+   "start": "2027-02-04",
+   "end": "2027-02-06",
+   "city": "San Francisco",
+   "country": "USA",
+   "url": "https://snmmi.org/Web/Education-and-Meetings/Upcoming-Events.aspx",
+   "verified": true
+  },
+  {
+   "name": "ASCO Genitourinary Cancers Symposium 2027",
+   "specialty": "theranostics",
+   "start": "2027-02-11",
+   "end": "2027-02-13",
+   "city": "San Francisco",
+   "country": "USA",
+   "url": "https://www.urotoday.com/calendar-events/2027-american-society-of-clinical-oncology-genitourinary-asco-gu-cancers-symposium.html",
+   "verified": false
+  },
+  {
+   "name": "ENETS Annual Conference 2027",
+   "specialty": "theranostics",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "city": "Milan",
+   "country": "Italie / Italy",
+   "url": "https://oncodaily.com/event/enets-conference-604045",
+   "verified": false
+  },
+  {
+   "name": "EAU27 – 42nd Annual EAU Congress",
+   "specialty": "theranostics",
+   "start": "2027-03-19",
+   "end": "2027-03-22",
+   "city": "Amsterdam",
+   "country": "Pays-Bas / Netherlands",
+   "url": "https://uroweb.org/education-events/42nd-annual-eau-congress",
+   "verified": true
+  },
+  {
+   "name": "Drei-Länder-Tagung NuklearMedizin 2027 (DGN)",
+   "specialty": "general",
+   "start": "2027-04-07",
+   "end": "2027-04-09",
+   "city": "Leipzig",
+   "country": "Allemagne / Germany",
+   "url": "https://nuklearmedizin.de",
+   "verified": true
+  },
+  {
+   "name": "ISRS 2027 – International Symposium on Radiopharmaceutical Sciences",
+   "specialty": "radiopharmacy",
+   "start": null,
+   "end": null,
+   "city": "Helsinki",
+   "country": "Finlande / Finland",
+   "url": "https://www.srsweb.org/isrs2027",
+   "verified": false,
+   "note": {
+    "fr": "Mai 2027 ; abstracts fermés le 1.12.2026",
+    "en": "May 2027; abstracts closed 1 Dec 2026"
+   }
+  },
+  {
+   "name": "BNMS Annual Spring Meeting 2027",
+   "specialty": "general",
+   "start": "2027-05-17",
+   "end": "2027-05-19",
+   "city": "Belfast",
+   "country": "Royaume-Uni / UK",
+   "url": "https://www.bnms.org.uk",
+   "verified": true
+  },
+  {
+   "name": "SCR'27 – Swiss Congress of Radiology",
+   "specialty": "general",
+   "start": "2027-06-03",
+   "end": "2027-06-05",
+   "city": "Bâle / Basel",
+   "country": "Suisse / Switzerland",
+   "url": "https://congress.sgr-ssr.ch/",
+   "verified": true
+  },
+  {
+   "name": "SNMMI Annual Meeting 2027",
+   "specialty": "general",
+   "start": "2027-06-05",
+   "end": "2027-06-08",
+   "city": "Washington, DC",
+   "country": "USA",
+   "url": "https://snmmi.org/Web/Education-and-Meetings/Upcoming-Events.aspx",
+   "verified": true
+  },
+  {
+   "name": "AAIC 2027 – Alzheimer's Association International Conference",
+   "specialty": "neuro",
+   "start": "2027-07-18",
+   "end": "2027-07-21",
+   "city": "Chicago",
+   "country": "USA",
+   "url": "https://aaic.alz.org/",
+   "verified": true
+  },
+  {
+   "name": "WMIC 2027 – World Molecular Imaging Congress",
+   "specialty": "radiopharmacy",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "city": "Salt Lake City",
+   "country": "USA",
+   "url": "https://www.luminik.io/events/world-molecular-imaging-congress-cd983462c9af/",
+   "verified": false
+  },
+  {
+   "name": "ASNC2027 – Annual Scientific Session",
+   "specialty": "cardio",
+   "start": "2027-09-09",
+   "end": "2027-09-12",
+   "city": "Orlando",
+   "country": "USA",
+   "url": "https://www.asnc.org/education-events/annual-scientific-session/",
+   "verified": true
+  },
+  {
+   "name": "EANM'27 – Annual Congress",
+   "specialty": "general",
+   "start": "2027-10-09",
+   "end": "2027-10-13",
+   "city": "Hambourg / Hamburg",
+   "country": "Allemagne / Germany",
+   "url": "https://eanm.org/congress-scientific-events/eanm27/",
+   "verified": true,
+   "note": {
+    "fr": "Soumission des abstracts ouverte dès le 1.3.2027",
+    "en": "Abstract submission opens 1 Mar 2027"
+   }
+  },
+  {
+   "name": "ESMO Congress 2027",
+   "specialty": "oncology",
+   "start": null,
+   "end": null,
+   "city": "Barcelone / Barcelona",
+   "country": "Espagne / Spain",
+   "url": "https://www.urotoday.com/calendar-events/european-society-for-medical-oncology-esmo-congress-2027.html",
+   "verified": false
+  },
+  {
+   "name": "ANZSNM 57th Annual Scientific Meeting 2027",
+   "specialty": "general",
+   "start": null,
+   "end": null,
+   "city": "",
+   "country": "Australie / Australia",
+   "url": "https://anzsnmconference.com/",
+   "verified": false
+  },
+  {
+   "name": "ICNC 2028 – International Conference on Nuclear Cardiology",
+   "specialty": "cardio",
+   "start": null,
+   "end": null,
+   "city": "",
+   "country": "",
+   "url": "https://eanm.org/congress-scientific-events/icnc/",
+   "verified": false,
+   "note": {
+    "fr": "Printemps 2028, lieu non annoncé",
+    "en": "Spring 2028, venue not announced"
+   }
+  }
+ ]
 }

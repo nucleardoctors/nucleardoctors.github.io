@@ -1,4 +1,897 @@
 {
-  "updated": "2026-12-11T14:00:00+01:00",
-  "items": []
+ "updated": "2026-12-11T15:30:00+01:00",
+ "items": [
+  {
+   "id": "pm-43132521",
+   "date": "2026-12-03",
+   "category": "oncology",
+   "source": "SNMMI / EANM / ACNM – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.126.274185",
+   "doi": "10.2967/jnumed.126.274185",
+   "title": {
+    "fr": "TEP au 18F-FDG à l'ère des agonistes du récepteur GLP-1 : consensus SNMMI/EANM/ACNM",
+    "en": "18F-FDG PET in the era of GLP-1 receptor agonists: SNMMI/EANM/ACNM consensus statement"
+   },
+   "summary": {
+    "fr": "Les agonistes GLP-1, les doubles agonistes GIP/GLP-1 et les associations insuline/GLP-1 modifient le métabolisme glucidique, la vidange gastrique et la biodistribution du FDG. Aspects atypiques possibles : captation musculaire ou myocardique diffuse, rétention gastrique. Les preuves restent limitées.",
+    "en": "GLP-1 RAs, dual GIP/GLP-1 RAs and insulin/GLP-1 combinations alter glucose metabolism, gastric emptying and FDG biodistribution. Possible atypical patterns: diffuse skeletal muscle or myocardial uptake, gastric retention. Evidence remains limited."
+   },
+   "action": {
+    "fr": "Rechercher systématiquement ces traitements lors de l'anamnèse médicamenteuse avant TEP-FDG. Interpréter les aspects atypiques avec prudence et corrélation clinique, sans les attribuer d'emblée à une tumeur, une inflammation ou une infection. Pas d'arrêt de routine du traitement ; une répétition de l'examen ou une fenêtre thérapeutique se décide au cas par cas avec le prescripteur.",
+    "en": "Systematically screen for these drugs in the pre-scan medication review. Interpret atypical findings cautiously with clinical correlation, not automatically as malignancy, inflammation or infection. No routine discontinuation; repeat imaging or temporary washout is decided case by case with the prescriber."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-42754348",
+   "date": "2026-12-01",
+   "category": "guidelines",
+   "source": "SNMMI / EANM / ACNM / ANZSNM – J Nucl Med, J Nucl Med Technol",
+   "url": "https://doi.org/10.2967/jnumed.126.273689",
+   "doi": "10.2967/jnumed.126.273689",
+   "title": {
+    "fr": "Procedure standard / guideline SNMMI/EANM/ACNM/ANZSNM pour la scintigraphie pulmonaire de ventilation-perfusion",
+    "en": "SNMMI/EANM/ACNM/ANZSNM procedure standard/guideline for ventilation-perfusion pulmonary scintigraphy"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé. Version complète : J Nucl Med Technol, doi 10.2967/jnmt.126.273453. L'OFSP a aussi publié une directive sur la scintigraphie de ventilation (20.04.2026).",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised. Full version: J Nucl Med Technol, doi 10.2967/jnmt.126.273453. FOPH also published a directive on ventilation scintigraphy (20.04.2026)."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-43126707",
+   "date": "2026-12-02",
+   "category": "cardio",
+   "source": "ASNC / SNMMI – J Nucl Cardiol",
+   "url": "https://doi.org/10.1016/j.nuclcard.2026.102999",
+   "doi": "10.1016/j.nuclcard.2026.102999",
+   "title": {
+    "fr": "Guideline ASNC 2026 / procedure standard SNMMI : radiotraceurs et protocoles TEP en cardiologie nucléaire",
+    "en": "2026 ASNC guideline / SNMMI procedure standard: PET radiotracers and protocols in nuclear cardiology"
+   },
+   "summary": {
+    "fr": "Mise à jour des recommandations de 2016. Protocoles détaillés par traceur pour la TEP de perfusion myocardique : rubidium-82, ammoniac-13N, eau-15O et 18F-flurpiridaz, avec quantification du débit sanguin myocardique.",
+    "en": "Update of the 2016 guidelines. Tracer-specific protocols for PET myocardial perfusion imaging: Rb-82, N-13 ammonia, O-15 water and F-18 flurpiridaz, with myocardial blood flow quantification."
+   },
+   "action": {
+    "fr": "Revoir les protocoles TEP cardiaques locaux traceur par traceur selon ce document ; préparer un protocole 18F-flurpiridaz si son introduction est envisagée.",
+    "en": "Review local cardiac PET protocols tracer by tracer against this document; prepare an F-18 flurpiridaz protocol if its introduction is planned."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-43112873",
+   "date": "2026-12-01",
+   "category": "oncology",
+   "source": "ESTRO / EAU / EANM – Lancet Oncol",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00439-0",
+   "doi": "10.1016/S1470-2045(26)00439-0",
+   "title": {
+    "fr": "Intégration de la TEP-PSMA dans la prise en charge du cancer de la prostate par radiothérapie : consensus Delphi ESTRO-EAU-EANM",
+    "en": "Integration of PSMA PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM Delphi consensus"
+   },
+   "summary": {
+    "fr": "Enquête dans 43 centres, revue systématique de 10 rapports d'essais randomisés, Delphi à 35 experts. Consensus sur 26 des 29 questions : indications de la TEP-PSMA au bilan initial, en récidive après chirurgie ou radiothérapie, et en situation oligométastatique, et intégration des résultats dans les décisions de radiothérapie (ganglions TEP+ et TEP-, boost focal intraprostatique, radiothérapie dirigée sur les métastases).",
+    "en": "Survey of 43 centres, systematic review of 10 RCT reports, 35-expert Delphi. Consensus on 26 of 29 questions: PSMA PET indications at initial staging, recurrence after surgery or radiotherapy, and oligometastatic disease, and integration of findings into radiotherapy decisions (PET-positive and PET-negative nodes, intraprostatic focal boost, metastasis-directed therapy)."
+   },
+   "action": {
+    "fr": "Aligner les indications de TEP-PSMA et le contenu des comptes rendus (localisation ganglionnaire, lésions intraprostatiques, nombre de métastases) sur les besoins de la radio-oncologie décrits dans ce consensus.",
+    "en": "Align PSMA PET indications and report content (nodal location, intraprostatic lesions, number of metastases) with the radiation oncology needs described in this consensus."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-43147393",
+   "date": "2026-12-03",
+   "category": "radiopharmacy",
+   "source": "SOFRA (France) – EJNMMI Radiopharm Chem",
+   "url": "https://doi.org/10.1186/s41181-026-00522-3",
+   "doi": "10.1186/s41181-026-00522-3",
+   "title": {
+    "fr": "Recommandations SOFRA pour la mesure de la clairance plasmatique et urinaire du [99mTc]Tc-DTPA",
+    "en": "SOFRA recommendations for plasma and urinary clearance measurement of [99mTc]Tc-DTPA"
+   },
+   "summary": {
+    "fr": "Consensus d'experts de la Société française de radiopharmacie pour harmoniser la mesure isotopique du débit de filtration glomérulaire au DTPA, dont la pratique est hétérogène et sujette à des biais.",
+    "en": "Expert consensus from the French Society of Radiopharmacy to harmonise isotopic GFR measurement with DTPA, whose practice is heterogeneous and prone to bias."
+   },
+   "action": {
+    "fr": "Si le service mesure le DFG au 99mTc-DTPA, comparer la technique locale (prélèvements, timing, calculs) avec ce consensus.",
+    "en": "If the department measures GFR with 99mTc-DTPA, compare the local technique (sampling, timing, calculations) with this consensus."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-43020620",
+   "date": "2026-11-12",
+   "category": "neuro",
+   "source": "SNMMI – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.126.274081",
+   "doi": "10.2967/jnumed.126.274081",
+   "title": {
+    "fr": "Critères d'utilisation appropriée de la TEP à la 18F-FET chez les patients avec tumeur cérébrale primitive",
+    "en": "Appropriate use criteria for 18F-FET PET in patients with primary brain tumours"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-42710612",
+   "date": "2026-09-08",
+   "category": "cardio",
+   "source": "ASNC – J Nucl Cardiol",
+   "url": "https://doi.org/10.1016/j.nuclcard.2026.102970",
+   "doi": "10.1016/j.nuclcard.2026.102970",
+   "title": {
+    "fr": "Guideline ASNC 2026 pour les tests d'effort en imagerie de perfusion myocardique SPECT et TEP",
+    "en": "2026 ASNC guideline for stress testing in SPECT and PET myocardial perfusion imaging"
+   },
+   "summary": {
+    "fr": "Mise à jour de la guideline de 2016. Couvre la sélection et la préparation des patients, les modalités et protocoles de stress, la sécurité, l'interprétation et le compte rendu, avec adaptation aux populations particulières et à la logistique locale.",
+    "en": "Update of the 2016 guideline. Covers patient selection and preparation, stress modalities and protocols, safety, interpretation and reporting, with adaptation to special populations and site logistics."
+   },
+   "action": {
+    "fr": "Revoir les procédures locales de stress (pharmacologique et physique), les critères d'arrêt et les procédures de sécurité selon cette version.",
+    "en": "Review local stress procedures (pharmacological and exercise), termination criteria and safety procedures against this version."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-42457454",
+   "date": "2026-07-15",
+   "category": "oncology",
+   "source": "EAU / EANM / ESTRO / ESUR / ISUP / SIOG – Eur Urol",
+   "url": "https://doi.org/10.1016/j.eururo.2026.04.013",
+   "doi": "10.1016/j.eururo.2026.04.013",
+   "title": {
+    "fr": "Guidelines EAU-EANM 2026 sur le cancer de la prostate, partie I : dépistage, diagnostic, traitement local à visée curative",
+    "en": "EAU-EANM 2026 prostate cancer guidelines, part I: screening, diagnosis, local treatment with curative intent"
+   },
+   "summary": {
+    "fr": "Revue de la littérature mai 2023 à 2025. Nouvelle classification EAU à cinq niveaux. La TEP-PSMA est la technique la plus sensible pour détecter l'extension métastatique. IRM multiparamétrique avant biopsie, surveillance active étendue à certains ISUP 2 favorables, radiothérapie + hormonothérapie intensifiée pour les cN1.",
+    "en": "Literature review May 2023 to 2025. New five-tier EAU classification. PSMA PET is the most sensitive technique to detect metastatic spread. Pre-biopsy mpMRI, active surveillance extended to selected favourable ISUP 2, radiotherapy with intensified hormone therapy for cN1."
+   },
+   "action": {
+    "fr": "Adapter les comptes rendus de TEP-PSMA à la nouvelle classification EAU à cinq niveaux et vérifier que les indications locales de TEP-PSMA au bilan initial correspondent à la version 2026.",
+    "en": "Adapt PSMA PET reports to the new five-tier EAU classification and check that local PSMA PET staging indications match the 2026 version."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-42457456",
+   "date": "2026-07-15",
+   "category": "theranostics",
+   "source": "EAU / EANM / ESTRO / ESUR / ISUP / SIOG – Eur Urol",
+   "url": "https://doi.org/10.1016/j.eururo.2026.04.014",
+   "doi": "10.1016/j.eururo.2026.04.014",
+   "title": {
+    "fr": "Guidelines EAU-EANM 2026 sur le cancer de la prostate, partie II : récidive et maladie métastatique",
+    "en": "EAU-EANM 2026 prostate cancer guidelines, part II: relapsing and metastatic disease"
+   },
+   "summary": {
+    "fr": "Revue 2023 à 2025, force de recommandation ajoutée pour chaque recommandation. Options élargies : inhibiteurs de la voie du récepteur aux androgènes, traitement dirigé sur les métastases, inhibiteurs de PARP et combinaisons, et thérapie ciblant le PSMA.",
+    "en": "Review 2023 to 2025, strength rating added to each recommendation. Broader options: AR pathway inhibitors, metastasis-directed therapy, PARP inhibitors and combinations, and PSMA-targeted therapy."
+   },
+   "action": {
+    "fr": "Vérifier la place actuelle de la radioligandthérapie PSMA dans la séquence thérapeutique selon la version 2026 (texte complet sur uroweb.org) et mettre à jour les critères d'éligibilité locaux.",
+    "en": "Check the current position of PSMA radioligand therapy in the treatment sequence per the 2026 version (full text at uroweb.org) and update local eligibility criteria."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-42398521",
+   "date": "2026-07-03",
+   "category": "theranostics",
+   "source": "ENETS (avalisé par EANM et NANETS) – Lancet Oncol",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00145-2",
+   "doi": "10.1016/S1470-2045(26)00145-2",
+   "title": {
+    "fr": "Cadre d'évaluation de la réponse en TEP aux récepteurs de la somatostatine dans les tumeurs neuroendocrines (SSTR-PeRForm v1.0)",
+    "en": "Somatostatin receptor PET response assessment framework for neuroendocrine tumours (SSTR-PeRForm v1.0)"
+   },
+   "summary": {
+    "fr": "Delphi modifié, 34 experts, 76 énoncés. Réponse basée sur le volume des lésions cibles, pas sur le SUV. Réponse partielle : baisse d'au moins 40 % du volume sans nouvelle lésion. Progression : hausse d'au moins 40 % ou nouvelle lésion. Réponse complète : absence de captation pathologique. Nouvelle catégorie « progression non confirmée » avec contrôle rapproché. Non encore validé sur la survie.",
+    "en": "Modified Delphi, 34 experts, 76 statements. Response based on target lesion volume, not SUV. Partial response: at least 40% volume reduction without new lesions. Progression: at least 40% increase or new lesions. Complete response: no pathological uptake. New 'unconfirmed progression' category with short-interval reassessment. Not yet validated against survival."
+   },
+   "action": {
+    "fr": "Pour les TEP SSTR de suivi (après PRRT ou autre traitement), envisager de mesurer le volume des lésions cibles et d'employer les catégories SSTR-PeRForm dans les comptes rendus, en précisant que le cadre n'est pas encore validé.",
+    "en": "For follow-up SSTR PET (after PRRT or other therapy), consider measuring target lesion volumes and using SSTR-PeRForm categories in reports, stating that the framework is not yet validated."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-42360330",
+   "date": "2026-06-26",
+   "category": "oncology",
+   "source": "Consensus d'experts multidisciplinaire – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-026-07999-9",
+   "doi": "10.1007/s00259-026-07999-9",
+   "title": {
+    "fr": "TEP pour l'identification précoce des candidats CAR-T dans le lymphome B diffus à grandes cellules : consensus d'experts",
+    "en": "PET-guided early identification of CAR-T candidates in DLBCL: multidisciplinary expert consensus"
+   },
+   "summary": {
+    "fr": "Panel de médecins nucléaires et d'hématologues. La TEP-FDG apporte une information pronostique à toutes les étapes ; le volume tumoral métabolique initial améliore la stratification au-delà des indices classiques ; la TEP intermédiaire est mise en avant pour orienter tôt vers le CAR-T.",
+    "en": "Panel of nuclear medicine physicians and haematologists. FDG PET gives prognostic information at every stage; baseline metabolic tumour volume improves stratification beyond conventional indices; interim PET is highlighted to guide early CAR-T referral."
+   },
+   "action": {
+    "fr": "Envisager de rapporter le volume tumoral métabolique initial dans les TEP de bilan des DLBCL et discuter avec les hématologues du timing de la TEP intermédiaire.",
+    "en": "Consider reporting baseline metabolic tumour volume in DLBCL staging PET and discuss interim PET timing with haematologists."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-41856666",
+   "date": "2026-06-01",
+   "category": "oncology",
+   "source": "SNMMI – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.126.272400",
+   "doi": "10.2967/jnumed.126.272400",
+   "title": {
+    "fr": "Mise à jour des critères d'utilisation appropriée de la TEP/CT au 18F-FDG pour le bilan initial des cancers",
+    "en": "Update to the appropriate use criteria for 18F-FDG PET/CT for initial staging of malignant disease"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé. Fait suite au résumé des AUC publié en juillet 2025 (doi 10.2967/jnumed.125.270429).",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised. Follows the AUC summary published July 2025 (doi 10.2967/jnumed.125.270429)."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-41344855",
+   "date": "2026-03-02",
+   "category": "dosimetry",
+   "source": "Editorial – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.125.270478",
+   "doi": "10.2967/jnumed.125.270478",
+   "title": {
+    "fr": "Résumé de la mise à jour 2024 des recommandations nord-américaines sur les activités administrées en pédiatrie",
+    "en": "Summary of the 2024 update of the North American guidelines for paediatric administered radiopharmaceutical activities"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document et comparer les activités pédiatriques locales ; en Suisse, les niveaux de référence diagnostiques de l'OFSP restent la référence réglementaire.",
+    "en": "Read the document and compare local paediatric activities; in Switzerland, FOPH diagnostic reference levels remain the regulatory reference."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-41456252",
+   "date": "2025-12-28",
+   "category": "neuro",
+   "source": "Consensus européen – EJNMMI Phys",
+   "url": "https://doi.org/10.1186/s40658-025-00830-8",
+   "doi": "10.1186/s40658-025-00830-8",
+   "title": {
+    "fr": "Consensus européen sur l'acquisition et la reconstruction de la SPECT/CT au [123I]ioflupane sur systèmes CZT 3D",
+    "en": "European consensus on [123I]ioflupane acquisition and reconstruction with 3D CZT SPECT/CT"
+   },
+   "summary": {
+    "fr": "Harmonisation des protocoles d'acquisition et de reconstruction du DaTSCAN sur systèmes CZT à anneau complet (StarGuide, GE HealthCare ; Veriton, Spectrum Dynamics), fondée sur l'avis de 7 centres européens et des tests sur fantôme.",
+    "en": "Harmonisation of DaTSCAN acquisition and reconstruction protocols on full-ring CZT systems (StarGuide, GE HealthCare; Veriton, Spectrum Dynamics), based on 7 European centres and phantom testing."
+   },
+   "action": {
+    "fr": "Si le service dispose d'un StarGuide ou d'un Veriton, comparer le protocole DaTSCAN local aux paramètres proposés.",
+    "en": "If the department has a StarGuide or Veriton, compare the local DaTSCAN protocol with the proposed parameters."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-41067863",
+   "date": "2025-12-03",
+   "category": "oncology",
+   "source": "SNMMI / EANM / ACNM – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.125.271332",
+   "doi": "10.2967/jnumed.125.271332",
+   "title": {
+    "fr": "Procedure standard SNMMI/EANM/ACNM : imagerie moléculaire pour la caractérisation des masses rénales",
+    "en": "SNMMI/EANM/ACNM procedure standard: molecular imaging for renal mass characterisation"
+   },
+   "summary": {
+    "fr": "Deux approches complémentaires : ciblage de l'anhydrase carbonique IX (89Zr-girentuximab, essai de phase III ZIRCON) pour le carcinome à cellules claires, et 99mTc-sestamibi qui s'accumule dans les oncocytomes et lésions indolentes mais pas dans le carcinome à cellules claires.",
+    "en": "Two complementary approaches: carbonic anhydrase IX targeting (89Zr-girentuximab, phase III ZIRCON) for clear cell RCC, and 99mTc-sestamibi which accumulates in oncocytomas and indolent lesions but not in clear cell RCC."
+   },
+   "action": {
+    "fr": "Envisager la SPECT/CT au 99mTc-sestamibi pour les masses rénales indéterminées en discussion avec l'urologie ; le 89Zr-girentuximab dépend de son statut d'autorisation en Suisse, non vérifié ici.",
+    "en": "Consider 99mTc-sestamibi SPECT/CT for indeterminate renal masses in discussion with urology; 89Zr-girentuximab depends on its Swiss approval status, not verified here."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40967753",
+   "date": "2025-09-18",
+   "category": "cardio",
+   "source": "SNMMI / EANM / ASNC / ACNM – J Nucl Cardiol, J Nucl Med",
+   "url": "https://doi.org/10.1016/j.nuclcard.2025.102473",
+   "doi": "10.1016/j.nuclcard.2025.102473",
+   "title": {
+    "fr": "Procedure standard SNMMI/EANM/ASNC/ACNM pour la TEP de perfusion myocardique au 18F-flurpiridaz et la quantification du débit",
+    "en": "SNMMI/EANM/ASNC/ACNM procedure standard for 18F-flurpiridaz PET myocardial perfusion imaging and blood flow quantitation"
+   },
+   "summary": {
+    "fr": "Première guideline conjointe dédiée au 18F-flurpiridaz. L'abstract PubMed ne contient que le préambule des sociétés : contenu technique non résumé.",
+    "en": "First joint guideline dedicated to F-18 flurpiridaz. The PubMed abstract only contains the societies' preamble: technical content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40935610",
+   "date": "2025-10-01",
+   "category": "theranostics",
+   "source": "SNMMI / ACNM – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.125.270979",
+   "doi": "10.2967/jnumed.125.270979",
+   "title": {
+    "fr": "Procedure standard SNMMI/ACNM pour l'imagerie post-thérapeutique des radiopharmaceutiques au 177Lu",
+    "en": "SNMMI/ACNM procedure standard for post-treatment imaging of 177Lu-based radiopharmaceuticals"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document et comparer le protocole local d'imagerie post-thérapeutique (SPECT/CT, timing, dosimétrie). L'OFSP a publié en juin 2026 une directive sur l'estimation de dose des radiopharmaceutiques.",
+    "en": "Read the document and compare the local post-therapy imaging protocol (SPECT/CT, timing, dosimetry). FOPH published a directive on radiopharmaceutical dose estimation in June 2026."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40664485",
+   "date": "2025-09-05",
+   "category": "neuro",
+   "source": "SNMMI / EANM – J Nucl Med Technol",
+   "url": "https://doi.org/10.2967/jnmt.125.270505",
+   "doi": "10.2967/jnmt.125.270505",
+   "title": {
+    "fr": "Procedure standard SNMMI/EANM 3.0 : scintigraphie de perfusion cérébrale en cas de suspicion de mort encéphalique",
+    "en": "SNMMI/EANM procedure standard 3.0: brain perfusion scintigraphy in suspected death by neurologic criteria"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40169270",
+   "date": "2025-09-05",
+   "category": "guidelines",
+   "source": "SNMMI / EANM – J Nucl Med Technol",
+   "url": "https://doi.org/10.2967/jnmt.125.269832",
+   "doi": "10.2967/jnmt.125.269832",
+   "title": {
+    "fr": "Procedure standard SNMMI/EANM : vidange gastrique pédiatrique",
+    "en": "SNMMI/EANM procedure standard: paediatric gastric emptying"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40147850",
+   "date": "2025-05-01",
+   "category": "theranostics",
+   "source": "SNMMI Nuclear Medicine Global Initiative – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.124.269215",
+   "doi": "10.2967/jnumed.124.269215",
+   "title": {
+    "fr": "Nomenclature consensuelle de la thérapie par radionucléides : premières recommandations",
+    "en": "Consensus nomenclature for radionuclide therapy: initial recommendations"
+   },
+   "summary": {
+    "fr": "Projet du Nuclear Medicine Global Initiative de la SNMMI pour unifier les termes utilisés en thérapie systémique par radionucléides, fondé sur une enquête internationale auprès de médecins, physiciens, scientifiques et radiopharmaciens.",
+    "en": "SNMMI Nuclear Medicine Global Initiative project to unify terminology for systemic radionuclide therapy, based on an international survey of physicians, physicists, scientists and radiopharmacists."
+   },
+   "action": {
+    "fr": "Utiliser la nomenclature recommandée dans les documents internes, les comptes rendus et les communications sur la thérapie par radionucléides.",
+    "en": "Use the recommended nomenclature in internal documents, reports and communications on radionuclide therapy."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40169271",
+   "date": "2025-06-04",
+   "category": "radiopharmacy",
+   "source": "SNMMI / ACNM – J Nucl Med Technol",
+   "url": "https://doi.org/10.2967/jnmt.125.269834",
+   "doi": "10.2967/jnmt.125.269834",
+   "title": {
+    "fr": "Practice guideline SNMMI/ACNM 5.0 pour l'utilisation des radiopharmaceutiques",
+    "en": "SNMMI/ACNM practice guideline for the use of radiopharmaceuticals 5.0"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39419552",
+   "date": "2025-06-06",
+   "category": "neuro",
+   "source": "SNMMI / EANM – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.124.268754",
+   "doi": "10.2967/jnumed.124.268754",
+   "title": {
+    "fr": "Procedure standard SNMMI / practice guideline EANM pour la TEP cérébrale au [18F]FDG, version 2.0",
+    "en": "SNMMI procedure standard / EANM practice guideline for brain [18F]FDG PET, version 2.0"
+   },
+   "summary": {
+    "fr": "L'abstract PubMed ne contient que le préambule des sociétés : contenu technique non résumé.",
+    "en": "The PubMed abstract only contains the societies' preamble: technical content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39778970",
+   "date": "2025-06-06",
+   "category": "neuro",
+   "source": "Alzheimer's Association / SNMMI – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.124.268756",
+   "doi": "10.2967/jnumed.124.268756",
+   "title": {
+    "fr": "Critères d'utilisation appropriée actualisés pour la TEP amyloïde et tau",
+    "en": "Updated appropriate use criteria for amyloid and tau PET"
+   },
+   "summary": {
+    "fr": "17 scénarios cliniques cotés par Delphi modifié. TEP amyloïde : 7 appropriés, 2 incertains, 8 rarement appropriés. TEP tau : 5 appropriés, 6 incertains, 6 rarement appropriés. Prend en compte l'arrivée des traitements anti-amyloïde.",
+    "en": "17 clinical scenarios rated by modified Delphi. Amyloid PET: 7 appropriate, 2 uncertain, 8 rarely appropriate. Tau PET: 5 appropriate, 6 uncertain, 6 rarely appropriate. Accounts for anti-amyloid therapies."
+   },
+   "action": {
+    "fr": "Mettre à jour les critères d'acceptation des demandes de TEP amyloïde et tau selon les scénarios « appropriés », notamment pour la sélection et le suivi des patients sous anticorps anti-amyloïde.",
+    "en": "Update acceptance criteria for amyloid and tau PET requests according to the 'appropriate' scenarios, especially for selection and monitoring of patients on anti-amyloid antibodies."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39909579",
+   "date": "2025-03-05",
+   "category": "guidelines",
+   "source": "SNMMI / ACNM – J Nucl Med Technol",
+   "url": "https://doi.org/10.2967/jnmt.124.269004",
+   "doi": "10.2967/jnmt.124.269004",
+   "title": {
+    "fr": "Procedure standard SNMMI/ACNM 3.0 pour la scintigraphie des hémorragies digestives",
+    "en": "SNMMI/ACNM procedure standard 3.0 for gastrointestinal bleeding scintigraphy"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39436435",
+   "date": "2025-02-01",
+   "category": "cardio",
+   "source": "EANM / EACVI (ESC) – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-024-06946-w",
+   "doi": "10.1007/s00259-024-06946-w",
+   "title": {
+    "fr": "Imagerie cardiovasculaire hybride : déclaration de consensus clinique EANM / EACVI",
+    "en": "Hybrid cardiovascular imaging: EANM / EACVI clinical consensus statement"
+   },
+   "summary": {
+    "fr": "Revue des situations cliniques qui bénéficient de l'imagerie cardiaque hybride (fusion d'images ou TEP/CT et TEP/IRM) et conseils sur les protocoles d'acquisition par situation clinique.",
+    "en": "Review of clinical situations that benefit from hybrid cardiac imaging (image fusion or PET/CT and PET/MR) and advice on acquisition protocols per clinical situation."
+   },
+   "action": {
+    "fr": "Comparer les protocoles hybrides cardiaques locaux aux recommandations par indication.",
+    "en": "Compare local hybrid cardiac protocols with the per-indication recommendations."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39387894",
+   "date": "2025-01-01",
+   "category": "guidelines",
+   "source": "EANM / SNMMI – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-024-06915-3",
+   "doi": "10.1007/s00259-024-06915-3",
+   "title": {
+    "fr": "Guideline EANM/SNMMI v2.0 : TEP hybride au [18F]FDG dans l'infection et l'inflammation chez l'adulte",
+    "en": "EANM/SNMMI guideline v2.0: [18F]FDG hybrid PET in infection and inflammation in adults"
+   },
+   "summary": {
+    "fr": "Mise à jour de la version de 2013 fondée sur les méta-analyses et revues systématiques jusqu'en janvier 2023. Indications fondées sur les preuves, critères d'interprétation et pièges. Le suivi de la réponse thérapeutique reste l'application la moins étudiée.",
+    "en": "Update of the 2013 version based on meta-analyses and systematic reviews up to January 2023. Evidence-based indications, interpretation criteria and pitfalls. Treatment response monitoring remains the least studied application."
+   },
+   "action": {
+    "fr": "Mettre à jour les indications et critères d'interprétation locaux de la TEP-FDG en infectiologie et inflammation selon la v2.0.",
+    "en": "Update local FDG PET indications and interpretation criteria in infection and inflammation per v2.0."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39572227",
+   "date": "2025-01-03",
+   "category": "oncology",
+   "source": "SNMMI / EANM – J Nucl Med",
+   "url": "https://doi.org/10.2967/jnumed.124.269002",
+   "doi": "10.2967/jnumed.124.269002",
+   "title": {
+    "fr": "Procedure standard SNMMI / practice guideline EANM pour la TEP ciblant la FAP (protéine d'activation des fibroblastes)",
+    "en": "SNMMI procedure standard / EANM practice guideline for fibroblast activation protein (FAP) PET"
+   },
+   "summary": {
+    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
+    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet et comparer avec le protocole local.",
+    "en": "Read the full document and compare with the local protocol."
+   },
+   "access": "title",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39762634",
+   "date": "2025-01-07",
+   "category": "neuro",
+   "source": "EANM / EANO / RANO / SNMMI – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-024-07038-5",
+   "doi": "10.1007/s00259-024-07038-5",
+   "title": {
+    "fr": "Practice guideline EANM/EANO/RANO/SNMMI pour la TEP des métastases cérébrales, version 1.0",
+    "en": "EANM/EANO/RANO/SNMMI practice guideline for PET imaging of brain metastases, version 1.0"
+   },
+   "summary": {
+    "fr": "La TEP aux acides aminés radiomarqués (FET, FDOPA, méthionine, fluciclovine), et dans une moindre mesure au FDG, aide surtout à distinguer récidive métastatique et effets du traitement, limite de l'IRM. Standardise indication, réalisation, interprétation et compte rendu.",
+    "en": "Amino acid PET (FET, FDOPA, methionine, fluciclovine), and to a lesser extent FDG, mainly helps distinguish metastasis recurrence from treatment-related changes, a limitation of MRI. Standardises indication, acquisition, interpretation and reporting."
+   },
+   "action": {
+    "fr": "Proposer la TEP aux acides aminés pour différencier récidive et radionécrose des métastases cérébrales ; aligner protocole et compte rendu sur la guideline.",
+    "en": "Offer amino acid PET to differentiate recurrence from radiation necrosis in brain metastases; align protocol and report with the guideline."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-39207486",
+   "date": "2024-12-01",
+   "category": "oncology",
+   "source": "EANM – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-024-06858-9",
+   "doi": "10.1007/s00259-024-06858-9",
+   "title": {
+    "fr": "Guidelines EANM sur la TEP/CT au [18F]FDG dans les gammapathies plasmocytaires",
+    "en": "EANM guidelines on [18F]FDG PET/CT in plasma cell disorders"
+   },
+   "summary": {
+    "fr": "Mise à jour des indications, de l'acquisition et de l'interprétation de la TEP-FDG au diagnostic, bilan, pronostic, évaluation thérapeutique et récidive des gammapathies plasmocytaires (myélome).",
+    "en": "Updated indications, acquisition and interpretation of FDG PET for diagnosis, staging, prognosis, therapy assessment and restaging of plasma cell disorders (myeloma)."
+   },
+   "action": {
+    "fr": "Revoir le protocole et le modèle de compte rendu TEP-FDG du myélome selon ces guidelines.",
+    "en": "Review the myeloma FDG PET protocol and report template against these guidelines."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-41055768",
+   "date": "2025-10-07",
+   "category": "theranostics",
+   "source": "AIMN / ITANET / SIE (Italie) – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-025-07596-2",
+   "doi": "10.1007/s00259-025-07596-2",
+   "title": {
+    "fr": "Position paper AIMN/ITANET/SIE : syndrome carcinoïde et crise carcinoïde pendant la PRRT",
+    "en": "AIMN/ITANET/SIE position paper: carcinoid syndrome and crisis during PRRT"
+   },
+   "summary": {
+    "fr": "Document italien multidisciplinaire (22 experts) pour prévenir, reconnaître et traiter la crise carcinoïde, complication aiguë et potentiellement mortelle pouvant survenir pendant la PRRT au 177Lu chez les patients avec tumeur neuroendocrine sécrétante.",
+    "en": "Italian multidisciplinary paper (22 experts) to prevent, recognise and manage carcinoid crisis, an acute life-threatening complication that can occur during 177Lu PRRT in patients with secreting neuroendocrine tumours."
+   },
+   "action": {
+    "fr": "Vérifier que le service a un protocole écrit de prévention et de prise en charge de la crise carcinoïde pour les patients syndromiques traités par PRRT.",
+    "en": "Check that the department has a written protocol for prevention and management of carcinoid crisis in syndromic patients treated with PRRT."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "pm-40148510",
+   "date": "2025-03-28",
+   "category": "theranostics",
+   "source": "Groupe de travail international (TheraSphere Global Steering Committee) – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-025-07229-8",
+   "doi": "10.1007/s00259-025-07229-8",
+   "title": {
+    "fr": "Radioembolisation aux microsphères de verre 90Y hors CHC : recommandations cliniques et dosimétriques",
+    "en": "90Y glass microsphere radioembolisation beyond HCC: clinical and dosimetric recommendations"
+   },
+   "summary": {
+    "fr": "Recommandations Delphi pour le cholangiocarcinome intrahépatique et les métastases hépatiques colorectales et neuroendocrines. Dose moyenne au volume perfusé : au moins 400 Gy pour la segmentectomie radique, 150 Gy pour la lobectomie radique, 120 Gy en compartiment unique pour les traitements uni- et bilobaires. Groupe lié au fabricant.",
+    "en": "Delphi recommendations for intrahepatic cholangiocarcinoma and colorectal and neuroendocrine liver metastases. Mean perfused-volume dose: at least 400 Gy for radiation segmentectomy, 150 Gy for radiation lobectomy, 120 Gy single-compartment for uni- and bilobar treatment. Manufacturer-linked group."
+   },
+   "action": {
+    "fr": "Comparer les objectifs de dose locaux pour la SIRT aux microsphères de verre hors CHC à ces seuils, en tenant compte du lien du groupe avec le fabricant.",
+    "en": "Compare local glass-microsphere SIRT dose targets beyond HCC with these thresholds, keeping in mind the group's link to the manufacturer."
+   },
+   "access": "abstract",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-pet-sgnm-v8",
+   "date": "2026-04-01",
+   "category": "sgnm",
+   "source": "SGNM / OFSP – OPAS annexe 1, ch. 9.4",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/0CAlMelUfkkv/09.4%20Directives%20cliniques%20pour%20examens%20PET%20CT%20SGNM%20du%201er%20avril%202026%20(provisoire).pdf",
+   "title": {
+    "fr": "Directives cliniques SGNM pour les examens PET/CT, version 8.0 (1er avril 2026, publiée comme provisoire par l'OFSP)",
+    "en": "SGNM clinical guidelines for PET/CT, version 8.0 (1 April 2026, published as provisional by FOPH)"
+   },
+   "summary": {
+    "fr": "Liste des indications PET/CT (et PET/IRM) prises en charge par l'OPAS, codées P (première intention) ou S (deuxième intention). PSMA en P pour cancer de la prostate à risque intermédiaire ou élevé, récidive biochimique et sélection pour thérapie PSMA ; DOTATATE en P pour les TNE ; FET, amyloïde, Rb-82/NH3, H2O-15 (Moyamoya) listés. Les écarts à la liste sont possibles sur justification au médecin-conseil selon 4 critères cumulatifs (littérature, impact thérapeutique, indication conjointe, tumorboard). Le document ne décrit pas les changements par rapport à la v7.0 du 1.10.2025.",
+    "en": "List of PET/CT (and PET/MR) indications covered by the OPAS, coded P (first line) or S (second line). PSMA as P for intermediate/high-risk prostate cancer, biochemical recurrence and PSMA therapy selection; DOTATATE as P for NETs; FET, amyloid, Rb-82/NH3, H2O-15 (Moyamoya) listed. Deviations allowed with justification to the insurer's medical adviser under 4 cumulative criteria (literature, therapeutic impact, joint indication, tumour board). The document does not state changes from v7.0 of 1.10.2025."
+   },
+   "action": {
+    "fr": "Mettre à jour les critères d'acceptation des demandes TEP et la facturation selon la v8.0 ; pour une indication hors liste, documenter les 4 critères avant l'examen. Pour connaître précisément les changements depuis la v7.0, comparer les deux PDF ou demander au secrétariat SGNM.",
+    "en": "Update PET request acceptance criteria and billing per v8.0; for an off-list indication, document the 4 criteria before the scan. To know exact changes since v7.0, compare both PDFs or ask the SGNM office."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-ventilation",
+   "date": "2026-04-20",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/w9sRWV99k7s4/V1-1_260420_Radioprotection-Directive-Scintigraphie-pulmonaire.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection du personnel lors de la scintigraphie pulmonaire de ventilation (V1.1)",
+    "en": "FOPH directive: staff protection during ventilation lung scintigraphy (V1.1)"
+   },
+   "summary": {
+    "fr": "Compare Tc-99m-DTPA aérosol et Technegas. Dose personnel jusqu'à 3,6 µSv par examen Technegas. Mesure de tri immédiatement après chaque examen (et non en fin de journée). Technegas administré au plus tard 10 min après préparation ; aspiration supplémentaire (300 m³/h) sur la tête du patient, au moins 1 min de respiration d'air ambiant après ventilation, changement de vêtements et douche après l'examen. Salle non partagée avec d'autres patients.",
+    "en": "Compares Tc-99m-DTPA aerosol and Technegas. Staff dose up to 3.6 µSv per Technegas exam. Triage measurement immediately after each exam (not end of day). Technegas given within 10 min of preparation; extra suction (300 m³/h) over the patient's head, at least 1 min of room air breathing after ventilation, change of clothes and shower after the exam. Room not shared with other patients."
+   },
+   "action": {
+    "fr": "Instaurer la mesure de tri du personnel immédiatement après chaque ventilation ; vérifier l'aspiration locale et le délai de 10 min pour le Technegas ; couvrir la caméra si la ventilation se fait à côté ; adapter le mode opératoire écrit.",
+    "en": "Introduce staff triage measurement right after each ventilation; check local suction and the 10-min limit for Technegas; cover the camera if ventilation is done next to it; update the written SOP."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-dose-rph",
+   "date": "2026-06-01",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/mh4CUC0SYXJ7/Directive-Estimation-de-la-dose-pour-radiopharmaceutiques.pdf",
+   "title": {
+    "fr": "Directive OFSP : estimation de la dose pour les radiopharmaceutiques à partir de l'expérimentation animale (V1.1)",
+    "en": "FOPH directive: dose estimation for radiopharmaceuticals from animal experiments (V1.1)"
+   },
+   "summary": {
+    "fr": "Pour les premières utilisations chez l'humain (projets de recherche soumis à autorisation, art. 44-45 ORaP). Estimation conservatrice obligatoire ; calcul jusqu'à environ 10 demi-vies ; facteur de pondération 4 pour l'accumulation nucléaire d'émetteurs alpha, bêta faible énergie ou Auger ; modèles 60 kg (femme) / 73 kg (homme) ICRP 89 ; OLINDA ou facteurs S ; doses efficaces selon ICRP 103.",
+    "en": "For first-in-human use (research projects requiring authorisation, Art. 44-45 RPO). Conservative estimate required; integration to about 10 half-lives; weighting factor 4 for nuclear accumulation of alpha, low-energy beta or Auger emitters; 60 kg (female) / 73 kg (male) ICRP 89 phantoms; OLINDA or S-factors; effective doses per ICRP 103."
+   },
+   "action": {
+    "fr": "Appliquer cette méthode pour toute demande d'étude de premier usage chez l'humain ; vérifier le contrôle de plausibilité des temps de résidence.",
+    "en": "Apply this method for any first-in-human study application; check the residence-time plausibility test."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-prep-rph",
+   "date": "2026-05-01",
+   "category": "radiopharmacy",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/s0i6tvz9H8He/Directive-Preparation-de-produits-radiopharmaceutiques.pdf",
+   "title": {
+    "fr": "Directive OFSP : exigences relatives à la préparation de produits radiopharmaceutiques (V1.1)",
+    "en": "FOPH directive: requirements for preparation of radiopharmaceuticals (V1.1)"
+   },
+   "summary": {
+    "fr": "Préparation interne à partir de kits et générateurs autorisés. Personnel avec attestation écrite de formation aseptique, qualification initiale par media fill et revalidation annuelle documentée. Pour la thérapie, responsable technique certifié EANM joignable en tout temps. PSM type II ou III, classe A, test de réception puis contrôle annuel (ISO 14644). Contrôle microbiologique annuel : < 1 UFC/m³, < 1 UFC/4 h, < 1 UFC/plaque, < 1 UFC/gant. Libération de chaque préparation sur procès-verbal et résultat de CQ.",
+    "en": "In-house preparation from approved kits and generators. Staff with written aseptic training certificate, initial media-fill qualification and documented annual revalidation. For therapy, an EANM-certified technical manager reachable at all times. Type II or III biosafety cabinet, grade A, acceptance test then annual check (ISO 14644). Annual microbiological monitoring: < 1 CFU/m³, < 1 CFU/4 h, < 1 CFU/plate, < 1 CFU/glove. Each preparation released on batch record and QC result."
+   },
+   "action": {
+    "fr": "Vérifier : attestations de formation, media fills annuels de tout le personnel, rapport de contrôle annuel du PSM, contrôle microbiologique annuel, instructions de préparation par produit, et désignation d'un responsable technique certifié EANM pour les préparations thérapeutiques.",
+    "en": "Check: training certificates, annual media fills for all staff, annual cabinet test report, annual microbiological monitoring, per-product preparation instructions, and an EANM-certified technical manager for therapeutic preparations."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-tep-construction",
+   "date": "2026-05-15",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/mhYFkcR2wDuu/Directive-Mesures-de-radioprotection-TEP.pdf",
+   "title": {
+    "fr": "Directive OFSP : mesures de radioprotection relatives à la construction des installations TEP (V1.1)",
+    "en": "FOPH directive: structural radiation protection for PET facilities (V1.1)"
+   },
+   "summary": {
+    "fr": "Secteur contrôlé regroupant les locaux à risque ; le patient reste dans la zone de l'injection à la fin de l'examen. Préparation dans un laboratoire à isotopes hors salle d'injection. F-18 : 7 GBq max en laboratoire type C, 70 GBq pour un portionnement simple, stockage jusqu'à 10 000 LA. Blindages calculés sur 0,35 GBq de FDG par patient (70 kg), facteur de séjour 1 (0,1 pour les toilettes), courbes DIN 6844-3. Salles de repos blindées dédiées, toilettes séparées, contrôle de contamination à la sortie.",
+    "en": "Controlled area grouping risk rooms; patient stays in the area from injection to end of exam. Preparation in an isotope lab outside the injection room. F-18: max 7 GBq in a type C lab, 70 GBq for simple dispensing, storage up to 10,000 LA. Shielding based on 0.35 GBq FDG per patient (70 kg), occupancy factor 1 (0.1 for toilets), DIN 6844-3 curves. Dedicated shielded uptake rooms, separate toilets, contamination check at exit."
+   },
+   "action": {
+    "fr": "Utiliser cette version pour tout projet de construction ou de transformation TEP ; vérifier avec l'expert en radioprotection que les calculs de blindage existants utilisent les paramètres de référence actuels.",
+    "en": "Use this version for any PET construction or renovation project; check with the radiation protection expert that existing shielding calculations use the current reference parameters."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-rnt-v2",
+   "date": "2025-06-24",
+   "category": "theranostics",
+   "source": "OFSP – Directive radioprotection V2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/vsVYUlb8caju/V2_250624_Strahlenschutz_Wegleitung_Radionuklidtherapie_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP : radiothérapie métabolique (V2)",
+    "en": "FOPH directive: radionuclide therapy (V2)"
+   },
+   "summary": {
+    "fr": "I-131 : hospitalisation dès 200 MBq, au moins 48 h, sortie si < 10 µSv/h à 1 m ; fractionnement pour éviter l'hospitalisation interdit ; ambulatoire 200-400 MBq sur demande à l'OFSP au moins 3 jours avant. Lu-177 : hospitalisation dès 1000 MBq, au moins 20 h. Visites au plus tôt 48 h (I-131) et 12 h (Lu-177). Chambres : 25 µSv/h à l'intérieur, 2,5 µSv/h dans le corridor, blindage fixe d'au moins 1,10 m le long du lit. Eaux usées : au moins 2 réservoirs alternés, alarme à 4/5, vidange manuelle, contrôle d'étanchéité tous les 3 ans. Fiches OFSP de consignes aux patients avec durées précises.",
+    "en": "I-131: hospitalisation from 200 MBq, at least 48 h, discharge if < 10 µSv/h at 1 m; fractionation to avoid hospitalisation forbidden; outpatient 200-400 MBq on request to FOPH at least 3 days ahead. Lu-177: hospitalisation from 1000 MBq, at least 20 h. Visits no earlier than 48 h (I-131) and 12 h (Lu-177). Rooms: 25 µSv/h inside, 2.5 µSv/h in corridor, fixed shield at least 1.10 m along the bed. Waste water: at least 2 alternating tanks, alarm at 4/5, manual release, leak test every 3 years. FOPH patient instruction sheets with precise durations."
+   },
+   "action": {
+    "fr": "Vérifier les seuils d'hospitalisation, durées minimales, critères de sortie et règles de visite dans les procédures du service ; utiliser les fiches patients OFSP (annexes 3a à 3c) ; contrôler le calendrier des tests d'étanchéité des réservoirs.",
+    "en": "Check hospitalisation thresholds, minimum stays, discharge criteria and visiting rules in department SOPs; use FOPH patient sheets (annexes 3a to 3c); check the tank leak-test schedule."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-qa-cameras",
+   "date": "2025-11-20",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V2.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/qSS0wazGSuEI/Directive-AQ-cameras-en-medecine-nucleaire.pdf",
+   "title": {
+    "fr": "Directive OFSP : assurance qualité des gamma-caméras, SPECT et TEP (V2.1)",
+    "en": "FOPH directive: quality assurance of gamma, SPECT and PET cameras (V2.1)"
+   },
+   "summary": {
+    "fr": "Remplace la version de 2018. Tests de réception et contrôles d'état semestriels par une entreprise autorisée ; contrôles de stabilité par l'utilisateur, non délégables. Gamma/SPECT : KG1 chaque jour de travail, KG2 qualitatif quotidien et quantitatif hebdomadaire, KG3 hebdomadaire, KG4 semestriel (Tc-99m 10-20 MBq/kg, ±10 %, CV < 15 %). TEP : KP1-KP4 quotidiens, KP5 semestriel, KP6 annuel. Couvre aussi les caméras dédiées d'organe. Une année de transition est prévue.",
+    "en": "Replaces the 2018 version. Acceptance tests and six-monthly status tests by an authorised company; stability tests by the user, not delegable. Gamma/SPECT: KG1 every working day, KG2 qualitative daily and quantitative weekly, KG3 weekly, KG4 six-monthly (Tc-99m 10-20 MBq/kg, ±10%, CV < 15%). PET: KP1-KP4 daily, KP5 six-monthly, KP6 yearly. Also covers dedicated organ cameras. One-year transition period."
+   },
+   "action": {
+    "fr": "Mettre à jour le programme de contrôles de stabilité de chaque caméra (liste des tests KG/KP et périodicités) et vérifier que la quantification SPECT (KG4) et l'homogénéité TEP (KP5) sont réalisées semestriellement.",
+    "en": "Update each camera's stability test programme (KG/KP tests and intervals) and check that SPECT quantification (KG4) and PET uniformity (KP5) are done six-monthly."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-dosimetrie-ns",
+   "date": "2025-11-20",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/042F9mY3tG0o/V1-1_251120_Directive_Dosimetrie-sources-non-scellees.pdf",
+   "title": {
+    "fr": "Directive OFSP : dosimétrie lors de l'utilisation de sources non scellées (V1.1)",
+    "en": "FOPH directive: dosimetry for unsealed sources (V1.1)"
+   },
+   "summary": {
+    "fr": "Personnel manipulant des sources non scellées en secteur contrôlé : catégorie A. Dosimétrie des extrémités obligatoire au-delà de 200 LA/an (gamma ou bêta > 1 MeV), bague sur la phalange moyenne de l'index ou du majeur, dose = 5 × lecture. Surveillance d'incorporation au-delà de 200 LA/an (20 LA pour volatils/gaz) par mesures de tri. Seuils de tri : TEP 1 µSv/h à l'abdomen au moins toutes les 4 h ; Tc-99m 1 µSv/h en fin de journée ; Lu-177/Y-90 300 Bq/cm² aux mains après chaque utilisation ; Ra-223 50 Bq/cm² ; I-131 2000 Bq thyroïde.",
+    "en": "Staff handling unsealed sources in controlled areas: category A. Extremity dosimetry required above 200 LA/year (gamma or beta > 1 MeV), ring on middle phalanx of index or middle finger, dose = 5 × reading. Incorporation monitoring above 200 LA/year (20 LA for volatile/gas) via triage measurements. Triage thresholds: PET 1 µSv/h at abdomen at least every 4 h; Tc-99m 1 µSv/h at end of day; Lu-177/Y-90 300 Bq/cm² on hands after each use; Ra-223 50 Bq/cm²; I-131 2000 Bq thyroid."
+   },
+   "action": {
+    "fr": "Vérifier la liste du personnel soumis à la dosimétrie des extrémités et au tri, la position des bagues, la fréquence des mesures de tri par nucléide et l'étalonnage documenté des appareils de tri.",
+    "en": "Check the list of staff under extremity dosimetry and triage, ring position, triage frequency per nuclide and documented calibration of triage devices."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-ddd",
+   "date": "2025-11-20",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/b2cgHrtP5Kog/Directive_Valeurs-directrices-debits-de-dose-ambiante.pdf",
+   "title": {
+    "fr": "Directive OFSP : valeurs directrices pour les débits de dose ambiante (V1.2)",
+    "en": "FOPH directive: guidance values for ambient dose rates (V1.2)"
+   },
+   "summary": {
+    "fr": "Valeurs nettes (hors bruit de fond). En secteur contrôlé : < 10 µSv/h sans limitation de séjour, < 5 µSv/h au poste de travail fixe, < 25 µSv/h dans les lieux de passage. Hors secteur contrôlé dans l'entreprise : < 0,1 µSv/h séjour durable, < 0,5 µSv/h poste fixe, < 2,5 µSv/h passage. Hors entreprise : < 0,1 µSv/h en général.",
+    "en": "Net values (background subtracted). In controlled areas: < 10 µSv/h without occupancy limits, < 5 µSv/h at fixed workstations, < 25 µSv/h in transit areas. Outside controlled areas on site: < 0.1 µSv/h permanent occupancy, < 0.5 µSv/h fixed workstation, < 2.5 µSv/h transit. Off site: < 0.1 µSv/h generally."
+   },
+   "action": {
+    "fr": "Faire contrôler par l'expert en radioprotection les débits de dose mesurés dans chaque local par rapport à ces valeurs, en particulier les postes de travail fixes (< 5 µSv/h) et les locaux contigus.",
+    "en": "Have the radiation protection expert compare measured dose rates in each room with these values, especially fixed workstations (< 5 µSv/h) and adjacent rooms."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-xofigo",
+   "date": "2025-11-20",
+   "category": "theranostics",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/CweqQqYnaKYN/Directive-Elimination-Xofigo.pdf",
+   "title": {
+    "fr": "Directive OFSP : élimination des déchets de Xofigo (Ra-223) (V1.1)",
+    "en": "FOPH directive: disposal of Xofigo (Ra-223) waste (V1.1)"
+   },
+   "summary": {
+    "fr": "Décroissance 6 mois avant élimination (impureté Ac-227, T½ 21,8 ans). Déchets solides : au maximum 10 kg × LL par semaine et par autorisation, jusqu'à 50 flacons/semaine si Ac-227 < 0,7 Bq/ml confirmé par le fabricant ; < 0,1 µSv/h net à 10 cm, emballage étanche, surface < 1 CS. Rejets consignés et déclarés annuellement à l'OFSP.",
+    "en": "6-month decay before disposal (Ac-227 impurity, T½ 21.8 years). Solid waste: max 10 kg × LL per week per licence, up to 50 vials/week if Ac-227 < 0.7 Bq/ml confirmed by the manufacturer; < 0.1 µSv/h net at 10 cm, sealed packaging, surface < 1 CS. Releases recorded and reported annually to FOPH."
+   },
+   "action": {
+    "fr": "Vérifier la durée de stockage de 6 mois, le registre des rejets Xofigo et leur inclusion dans la déclaration annuelle à l'OFSP.",
+    "en": "Check the 6-month storage, the Xofigo release log and its inclusion in the annual FOPH report."
+   },
+   "access": "full",
+   "added": "2026-12-11T15:00:00+01:00"
+  }
+ ]
 }

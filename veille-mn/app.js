@@ -12,7 +12,7 @@
       sources_intro: 'Sources surveillées automatiquement.',
       disclaimer: 'Résumés et recommandations générés automatiquement à partir des documents sources. Ils ne remplacent pas la lecture du document original et doivent être validés avant toute application clinique.',
       all: 'Tout', action: 'Ce qu\'il faut faire désormais', isnew: 'Nouveau',
-      abstract_only: 'Résumé basé sur l\'abstract seul', empty: 'Aucun document pour ces filtres.',
+      abstract_only: 'Résumé basé sur l\'abstract seul', title_only: 'Fiche basée sur le titre seul', empty: 'Aucun document pour ces filtres.',
       empty_init: 'Remplissage initial en cours.', cempty: 'Aucun congrès pour ces filtres.',
       all_spec: 'Tous les domaines', unverified: 'date non confirmée', tbd: 'à annoncer',
       open: 'Ouvrir la source',
@@ -33,7 +33,7 @@
       sources_intro: 'Automatically monitored sources.',
       disclaimer: 'Summaries and recommendations are generated automatically from the source documents. They do not replace reading the original document and must be validated before any clinical use.',
       all: 'All', action: 'What to do from now on', isnew: 'New',
-      abstract_only: 'Summary based on abstract only', empty: 'No document matches these filters.',
+      abstract_only: 'Summary based on abstract only', title_only: 'Entry based on title only', empty: 'No document matches these filters.',
       empty_init: 'Initial loading in progress.', cempty: 'No congress matches these filters.',
       all_spec: 'All fields', unverified: 'date not confirmed', tbd: 'TBA',
       open: 'Open source',
@@ -122,6 +122,7 @@
           '<span>' + esc(i.source || '') + '</span>' +
           '<span>' + fmtDate(i.date) + '</span>' +
           (i.access === 'abstract' ? '<span class="badge abs">' + esc(t('abstract_only')) + '</span>' : '') +
+          (i.access === 'title' ? '<span class="badge abs">' + esc(t('title_only')) + '</span>' : '') +
         '</div>' +
         '<h3><a href="' + esc(i.url) + '" target="_blank" rel="noopener">' + esc(L(i.title)) + '</a></h3>' +
         '<p>' + esc(L(i.summary)) + '</p>' +
@@ -165,7 +166,7 @@
       }
       return '<tr' + (past ? ' class="past"' : '') + '>' +
         '<td>' + dates + (c.verified === false ? '<br><span class="unv">' + esc(t('unverified')) + '</span>' : '') + '</td>' +
-        '<td>' + (c.url ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) + '</a>' : esc(c.name)) + '</td>' +
+        '<td>' + (c.url ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) + '</a>' : esc(c.name)) + (c.note ? '<br><span class="unv">' + esc(L(c.note)) + '</span>' : '') + '</td>' +
         '<td>' + esc([c.city, c.country].filter(Boolean).join(', ')) + '</td>' +
         '<td>' + esc(t('cat')[c.specialty] || c.specialty || '') + '</td>' +
         '<td>' + dl + '</td></tr>';
