@@ -1,0 +1,245 @@
+{
+ "updated": "2026-12-11",
+ "sources": [
+  {
+   "id": "eanm-gl",
+   "name": "EANM Guidelines",
+   "category": "guidelines",
+   "url": "https://eanm.org/publications/guidelines/overview",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "snmmi-ps",
+   "name": "SNMMI Procedure Standards",
+   "category": "guidelines",
+   "url": "https://sites.snmmi.org/AM/Web/Clinical-Practice/Procedure-Standards/Procedure-Standards.aspx",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "snmmi-auc",
+   "name": "SNMMI Appropriate Use Criteria",
+   "category": "guidelines",
+   "url": "https://www.snmmi.org/auc",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "snmmi-ther",
+   "name": "SNMMI Therapy Guidelines",
+   "category": "guidelines",
+   "url": "https://sites.snmmi.org/Therapy/SNMMI-THERAPY/Therapy_Guidelines.aspx",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnc-gl",
+   "name": "ASNC Clinical Guidelines",
+   "category": "cardio",
+   "url": "https://www.asnc.org/clinical-guidelines-tools/clinical-guidelines/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "bnms-gl",
+   "name": "BNMS – EANM Guidelines",
+   "category": "guidelines",
+   "url": "https://www.bnms.org.uk/page/EANMGuidelines",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sgnm-pub",
+   "name": "SGNM – Publikationen",
+   "category": "sgnm",
+   "url": "https://nuklearmedizin.ch/publikationen/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sgnm-tarife",
+   "name": "SGNM – Tarife",
+   "category": "sgnm",
+   "url": "https://nuklearmedizin.ch/fachpersonen/tarife/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sgnm-chop",
+   "name": "SGNM – CHOP-Codes",
+   "category": "sgnm",
+   "url": "https://nuklearmedizin.ch/chop-codes/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sgnm-fach",
+   "name": "SGNM – Fachpersonen (Weiterbildung, Audits)",
+   "category": "sgnm",
+   "url": "https://nuklearmedizin.ch/fachpersonen/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sgnm-events",
+   "name": "SGNM – Veranstaltungen",
+   "category": "congress",
+   "url": "https://nuklearmedizin.ch/veranstaltungen/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sgnm-fortb",
+   "name": "SGNM – Fortbildungsveranstaltungen",
+   "category": "congress",
+   "url": "https://nuklearmedizin.ch/fortbildungsveranstaltungen/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "ofsp-dir",
+   "name": "OFSP / BAG – Directives radioprotection",
+   "category": "swiss",
+   "url": "https://www.bag.admin.ch/fr/radioprotection-directives",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "ofsp-med",
+   "name": "OFSP / BAG – Radioprotection établissements médicaux",
+   "category": "swiss",
+   "url": "https://www.bag.admin.ch/fr/informations-concernant-la-radioprotection-pour-les-etablissements-medicaux",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "ofsp-centres",
+   "name": "OFSP / BAG – Conditions centres de médecine nucléaire",
+   "category": "swiss",
+   "url": "https://www.bag.admin.ch/fr/conditions-pour-les-centres-de-medecine-nucleaire",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "ofsp-form",
+   "name": "OFSP / BAG – Formation radioprotection médecins nucléaires",
+   "category": "swiss",
+   "url": "https://www.bag.admin.ch/fr/formation-en-radioprotection-pour-medecins-nucleaires",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "swissmedic",
+   "name": "Swissmedic – Nouveaux médicaments autorisés",
+   "category": "swiss",
+   "url": "https://www.swissmedic.ch",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "pubmed",
+   "name": "PubMed – guidelines / consensus en médecine nucléaire",
+   "category": "guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "method": "query",
+   "verified": true
+  },
+  {
+   "id": "ejnmmi",
+   "name": "EJNMMI – Online First",
+   "category": "guidelines",
+   "url": "https://link.springer.com/journal/259",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "jnm",
+   "name": "Journal of Nuclear Medicine",
+   "category": "guidelines",
+   "url": "https://jnm.snmjournals.org",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "eanm-cong",
+   "name": "EANM Congress & Scientific Events",
+   "category": "congress",
+   "url": "https://eanm.org/congress-scientific-events/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "snmmi-am",
+   "name": "SNMMI Annual Meeting",
+   "category": "congress",
+   "url": "https://snmmi.org/AM",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "snmmi-ev",
+   "name": "SNMMI Upcoming Events",
+   "category": "congress",
+   "url": "https://snmmi.org/Web/Education-and-Meetings/Upcoming-Events.aspx",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "isrs",
+   "name": "ISRS 2027 – Society of Radiopharmaceutical Sciences",
+   "category": "radiopharmacy",
+   "url": "https://www.srsweb.org/isrs2027",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnc-am",
+   "name": "ASNC Annual Scientific Session",
+   "category": "cardio",
+   "url": "https://www.asnc.org/education-events/annual-scientific-session/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "icnc",
+   "name": "ICNC – International Conference on Nuclear Cardiology",
+   "category": "cardio",
+   "url": "https://eanm.org/congress-scientific-events/icnc/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "dgn",
+   "name": "DGN – Deutsche Gesellschaft für Nuklearmedizin",
+   "category": "congress",
+   "url": "https://nuklearmedizin.de",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "belnuc",
+   "name": "BELNUC",
+   "category": "congress",
+   "url": "https://belnuc-be.esh.netkey.at/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "bnms",
+   "name": "BNMS Spring Meeting",
+   "category": "congress",
+   "url": "https://www.bnms.org.uk",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "jsnm",
+   "name": "JSNM / JSNMT Annual Meeting (2026 edition site)",
+   "category": "congress",
+   "url": "https://www.c-linkage.co.jp/jsnm-jsnmt2026/en/",
+   "method": "diff",
+   "verified": true
+  }
+ ]
+}

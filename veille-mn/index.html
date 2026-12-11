@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille Médecine Nucléaire</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1 data-i18n="title">Veille Médecine Nucléaire</h1>
+    <p class="sub"><span data-i18n="updated">Dernière mise à jour</span> : <span id="updated">–</span></p>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button class="flag" data-lang="fr" title="Français" aria-label="Français">
+      <svg viewBox="0 0 3 2" width="28" height="19"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg>
+    </button>
+    <button class="flag" data-lang="en" title="English" aria-label="English">
+      <svg viewBox="0 0 60 30" width="28" height="19"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
+    </button>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="news" data-i18n="tab_news">Nouveautés</button>
+  <button class="tab" data-tab="congress" data-i18n="tab_congress">Congrès</button>
+  <button class="tab" data-tab="sources" data-i18n="tab_sources">Sources</button>
+</nav>
+
+<main>
+  <section id="news" class="panel active">
+    <div class="filters">
+      <input type="search" id="q" data-i18n-ph="search" placeholder="Rechercher…">
+      <select id="period">
+        <option value="0" data-i18n="p_all">Toute la période</option>
+        <option value="7" data-i18n="p_7">7 derniers jours</option>
+        <option value="30" data-i18n="p_30">30 derniers jours</option>
+        <option value="365" data-i18n="p_365">12 derniers mois</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="onlyNew"> <span data-i18n="only_new">Nouveau depuis ma dernière visite</span></label>
+    </div>
+    <div class="chips" id="cats"></div>
+    <div id="newsList" class="list"></div>
+  </section>
+
+  <section id="congress" class="panel">
+    <div class="filters">
+      <input type="search" id="cq" data-i18n-ph="search" placeholder="Rechercher…">
+      <select id="cspec"></select>
+      <label class="chk"><input type="checkbox" id="cpast"> <span data-i18n="show_past">Afficher les congrès passés</span></label>
+    </div>
+    <div class="tablewrap">
+      <table class="ctable">
+        <thead><tr>
+          <th data-i18n="c_dates">Dates</th>
+          <th data-i18n="c_name">Congrès</th>
+          <th data-i18n="c_place">Lieu</th>
+          <th data-i18n="c_spec">Domaine</th>
+          <th data-i18n="c_abs">Deadline abstracts</th>
+        </tr></thead>
+        <tbody id="congList"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sources" class="panel">
+    <p data-i18n="sources_intro">Sources surveillées automatiquement.</p>
+    <ul id="srcList" class="srclist"></ul>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="disclaimer">Résumés et recommandations générés automatiquement à partir des documents sources. Ils ne remplacent pas la lecture du document original et doivent être validés avant toute application clinique.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
