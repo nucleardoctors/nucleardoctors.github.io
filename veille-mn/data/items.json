@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:30:00+01:00",
+ "updated": "2026-12-12T06:00:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -28,22 +28,22 @@
    "date": "2026-12-01",
    "category": "guidelines",
    "source": "SNMMI / EANM / ACNM / ANZSNM – J Nucl Med, J Nucl Med Technol",
-   "url": "https://doi.org/10.2967/jnumed.126.273689",
-   "doi": "10.2967/jnumed.126.273689",
+   "url": "https://doi.org/10.2967/jnmt.126.273453",
+   "doi": "10.2967/jnmt.126.273453",
    "title": {
     "fr": "Procedure standard / guideline SNMMI/EANM/ACNM/ANZSNM pour la scintigraphie pulmonaire de ventilation-perfusion",
     "en": "SNMMI/EANM/ACNM/ANZSNM procedure standard/guideline for ventilation-perfusion pulmonary scintigraphy"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé. Version complète : J Nucl Med Technol, doi 10.2967/jnmt.126.273453. L'OFSP a aussi publié une directive sur la scintigraphie de ventilation (20.04.2026).",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised. Full version: J Nucl Med Technol, doi 10.2967/jnmt.126.273453. FOPH also published a directive on ventilation scintigraphy (20.04.2026)."
+    "fr": "Texte complet (J Nucl Med Technol 2026;54(4):348, open access) lu jusqu'à la section IX. Indications : EP aiguë, subaiguë ou récidivante, dépistage/diagnostic de l'HTPTEC, suivi d'EP, bilan pré-intervention et transplantation ; perfusion seule chez la femme enceinte ou l'enfant, ou si risque de transmission aérienne. La SPECT est la technique préférée (VPN 97–99 %, taux indéterminé généralement < 5 %) ; le planaire est un substitut. MAA adulte 40–150 MBq (≈ 200–220 MBq après ventilation au Tc-99m), 200 000–700 000 particules, jamais < 100 000 ; enfant 1,1 MBq/kg (min. 15 MBq) ou 2,6 MBq/kg après ventilation Tc-99m. Technegas ou DTPA : ≈ 20–40 MBq déposés dans les poumons. Rapport de comptage perfusion/ventilation ≥ 4 (idéalement 5). CT basse dose optionnel ≈ 1–2 mSv. Interprétation SPECT selon critères EANM, ternaire : positif si discordance ≥ 1 segment ou 2 sous-segments de forme vasculaire ; PISAPED binaire pour perfusion seule. Grossesse : activité réduite, ventilation souvent omise ; allaitement interrompu après la perfusion (durée non précisée).",
+    "en": "Full text (J Nucl Med Technol 2026;54(4):348, open access) read up to section IX. Indications: acute, subacute or recurrent PE, CTEPH screening/diagnosis, PE follow-up, pre-intervention and transplant assessment; perfusion only in pregnancy or children, or when airborne transmission is a risk. SPECT is the preferred technique (NPV 97–99%, indeterminate rate generally < 5%); planar is a substitute. Adult MAA 40–150 MBq (≈ 200–220 MBq after Tc-99m ventilation), 200,000–700,000 particles, never < 100,000; children 1.1 MBq/kg (min 15 MBq) or 2.6 MBq/kg after Tc-99m ventilation. Technegas or DTPA: ≈ 20–40 MBq deposited in lungs. Perfusion/ventilation count ratio ≥ 4 (ideally 5). Optional low-dose CT ≈ 1–2 mSv. SPECT reading with EANM criteria, trinary: positive if mismatch ≥ 1 segment or 2 subsegments in a vascular pattern; binary PISAPED for perfusion only. Pregnancy: reduced activity, ventilation often omitted; breastfeeding interrupted after perfusion (duration not specified)."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Privilégier la V/Q SPECT (± CT basse dose) au planaire ; adopter le compte rendu ternaire selon les critères EANM ; vérifier activités MAA, nombre de particules (≥ 100 000) et rapport de comptage Q/V ≥ 4 dans le protocole ; protocole perfusion seule (PISAPED) pour la grossesse ; appliquer en parallèle la directive OFSP sur la ventilation (20.04.2026).",
+    "en": "Prefer V/Q SPECT (± low-dose CT) over planar; adopt trinary reporting with EANM criteria; check MAA activities, particle number (≥ 100,000) and Q/V count ratio ≥ 4 in the protocol; perfusion-only protocol (PISAPED) for pregnancy; apply the FOPH ventilation directive (20 Apr 2026) alongside."
    },
-   "access": "title",
-   "added": "2026-12-11T15:00:00+01:00"
+   "access": "full",
+   "added": "2026-12-12T06:00:00+01:00"
   },
   {
    "id": "pm-43126707",
@@ -892,6 +892,111 @@
    },
    "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-extremites",
+   "date": "2026-05-01",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/X8JJPJFXAtYU/Directive-Dosimetrie-des-extremites.pdf",
+   "title": {
+    "fr": "Directive OFSP : dosimétrie des extrémités lors de la manipulation de sources radioactives non scellées (V1.1)",
+    "en": "FOPH directive: extremity dosimetry when handling unsealed radioactive sources (V1.1)"
+   },
+   "summary": {
+    "fr": "Selon l'art. 12 ODosim, un dosimètre d'extrémités s'ajoute au dosimètre corps entier pour les travaux avec sources non scellées pouvant donner des débits de dose élevés aux mains. Dosimètre TLD bague sur la phalange médiane de l'index ou du majeur, face interne, main gauche pour les droitiers (droite pour les gauchers). Lecture multipliée par un facteur de correction de 5 ; facteurs individuels possibles avec l'accord de l'autorité. Le titulaire annonce au service de dosimétrie les personnes concernées et leurs facteurs. Formation initiale puis tous les 5 ans ; l'expert analyse régulièrement les doses et investigue les valeurs mensuelles élevées. Émetteurs bêta (Y-90, Lu-177) : entraînement à froid avant tout nouveau radiopharmaceutique, jamais de contact direct avec flacons/seringues non blindés, protège-seringue en plexiglas de 1 cm, gants plombés recommandés (jusqu'à 60 % de réduction pour Y-90), double gants nitrile/vinyle, contrôle de contamination des mains entre les étapes. TEP (F-18) : blindage plomb lourd, remplissage depuis un conteneur blindé fermé, distribution automatisée suggérée en cas de volume élevé.",
+    "en": "Under art. 12 of the Dosimetry Ordinance, an extremity dosimeter is required in addition to the whole-body dosimeter for work with unsealed sources that may cause high hand dose rates. TLD ring on the middle phalanx of the index or middle finger, palm side, left hand for right-handers (right hand for left-handers). Reading multiplied by a correction factor of 5; individual factors allowed with the authority's agreement. The licence holder reports the persons concerned and their factors to the dosimetry service. Initial training then every 5 years; the radiation protection expert regularly analyses doses and investigates high monthly values. Beta emitters (Y-90, Lu-177): cold training before any new radiopharmaceutical, never touch unshielded vials/syringes, 1 cm plexiglass syringe shields, lead rubber gloves recommended (up to 60% reduction for Y-90), double nitrile/vinyl gloves, hand contamination checks between steps. PET (F-18): heavy lead shielding, filling from a closed shielded container, automated dispensing suggested for high volumes."
+   },
+   "action": {
+    "fr": "Vérifier que tout le personnel manipulant des sources non scellées porte une bague TLD au bon doigt et sur la bonne main ; appliquer le facteur 5 (ou faire valider des facteurs individuels par l'OFSP) ; annoncer les personnes au service de dosimétrie ; organiser l'analyse périodique des doses d'extrémités par l'expert ; contrôler protège-seringues 1 cm plexiglas, pinces, gants et entraînement à froid avant l'introduction d'un nouveau radiopharmaceutique bêta.",
+    "en": "Check that all staff handling unsealed sources wear a TLD ring on the correct finger and hand; apply the factor of 5 (or have individual factors approved by FOPH); report the persons to the dosimetry service; set up periodic review of extremity doses by the expert; check 1 cm plexiglass syringe shields, forceps, gloves and cold training before introducing any new beta radiopharmaceutical."
+   },
+   "access": "full",
+   "added": "2026-12-12T06:00:00+01:00"
+  },
+  {
+   "id": "ofsp-sentinelles",
+   "date": "2026-09-01",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/0mTyuHs2cPFS/Wegleitung-Sentinel-Lymphknoten.pdf",
+   "title": {
+    "fr": "Directive OFSP : marquage et biopsie des ganglions lymphatiques sentinelles (V1)",
+    "en": "FOPH directive: sentinel lymph node marking and biopsy (V1)"
+   },
+   "summary": {
+    "fr": "Marquage au Tc-99m (microcolloïdes) pour mélanome, cancer du sein, carcinome du pénis, carcinome épidermoïde de la cavité buccale et carcinome vulvaire. Le marquage (injection comprise) requiert une autorisation OFSP que seul un service de médecine nucléaire peut remplir, et n'est réalisé que par un médecin titulaire du titre fédéral en médecine nucléaire. La biopsie et l'examen pathologique ne nécessitent pas d'autorisation, mais le chapitre 3 ORaP s'applique. Doses du personnel de bloc et de pathologie < 1 mSv/an : pas de dosimétrie individuelle. Tissu > 100 kBq traité comme radioactif (env. 0,2 µSv/h à 10 cm). Élimination conventionnelle seulement si ≤ 0,1 µSv/h à 10 cm, activité < LL (100 Bq/g) ou < 100 kBq, et emballage sans risque de contamination ; sinon stockage pour décroissance. Contrôle de contamination des personnes, instruments et salle en fin d'intervention, moniteurs disponibles au bloc, instructions écrites y compris incidents.",
+    "en": "Tc-99m microcolloid marking for melanoma, breast cancer, penile carcinoma, oral cavity squamous cell carcinoma and vulvar carcinoma. Marking (including injection) requires a FOPH licence that only a nuclear medicine service can meet, and is performed only by a physician holding the federal specialist title in nuclear medicine. Biopsy and pathology need no licence, but ORaP chapter 3 applies. OR and pathology staff doses < 1 mSv/year: no individual dosimetry. Tissue > 100 kBq treated as radioactive (about 0.2 µSv/h at 10 cm). Conventional disposal only if ≤ 0.1 µSv/h at 10 cm, activity < release limit (100 Bq/g) or < 100 kBq, and packaging without contamination risk; otherwise decay storage. Contamination check of persons, instruments and room at end of surgery, monitors available in the OR, written instructions including incidents."
+   },
+   "action": {
+    "fr": "Vérifier que l'autorisation OFSP couvre le marquage sentinelle et que seuls des médecins nucléaristes injectent ; fournir au bloc et à la pathologie une information radioprotection et des instructions écrites (y compris incidents) ; s'assurer qu'un moniteur de contamination est disponible au bloc et que le contrôle de fin d'intervention est fait ; appliquer les critères d'élimination (0,1 µSv/h à 10 cm, 100 Bq/g ou 100 kBq) aux pièces opératoires et déchets.",
+    "en": "Check that the FOPH licence covers sentinel node marking and that only nuclear medicine physicians inject; give OR and pathology staff radiation protection information and written instructions (including incidents); ensure a contamination monitor is available in the OR and the end-of-surgery check is done; apply the disposal criteria (0.1 µSv/h at 10 cm, 100 Bq/g or 100 kBq) to specimens and waste."
+   },
+   "access": "full",
+   "added": "2026-12-12T06:00:00+01:00"
+  },
+  {
+   "id": "sgnm-merkblatt-rnt-2026",
+   "date": "2026-01",
+   "category": "sgnm",
+   "source": "SGNM (document OFSP/BAG) – Publikationen",
+   "url": "https://nuklearmedizin.ch/wp-content/uploads/2026/01/2026_Patientenmerkblatt_Strahlenschutz_Radionuklidtherapie_DE-1.pdf",
+   "title": {
+    "fr": "Fiches patients 2026 : radioprotection à la sortie après radiothérapie métabolique (Lu-177, I-131)",
+    "en": "2026 patient leaflets: radiation protection on discharge after radionuclide therapy (Lu-177, I-131)"
+   },
+   "summary": {
+    "fr": "Trois fiches en allemand émises par l'OFSP, publiées sur le site SGNM (fichier déposé en janvier 2026, date de version non indiquée). Lu-177 et I-131 pour hyperthyroïdie/goitre : dormir seul 2 semaines ; distance ≥ 2 m et contacts proches < 15 min/jour pendant 1 semaine (proches, collègues) et 3 semaines (enfants, femmes enceintes) ; hygiène des toilettes (double chasse), déchets et information des soignants pendant 3 semaines ; transports publics ≤ 4 h par trajet pendant 1 semaine ; pas de conception pendant 6 mois. Lu-177 : couches/protections laissées au service de médecine nucléaire. I-131 pour carcinome thyroïdien : dormir seul 4 jours ; distance 4 jours (proches, collègues) et 5 jours (enfants, femmes enceintes) ; hygiène et déchets 1 semaine ; transports ≤ 4 h pendant 1 jour ; pas de conception pendant 6 mois.",
+    "en": "Three German-language leaflets issued by FOPH, posted on the SGNM site (file uploaded January 2026, version date not stated). Lu-177 and I-131 for hyperthyroidism/goitre: sleep alone 2 weeks; distance ≥ 2 m and close contact < 15 min/day for 1 week (relatives, colleagues) and 3 weeks (children, pregnant women); toilet hygiene (double flush), waste and informing caregivers for 3 weeks; public transport ≤ 4 h per trip for 1 week; no conception for 6 months. Lu-177: diapers/pads left in the nuclear medicine department. I-131 for thyroid carcinoma: sleep alone 4 days; distance 4 days (relatives, colleagues) and 5 days (children, pregnant women); hygiene and waste 1 week; transport ≤ 4 h for 1 day; no conception for 6 months."
+   },
+   "action": {
+    "fr": "Remplacer les fiches de sortie locales par ces versions 2026 (ou aligner leur contenu) pour les traitements Lu-177 et I-131 ; remettre la fiche correspondant à l'indication ; prévoir la collecte des couches/protections des patients Lu-177 au service. Les fiches lues sont en allemand ; vérifier l'existence de versions FR/IT avant usage en Suisse romande ou italienne.",
+    "en": "Replace local discharge leaflets with these 2026 versions (or align their content) for Lu-177 and I-131 treatments; hand out the leaflet matching the indication; arrange collection of Lu-177 patients' diapers/pads in the department. The leaflets read are in German; check whether FR/IT versions exist before use in French- or Italian-speaking Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-12T06:00:00+01:00"
+  },
+  {
+   "id": "asnc-pet-indications-2026",
+   "date": "2026-01-26",
+   "category": "cardio",
+   "source": "ASNC – J Nucl Cardiol (position statement)",
+   "url": "https://www.journalofnuclearcardiology.org/article/S1071-3581(25)00493-3/fulltext",
+   "title": {
+    "fr": "Indications cliniques de la TEP de perfusion myocardique et de la quantification du débit sanguin myocardique : position ASNC",
+    "en": "Clinical indications for PET myocardial perfusion imaging and myocardial blood flow quantification: an ASNC position statement"
+   },
+   "summary": {
+    "fr": "Article non lu (page du journal inaccessible). D'après le communiqué ASNC du 26.1.2026 : lorsque disponible, la TEP cardiaque avec débit sanguin myocardique est recommandée pour tous les patients suspects de coronaropathie candidats à une imagerie de perfusion ; selon l'auteur principal, aucun scénario clinique ni sous-groupe n'en est exclu. Justification : précision diagnostique, stratification du risque, faible irradiation, guidelines américaines et européennes sur la douleur thoracique et le syndrome coronarien chronique.",
+    "en": "Article not read (journal page inaccessible). According to the ASNC press release of 26 Jan 2026: when available, cardiac PET with myocardial blood flow is recommended for all patients with suspected coronary artery disease who are candidates for perfusion imaging; per the lead author, no clinical scenario or subgroup is excluded. Rationale: diagnostic accuracy, risk stratification, low radiation exposure, US and European chest pain and chronic coronary disease guidelines."
+   },
+   "action": {
+    "fr": "Lire le document complet avant toute modification ; dans les centres équipés, réévaluer la place de la TEP de perfusion avec quantification du débit par rapport à la SPECT dans les filières coronaires.",
+    "en": "Read the full document before any change; in equipped centres, reassess the role of perfusion PET with flow quantification versus SPECT in coronary pathways."
+   },
+   "access": "title",
+   "added": "2026-12-12T06:00:00+01:00"
+  },
+  {
+   "id": "sgnm-lu-psma-it-registry",
+   "date": "2026-09",
+   "category": "theranostics",
+   "source": "SGNM – Publikationen (Lancet Med Imaging Theranostics)",
+   "url": "https://www.thelancet.com/journals/lanmit/article/PIIS3117-4523(26)00010-9/fulltext",
+   "title": {
+    "fr": "[177Lu]Lu-PSMA-I&T dans le CPRCm : étude de registre prospective multicentrique suisse",
+    "en": "[177Lu]Lu-PSMA-I&T in mCRPC: prospective multicentre Swiss registry study"
+   },
+   "summary": {
+    "fr": "Étude (pas une recommandation), mise en avant par la SGNM. Article et abstract non lus (page inaccessible). D'après Diagnostic Imaging (8.9.2026) : 333 patients, suivi médian 12 mois ; PSA50 > 44 %, PSA90 17,9 % ; survie sans progression PSA médiane 4,8 mois, survie globale médiane 13,2 mois ; arrêt pour toxicité 5 %, réduction de dose 7 % ; pas de toxicité rénale ≥ grade 3 ; xérostomie 15 % ; lymphopénie grade 3 21,1 % ; aucun décès lié au traitement. Limites : registre à un bras, pas de dosimétrie systématique.",
+    "en": "Study (not a recommendation), highlighted by SGNM. Article and abstract not read (page inaccessible). According to Diagnostic Imaging (8 Sep 2026): 333 patients, median follow-up 12 months; PSA50 > 44%, PSA90 17.9%; median PSA progression-free survival 4.8 months, median overall survival 13.2 months; discontinuation for toxicity 5%, dose reduction 7%; no grade ≥ 3 renal toxicity; xerostomia 15%; grade 3 lymphopenia 21.1%; no treatment-related deaths. Limits: single-arm registry, no systematic dosimetry."
+   },
+   "action": {
+    "fr": "Aucune recommandation nouvelle. Données suisses utilisables pour l'information des patients traités par Lu-PSMA-I&T ; lire l'article original avant de les citer.",
+    "en": "No new recommendation. Swiss data usable for informing patients treated with Lu-PSMA-I&T; read the original article before citing them."
+   },
+   "access": "title",
+   "added": "2026-12-12T06:00:00+01:00"
   }
  ]
 }

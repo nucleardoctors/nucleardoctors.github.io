@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:30:00+01:00",
+ "updated": "2026-12-12T06:00:00+01:00",
  "congresses": [
   {
    "name": "Human Amyloid Imaging (HAI) 2027",
@@ -162,12 +162,12 @@
   {
    "name": "ANZSNM 57th Annual Scientific Meeting 2027",
    "specialty": "general",
-   "start": null,
-   "end": null,
-   "city": "",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "city": "Gold Coast",
    "country": "Australie / Australia",
    "url": "https://anzsnmconference.com/",
-   "verified": false
+   "verified": true
   },
   {
    "name": "ICNC 2028 – International Conference on Nuclear Cardiology",
