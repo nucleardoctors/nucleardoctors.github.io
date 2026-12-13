@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:00:00+01:00",
+ "updated": "2026-12-13",
  "items": [
   {
    "id": "pm-43132521",
@@ -997,6 +997,246 @@
    },
    "access": "title",
    "added": "2026-12-12T06:00:00+01:00"
+  },
+  {
+   "id": "eanmj-tau-pet-2026",
+   "date": "2026-03-30",
+   "category": "neuro",
+   "source": "EANM / SNMMI – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2026.100214",
+   "doi": "10.1016/j.eanmj.2026.100214",
+   "title": {
+    "fr": "Recommandations conjointes EANM/SNMMI sur l'utilisation de la TEP tau dans la maladie d'Alzheimer",
+    "en": "Joint EANM/SNMMI recommendations on the use of tau PET imaging in Alzheimer's disease"
+   },
+   "summary": {
+    "fr": "Texte complet (PDF SNMMI, EANM J 2026;3:100214, en ligne 30.3.2026) lu sauf la fin des références. Indications les plus utiles : TCL ou démence < 65 ans avec suspicion de pathologie Alzheimer, présentations atypiques, pronostic du TCL/démence, éligibilité à une thérapie anti-amyloïde approuvée ; évaluation préalable par un expert des démences. Valeur incertaine : forme amnésique ≥ 65 ans, suivi de la progression, Lewy prodromique, suivi de la réponse aux anti-amyloïdes. Inappropriée : usages non médicaux, substitut au génotypage. Protocoles par traceur (ex. flortaucipir 370 MBq, début ≈ 80 min, 20 min ; MK-6240 180–250 MBq, 90–110 min ; PI-2620 185 MBq, 30–75 min). Lecture : méthode binaire approuvée FDA/EMA pour le flortaucipir (≈ 1,65 × cervelet), positive si fixation temporale postéro-latérale, pariétale ou occipitale ; négative si limitée au temporal médial. Quantification : SUVR, référence cervelet inférieur ; correction de volume partiel optionnelle ; outils d'harmonisation (CenTauR) pas encore recommandés. Compte rendu : positif/négatif, compatible avec une tauopathie Alzheimer, « tauopathie précoce possible » si signal temporal médial seul. Charge tau intermédiaire possiblement plus favorable pour les anti-amyloïdes (données donanemab).",
+    "en": "Full text (SNMMI PDF, EANM J 2026;3:100214, online 30 Mar 2026) read except the end of the references. Most useful indications: MCI or dementia < 65 years with suspected AD pathology, atypical presentations, prognosis of MCI/dementia, eligibility for an approved anti-amyloid therapy; prior assessment by a dementia expert. Uncertain value: amnestic presentation ≥ 65 years, tracking progression, prodromal Lewy body disease, monitoring anti-amyloid response. Inappropriate: non-medical uses, substitute for genotyping. Tracer-specific protocols (e.g. flortaucipir 370 MBq, start ≈ 80 min, 20 min; MK-6240 180–250 MBq, 90–110 min; PI-2620 185 MBq, 30–75 min). Reading: FDA/EMA-approved binary method for flortaucipir (≈ 1.65 × cerebellum), positive if posterolateral temporal, parietal or occipital uptake; negative if limited to medial temporal lobe. Quantification: SUVR, inferior cerebellar reference; partial-volume correction optional; harmonisation tools (CenTauR) not yet recommended. Report: positive/negative, consistent with AD tauopathy, 'possible early tauopathy' if medial temporal signal only. Intermediate tau load possibly more favourable for anti-amyloid therapy (donanemab data)."
+   },
+   "action": {
+    "fr": "Si la TEP tau est proposée : restreindre aux indications « appropriées » après évaluation par un spécialiste des démences ; adopter le protocole du traceur utilisé et la lecture visuelle validée (binaire pour le flortaucipir) ; SUVR avec référence cervelet inférieur ; structurer le compte rendu selon le modèle proposé ; ne pas utiliser la TEP tau pour le suivi de réponse aux anti-amyloïdes en routine.",
+    "en": "If tau PET is offered: restrict to 'appropriate' indications after assessment by a dementia specialist; adopt the tracer's protocol and validated visual read (binary for flortaucipir); SUVR with inferior cerebellar reference; structure the report as proposed; do not use tau PET for routine monitoring of anti-amyloid response."
+   },
+   "access": "full",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmj-lvv-pmr-2026",
+   "date": "2026-08-25",
+   "category": "guidelines",
+   "source": "EANM / SNMMI / ASNC / CANM / ANZSNM, endorsed by CSNM – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2026.100243",
+   "doi": "10.1016/j.eanmj.2026.100243",
+   "title": {
+    "fr": "Guideline actualisée EANM/SNMMI/ASNC/CANM/ANZSNM : TEP/TDM(A) au [18F]FDG dans la vascularite des gros vaisseaux et la pseudopolyarthrite rhizomélique",
+    "en": "Updated EANM/SNMMI/ASNC/CANM/ANZSNM procedural guideline: [18F]FDG-PET/CT(A) in large vessel vasculitis and polymyalgia rheumatica"
+   },
+   "summary": {
+    "fr": "Mise à jour de la recommandation conjointe de 2018. Seuls le titre, les sociétés et la date (25.8.2026, page EANM) sont connus ; article (ScienceDirect) non accessible, abstract non lu.",
+    "en": "Update of the 2018 joint recommendation. Only the title, societies and date (25 Aug 2026, EANM page) are known; article (ScienceDirect) not accessible, abstract not read."
+   },
+   "action": {
+    "fr": "Lire le document et comparer avec le protocole local TEP-FDG vascularite/PPR (version 2018) avant toute modification.",
+    "en": "Read the document and compare with the local FDG-PET vasculitis/PMR protocol (2018 version) before any change."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmj-fm7-alzheimer-2026",
+   "date": "2026",
+   "category": "neuro",
+   "source": "EANM Focus Meeting 7 – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2026.100250",
+   "doi": "10.1016/j.eanmj.2026.100250",
+   "title": {
+    "fr": "Consensus EANM Focus Meeting 7 : imagerie moléculaire et biomarqueurs fluides dans la maladie d'Alzheimer",
+    "en": "EANM Focus Meeting 7 consensus: molecular imaging and fluid biomarkers in Alzheimer's disease"
+   },
+   "summary": {
+    "fr": "Consensus sur le rôle de l'imagerie moléculaire et des biomarqueurs fluides pour le diagnostic, l'éligibilité au traitement et le suivi dans la maladie d'Alzheimer (sujet d'après le site du Focus Meeting). Énoncés de consensus non lus (article ScienceDirect inaccessible).",
+    "en": "Consensus on the role of molecular imaging and fluid biomarkers for diagnosis, treatment eligibility and monitoring in Alzheimer's disease (topic per the Focus Meeting website). Consensus statements not read (ScienceDirect article not accessible)."
+   },
+   "action": {
+    "fr": "Lire les énoncés avant de les intégrer aux filières mémoire, en parallèle des recommandations EANM/SNMMI sur la TEP tau (2026).",
+    "en": "Read the statements before integrating them into memory-clinic pathways, alongside the EANM/SNMMI tau PET recommendations (2026)."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "lanonc-bone-sarcoma-2026",
+   "date": "2026-07",
+   "category": "oncology",
+   "source": "FOSTER / Euro Ewing Consortium / ESPR / EANM – Lancet Oncol",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00141-5",
+   "doi": "10.1016/S1470-2045(26)00141-5",
+   "title": {
+    "fr": "Guideline européenne d'imagerie de l'ostéosarcome et du sarcome d'Ewing primaires, pédiatriques et adultes",
+    "en": "European guideline for imaging of primary paediatric and adult osteosarcoma and Ewing sarcoma"
+   },
+   "summary": {
+    "fr": "Article et abstract non lus (Lancet inaccessible). D'après AuntMinnieEurope (20.7.2026) : revue systématique et déclaration commune (FOSTER, Euro Ewing Consortium, ESPR, EANM), 36 experts, 32 recommandations de consensus selon la méthode IGHG. Bilan métastatique osseux : preuves non concluantes, pas de consensus sur la supériorité de l'IRM corps entier, de la scintigraphie osseuse ou de la TEP/TDM-FDG. Réponse au traitement : aucun index métabolique ni paramètre IRM validé. Surveillance : données insuffisantes pour fixer une fréquence.",
+    "en": "Article and abstract not read (Lancet not accessible). According to AuntMinnieEurope (20 Jul 2026): systematic review and joint statement (FOSTER, Euro Ewing Consortium, ESPR, EANM), 36 experts, 32 consensus recommendations using IGHG methodology. Skeletal metastatic staging: inconclusive evidence, no consensus on superiority of whole-body MRI, bone scintigraphy or FDG PET/CT. Response: no validated metabolic index or MRI parameter. Surveillance: insufficient data to set a frequency."
+   },
+   "action": {
+    "fr": "Aucune modification sur la base de cette fiche ; lire les 32 recommandations avant d'adapter le bilan TEP/scintigraphique des sarcomes osseux.",
+    "en": "No change based on this entry; read the 32 recommendations before adapting PET/scintigraphy work-up of bone sarcomas."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmj-fm6-breast-2025",
+   "date": "2025-09-20",
+   "category": "oncology",
+   "source": "EANM Focus Meeting 6 (endorsed by EUSOBI, ESSO, ESTRO, EuropaDonna) – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2025.100004",
+   "doi": "10.1016/j.eanmj.2025.100004",
+   "title": {
+    "fr": "Consensus EANM Focus Meeting 6 sur l'imagerie moléculaire du cancer du sein",
+    "en": "EANM Focus Meeting 6 consensus on molecular imaging in breast cancer"
+   },
+   "summary": {
+    "fr": "Texte complet (dépôt institutionnel, EANM J 2025;1:100004, en ligne 20.9.2025) lu en grande partie. Delphi : TEP/TDM-FDG pour le bilan systémique du carcinome NST de stade clinique ≥ IIB (96 %), en cas de TDM/scintigraphie équivoque au stade < IIB (96 %) ; peut remplacer TDM injectée + scintigraphie osseuse (96 %) ; recommandée en cas de suspicion de récidive et pour confirmer une maladie oligométastatique (96 %) ; examen ≥ 10 jours (idéalement 15) après la dernière chimio/hormonothérapie (79 %). FES : complément en récidive RE+ ; FDG préféré au FES dans le lobulaire, FES si indéterminé (61 %). FAPI possiblement préférable dans le lobulaire mais validation nécessaire. Ganglion sentinelle maintenu même sans fixation axillaire FDG ; fixation axillaire FDG à confirmer histologiquement ; double traceur recommandé (83 %). Réponse : même modalité avant/après, PERCIST ou EORTC (92 %). 89Zr-trastuzumab : pas de consensus.",
+    "en": "Full text (institutional repository, EANM J 2025;1:100004, online 20 Sep 2025) largely read. Delphi: FDG PET/CT for systemic staging of NST carcinoma clinical stage ≥ IIB (96%), when CT/bone scan equivocal at stage < IIB (96%); may replace contrast CT + bone scan (96%); recommended for suspected recurrence and to confirm oligometastatic disease (96%); scan ≥ 10 days (ideally 15) after last chemo/endocrine therapy (79%). FES: complement in ER+ recurrence; FDG preferred over FES in lobular cancer, FES if indeterminate (61%). FAPI possibly preferable in lobular cancer but needs validation. Sentinel node still indicated without FDG axillary uptake; FDG axillary uptake to be confirmed histologically; dual tracer recommended (83%). Response: same modality before/after, PERCIST or EORTC (92%). 89Zr-trastuzumab: no consensus."
+   },
+   "action": {
+    "fr": "Proposer la TEP/TDM-FDG en bilan initial dès le stade clinique IIB (NST) et en remplacement de TDM + scintigraphie osseuse ; programmer ≥ 10–15 jours après chimio/hormonothérapie ; utiliser PERCIST/EORTC et la même modalité avant/après ; ne pas omettre le ganglion sentinelle sur la base d'une TEP négative ; double traceur pour le sentinelle.",
+    "en": "Offer FDG PET/CT for initial staging from clinical stage IIB (NST) and as replacement of CT + bone scan; schedule ≥ 10–15 days after chemo/endocrine therapy; use PERCIST/EORTC and the same modality before/after; do not omit sentinel node based on negative PET; dual tracer for sentinel node."
+   },
+   "access": "full",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmj-fdg-tumour-v3-2025",
+   "date": "2025",
+   "category": "oncology",
+   "source": "EANM – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2025.100006",
+   "doi": "10.1016/j.eanmj.2025.100006",
+   "title": {
+    "fr": "TEP/TDM au [18F]FDG : guideline de procédure EANM pour l'imagerie tumorale, version 3.0",
+    "en": "[18F]FDG PET/CT: EANM procedure guidelines for tumour imaging, version 3.0"
+   },
+   "summary": {
+    "fr": "Remplace la version 2.0 (2015). Seuls le titre, les auteurs principaux (Boellaard et al.) et l'année sont connus ; article (ScienceDirect) et abstract non lus.",
+    "en": "Replaces version 2.0 (2015). Only the title, lead authors (Boellaard et al.) and year are known; article (ScienceDirect) and abstract not read."
+   },
+   "action": {
+    "fr": "Lire le document et mettre à jour le protocole TEP-FDG oncologique (préparation, activités, acquisition, accréditation EARL) qui se réfère encore à la version 2.0.",
+    "en": "Read the document and update the oncological FDG PET protocol (preparation, activities, acquisition, EARL accreditation) still referring to version 2.0."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmi-paed-bone-2025",
+   "date": "2025-10-10",
+   "category": "guidelines",
+   "source": "EANM / SNMMI – EANM Innovation",
+   "url": "https://doi.org/10.1016/j.eanmi.2025.100009",
+   "doi": "10.1016/j.eanmi.2025.100009",
+   "title": {
+    "fr": "Guideline de procédure conjointe EANM/SNMMI : imagerie osseuse hybride pédiatrique aux radiopharmaceutiques marqués au 99mTc et au [18F]fluorure",
+    "en": "Joint EANM/SNMMI procedural guideline for paediatric bone hybrid imaging with 99mTc-labelled radiopharmaceuticals and [18F]fluoride"
+   },
+   "summary": {
+    "fr": "Remplace la guideline pédiatrique de 2010. Seuls le titre, les sociétés et la date de mise en ligne SNMMI (10.10.2025) sont connus ; article et abstract non lus (ScienceDirect inaccessible).",
+    "en": "Replaces the 2010 paediatric guideline. Only the title, societies and SNMMI posting date (10 Oct 2025) are known; article and abstract not read (ScienceDirect not accessible)."
+   },
+   "action": {
+    "fr": "Lire le document et réviser le protocole de scintigraphie osseuse/TEP-NaF pédiatrique (activités, SPECT/CT).",
+    "en": "Read the document and revise the paediatric bone scan / NaF PET protocol (activities, SPECT/CT)."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmi-facet-spine-2025",
+   "date": "2025-09-20",
+   "category": "guidelines",
+   "source": "EANM / ESNR / EUROSPINE – EANM Innovation",
+   "url": "https://doi.org/10.1016/j.eanmi.2025.100002",
+   "doi": "10.1016/j.eanmi.2025.100002",
+   "title": {
+    "fr": "Guideline de consensus EANM/ESNR/EUROSPINE : SPECT/CT osseuse dans l'arthropathie facettaire suspectée et les affections rachidiennes postopératoires non infectieuses (partie 2)",
+    "en": "Joint EANM/ESNR/EUROSPINE consensus guideline: bone SPECT/CT in suspected facet joint arthropathy and non-infectious postoperative spine conditions (part 2)"
+   },
+   "summary": {
+    "fr": "Partie 2 (recommandations de pratique clinique), accompagnée d'une partie 1 (revue systématique et carte des preuves, 10.1016/j.eanmi.2025.100001), toutes deux du 20.9.2025. Seuls les titres et la date sont connus ; articles et abstracts non lus.",
+    "en": "Part 2 (clinical practice recommendations), with a part 1 (systematic review and evidence map, 10.1016/j.eanmi.2025.100001), both dated 20 Sep 2025. Only titles and date are known; articles and abstracts not read."
+   },
+   "action": {
+    "fr": "Lire la partie 2 avant d'adapter les indications et le protocole de SPECT/CT rachidienne.",
+    "en": "Read part 2 before adapting indications and protocol for spinal SPECT/CT."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "eanmj-early-perfusion-2025",
+   "date": "2025",
+   "category": "neuro",
+   "source": "EANM – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2025.100005",
+   "doi": "10.1016/j.eanmj.2025.100005",
+   "title": {
+    "fr": "Position de l'EANM sur l'imagerie de perfusion précoce dans les protocoles de TEP amyloïde",
+    "en": "EANM perspectives on early perfusion imaging in amyloid PET protocols"
+   },
+   "summary": {
+    "fr": "Abstract seul (notice DZNE). La TEP amyloïde en double temps (phase précoce de perfusion) donne, avec le même traceur et le même examen, un profil de neurodégénérescence utile au diagnostic différentiel, comparable à la TEP-FDG pour les copathologies. Reste un outil de recherche : pas d'essai clinique dédié démontrant la non-infériorité vis-à-vis de la TEP-FDG, en particulier dans le TCL. Le document résume les preuves, besoins non couverts et le coût-efficacité potentiel.",
+    "en": "Abstract only (DZNE record). Dual-point amyloid PET (early perfusion phase) provides, with the same tracer and scan, a neurodegeneration pattern useful for differential diagnosis, comparable to FDG PET for co-pathology. Still a research tool: no dedicated clinical trial showing non-inferiority to FDG PET, especially in MCI. The paper summarises evidence, unmet needs and potential cost-effectiveness."
+   },
+   "action": {
+    "fr": "Ne pas remplacer la TEP-FDG par la phase précoce de la TEP amyloïde en routine ; acquisition précoce possible dans un cadre de recherche.",
+    "en": "Do not replace FDG PET with early-phase amyloid PET in routine; early acquisition possible in a research setting."
+   },
+   "access": "abstract",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "snmmi-ssrt-guidance-2026",
+   "date": "2026-06-01",
+   "category": "theranostics",
+   "source": "SNMMI Procedure Standards (lien vers The EANM Journal)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S3051292126000047",
+   "title": {
+    "fr": "Guide pratique pour la radiothérapie interne vectorisée ciblant les récepteurs de la somatostatine dans les tumeurs neuroendocrines",
+    "en": "Practical guidance on somatostatin receptor-targeted radionuclide therapy of neuroendocrine tumours"
+   },
+   "summary": {
+    "fr": "Listé par la SNMMI le 1.6.2026. Sociétés, contenu et abstract non connus (article ScienceDirect inaccessible). Succède au guide conjoint IAEA/EANM/SNMMI de 2013 sur la PRRT (lien non confirmé par le document).",
+    "en": "Listed by SNMMI on 1 Jun 2026. Societies, content and abstract unknown (ScienceDirect article not accessible). Successor to the 2013 joint IAEA/EANM/SNMMI PRRT guidance (link not confirmed by the document)."
+   },
+   "action": {
+    "fr": "Lire le document avant de réviser le protocole PRRT (177Lu-DOTATATE) du service.",
+    "en": "Read the document before revising the department's PRRT (177Lu-DOTATATE) protocol."
+   },
+   "access": "title",
+   "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "snmmi-joint-preamble-2026",
+   "date": "2026-11-30",
+   "category": "guidelines",
+   "source": "SNMMI / EANM / ACNM / ANZSNM – SNMMI Procedure Standards",
+   "url": "https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2026/SNMMI%20Joint%20Preamble%202026.pdf",
+   "title": {
+    "fr": "Préambule conjoint SNMMI/EANM/ACNM/ANZSNM des procedure standards et guidelines (2026)",
+    "en": "Joint SNMMI/EANM/ACNM/ANZSNM preamble to procedure standards and guidelines (2026)"
+   },
+   "summary": {
+    "fr": "Texte complet lu. Les guidelines ne sont pas des règles rigides et ne définissent pas un standard de soins légal ; une approche différente est possible si justifiée (état du patient, ressources, préférence, connaissances nouvelles) ; selon l'EANM, s'écarter d'une guideline n'est pas en soi un écart au standard de soins ; elles ne remplacent pas les exigences légales ou réglementaires. Révision au 5e anniversaire ou plus tôt (SNMMI, EANM).",
+    "en": "Full text read. Guidelines are not rigid rules and do not set a legal standard of care; a different approach is acceptable when justified (patient condition, resources, preference, new knowledge); per EANM, deviation is not in itself a departure from standard of care; they do not replace legal or regulatory requirements. Review at the 5th anniversary or sooner (SNMMI, EANM)."
+   },
+   "action": {
+    "fr": "Aucune action clinique. Les exigences OFSP/ORaP restent prioritaires sur les guidelines internationales ; documenter les écarts justifiés dans les protocoles internes.",
+    "en": "No clinical action. FOPH/RPO requirements take precedence over international guidelines; document justified deviations in internal protocols."
+   },
+   "access": "full",
+   "added": "2026-12-13T06:00:00+01:00"
   }
  ]
 }

@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "sources": [
   {
    "id": "eanm-gl",
    "name": "EANM Guidelines",
    "category": "guidelines",
    "url": "https://eanm.org/publications/guidelines/overview",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "eanm-latest",
+   "name": "EANM – Latest publications (EANM Journal / EANM Innovation)",
+   "category": "guidelines",
+   "url": "https://eanm.org/publications/latest-publications/",
    "method": "diff",
    "verified": true
   },
