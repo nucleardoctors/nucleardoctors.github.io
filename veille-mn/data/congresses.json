@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:00:00+01:00",
+ "updated": "2026-12-14T06:00:00+01:00",
  "congresses": [
   {
    "name": "Human Amyloid Imaging (HAI) 2027",
@@ -64,15 +64,15 @@
   {
    "name": "ISRS 2027 – International Symposium on Radiopharmaceutical Sciences",
    "specialty": "radiopharmacy",
-   "start": null,
-   "end": null,
+   "start": "2027-05-17",
+   "end": "2027-05-21",
    "city": "Helsinki",
    "country": "Finlande / Finland",
-   "url": "https://www.srsweb.org/isrs2027",
-   "verified": false,
+   "url": "https://www.srsweb.org/meetings",
+   "verified": true,
    "note": {
-    "fr": "Mai 2027 ; abstracts fermés le 1.12.2026",
-    "en": "May 2027; abstracts closed 1 Dec 2026"
+    "fr": "27e iSRS, Finlandia Hall ; abstracts fermés le 1.12.2026",
+    "en": "27th iSRS, Finlandia Hall; abstracts closed 1 Dec 2026"
    }
   },
   {
