@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:00:00+01:00",
+ "updated": "2026-12-15T06:00:00+01:00",
  "congresses": [
   {
    "name": "Human Amyloid Imaging (HAI) 2027",
@@ -38,8 +38,8 @@
    "end": "2027-03-12",
    "city": "Milan",
    "country": "Italie / Italy",
-   "url": "https://oncodaily.com/event/enets-conference-604045",
-   "verified": false
+   "url": "https://www.enets.org/",
+   "verified": true
   },
   {
    "name": "EAU27 – 42nd Annual EAU Congress",
@@ -120,10 +120,10 @@
    "specialty": "radiopharmacy",
    "start": "2027-09-07",
    "end": "2027-09-10",
-   "city": "Salt Lake City",
+   "city": "San Antonio",
    "country": "USA",
-   "url": "https://www.luminik.io/events/world-molecular-imaging-congress-cd983462c9af/",
-   "verified": false
+   "url": "https://wmis.org/wmic-2027/",
+   "verified": true
   },
   {
    "name": "ASNC2027 – Annual Scientific Session",
