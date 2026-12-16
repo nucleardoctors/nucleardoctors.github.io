@@ -25,6 +25,7 @@
 
 <nav class="tabs" role="tablist">
   <button class="tab active" data-tab="news" data-i18n="tab_news">Nouveautés</button>
+  <button class="tab" data-tab="ofsp" data-i18n="tab_ofsp">Directives OFSP</button>
   <button class="tab" data-tab="congress" data-i18n="tab_congress">Congrès</button>
   <button class="tab" data-tab="sources" data-i18n="tab_sources">Sources</button>
 </nav>
@@ -43,6 +44,15 @@
     </div>
     <div class="chips" id="cats"></div>
     <div id="newsList" class="list"></div>
+  </section>
+
+  <section id="ofsp" class="panel">
+    <div class="filters">
+      <input type="search" id="oq" data-i18n-ph="search" placeholder="Rechercher…">
+      <label class="chk"><input type="checkbox" id="omn" checked> <span data-i18n="o_mn">Pertinentes pour la médecine nucléaire</span></label>
+    </div>
+    <p class="onote"><a id="opage" href="https://www.bag.admin.ch/fr/radioprotection-directives" target="_blank" rel="noopener" data-i18n="o_page">Page OFSP des directives de radioprotection</a> · <span id="ometa"></span></p>
+    <div id="ofspList"></div>
   </section>
 
   <section id="congress" class="panel">

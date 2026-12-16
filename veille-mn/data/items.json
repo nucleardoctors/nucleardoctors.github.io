@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "items": [
   {
    "id": "pm-43132521",
@@ -1237,6 +1237,153 @@
    },
    "access": "full",
    "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "ofsp-expert",
+   "date": "2025-12-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/YqcCk87JOum7/Directive-Taches-de-lexpert.pdf",
+   "title": {
+    "fr": "Directive OFSP : tâches et devoirs de l'expert en radioprotection (V1.1)",
+    "en": "FOPH directive: tasks and duties of the radiation protection expert (V1.1)"
+   },
+   "summary": {
+    "fr": "Le titulaire de l'autorisation désigne un nombre suffisant d'experts (art. 16 LRaP) et leur donne compétences et moyens. Tâches listées pour les sources non scellées : classer le personnel exposé en catégories A/B et les annoncer au service de dosimétrie ; organiser la dosimétrie externe et interne (mesures de tri, bagues) ; tenir le registre d'achat, d'utilisation, de cession et d'élimination des substances radioactives ; coordonner maintenance, contrôles d'état et de stabilité des activimètres (art. 61 OUMR) ; contrôles de contamination réguliers du secteur contrôlé ; surveillance des installations de contrôle des eaux usées et enregistrement des rejets ; communication annuelle des traitements (nucléide, activité, jours d'hospitalisation, art. 53 OUMR) ; autoévaluation annuelle et manuel qualité (art. 43 ORaP) ; annonce des événements radiologiques médicaux (art. 50) ; informations aux pompiers. Formation continue de l'expert au moins tous les 5 ans.",
+    "en": "The licence holder appoints enough experts (Art. 16 RPA) and gives them authority and resources. Tasks listed for unsealed sources: classify exposed staff as category A/B and report them to the dosimetry service; organise external and internal dosimetry (triage measurements, rings); keep the register of purchase, use, transfer and disposal of radioactive substances; coordinate maintenance, status and stability checks of activimeters (Art. 61 OUMR); regular contamination checks in the controlled area; oversee waste-water monitoring systems and record releases; annual report of treatments (nuclide, activity, hospital days, Art. 53 OUMR); annual self-assessment and quality manual (Art. 43 RPO); reporting of medical radiological events (Art. 50); information for the fire service. Expert's continuing training at least every 5 years."
+   },
+   "action": {
+    "fr": "Comparer le cahier des charges écrit de l'expert du service avec la liste de la directive ; vérifier que l'autoévaluation annuelle, le registre des substances radioactives, la communication annuelle des traitements et la formation continue quinquennale de l'expert sont à jour.",
+    "en": "Compare the department expert's written job description with the directive's list; check that the annual self-assessment, the radioactive substance register, the annual treatment report and the expert's 5-yearly continuing training are up to date."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-directives-internes",
+   "date": "2025-11-20",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/QOx10TALsY03/V1-1_251120_Directive_Directives-internes.pdf",
+   "title": {
+    "fr": "Directive OFSP : établissement de directives internes de radioprotection (V1.1)",
+    "en": "FOPH directive: drawing up internal radiation protection directives (V1.1)"
+   },
+   "summary": {
+    "fr": "L'expert établit des directives internes (art. 19 ORaP) décrivant méthodes de travail, mesures de protection, contrôle de leur respect, organisation, responsabilités et compétences. Signées et tenues à jour par le titulaire et l'expert, accessibles à toute personne manipulant des rayonnements ; documents importants visibles au poste de travail. Contenu minimal (tableau, rubriques A à J) : champ d'application et autorisations ; experts et suppléance ; personnel exposé, type de dosimétrie et procédure en cas de dépassement ; techniques de travail, équipements de protection, secteurs ; restrictions d'accès et sécurité des sources ; incidents, y compris limites de contamination pour les sources non scellées ; assurance qualité ; transport ; déchets (nucléides de T½ < 100 jours, art. 117 ORaP ; remise au centre fédéral de ramassage, art. 119) ; formation et liste des personnes formées. Liste non exhaustive, à adapter à l'entreprise.",
+    "en": "The expert draws up internal directives (Art. 19 RPO) describing working methods, protective measures, compliance checks, organisation, responsibilities and competences. Signed and kept up to date by the licence holder and the expert, accessible to everyone handling radiation; key documents visible at the workstation. Minimum content (table, sections A to J): scope and licences; experts and deputies; exposed staff, dosimetry type and procedure when limits are exceeded; working techniques, protective equipment, areas; access restrictions and source security; incidents, including contamination limits for unsealed sources; quality assurance; transport; waste (nuclides with T½ < 100 days, Art. 117 RPO; handover to the federal collection point, Art. 119); training and list of trained persons. Non-exhaustive list, to be adapted to the company."
+   },
+   "action": {
+    "fr": "Relire les directives internes du service rubrique par rubrique (A à J) ; vérifier qu'elles sont signées par le titulaire et l'expert, datées, et affichées ou accessibles aux postes de travail ; compléter la procédure en cas de dépassement de dose et les limites de contamination si elles manquent.",
+    "en": "Review the department's internal directives section by section (A to J); check they are signed by the licence holder and the expert, dated, and posted or accessible at workstations; add the dose-exceedance procedure and contamination limits if missing."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-evenements-v2",
+   "date": "2025-03-24",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/PnTVF0T2-Hou/wegleitung-strahlenereignisse-definition-pflichten_fr-V2.pdf",
+   "title": {
+    "fr": "Directive OFSP : événements radiologiques médicaux, définition et devoirs (V2)",
+    "en": "FOPH directive: medical radiological events, definition and duties (V2)"
+   },
+   "summary": {
+    "fr": "Événement radiologique médical (art. 49 ORaP) : action imprévue, inappropriée ou non conforme ayant entraîné ou pouvant entraîner une exposition non voulue de patients, y compris les événements sans atteinte du patient. Registre obligatoire de tous les événements (art. 50). Annonce à l'OFSP lorsque l'exposition non voulue a causé ou pouvait causer une atteinte modérée d'organe ou de fonction ou une atteinte grave, a donné une dose efficace > 100 mSv, ou résulte d'une erreur d'identification de patient ou d'organe en application thérapeutique ou diagnostique à dose élevée ; la médecine nucléaire et le CT sont considérés comme diagnostic à dose élevée. Délais : annonce dans les 30 jours, rapport d'analyse dans les 6 semaines. Exemples en médecine nucléaire : confusion de patient ou de radiopharmaceutique, radiopharmaceutique non conforme au contrôle qualité, extravasation, activité supérieure à l'activité usuelle sans justification suffisante (aucun seuil chiffré). Information du patient en règle générale ; renonciation à justifier et documenter. Groupe de travail interdisciplinaire régulier, approche systémique.",
+    "en": "Medical radiological event (Art. 49 RPO): unforeseen, improper or non-compliant action that led or could have led to unintended patient exposure, including events that did not reach the patient. Register of all events mandatory (Art. 50). Report to FOPH when the unintended exposure caused or could have caused moderate organ or functional damage or severe damage, gave an effective dose > 100 mSv, or resulted from a patient or organ identification error in high-dose therapeutic or diagnostic use; nuclear medicine and CT count as high-dose diagnostics. Deadlines: report within 30 days, analysis report within 6 weeks. Nuclear medicine examples: patient or radiopharmaceutical mix-up, radiopharmaceutical failing quality control, extravasation, activity above the usual activity without sufficient justification (no numeric threshold). Patient informed as a rule; not informing must be justified and documented. Regular interdisciplinary working group, systems approach."
+   },
+   "action": {
+    "fr": "Vérifier que le registre interne couvre aussi les quasi-incidents ; intégrer à la procédure d'annonce les cas de médecine nucléaire (confusion patient/radiopharmaceutique, CQ non conforme, extravasation, surdosage injustifié) avec les délais de 30 jours et 6 semaines ; documenter l'information au patient ; organiser les réunions du groupe interdisciplinaire avec procès-verbal.",
+    "en": "Check that the internal register also covers near misses; add nuclear medicine cases (patient/radiopharmaceutical mix-up, failed QC, extravasation, unjustified overdose) to the reporting procedure with the 30-day and 6-week deadlines; document patient information; hold minuted interdisciplinary working group meetings."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-jeunes",
+   "date": "2026-11-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/181125_Directive_Jugendliche_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection et dosimétrie des jeunes en formation exposés aux rayonnements ionisants (V1.1, 04.11.2026)",
+    "en": "FOPH directive: protection and dosimetry of young trainees exposed to ionising radiation (V1.1, 4 Nov 2026)"
+   },
+   "summary": {
+    "fr": "Moins de 16 ans : travail exposant aux rayonnements interdit (art. 53 ORaP). 16-18 ans : travail de formation autorisé ; limites 6 mSv/an (dose efficace), 15 mSv/an (cristallin), 150 mSv/an (peau, extrémités). Dès 18 ans : limites des personnes professionnellement exposées (20 / 20 / 500 mSv/an). Est professionnellement exposé quiconque peut dépasser 1 mSv, 15 mSv cristallin ou 50 mSv peau par an, ou séjourne au moins une fois par semaine en secteur contrôlé ou surveillé. Dosimètre individuel obligatoire, lu mensuellement, non partagé ; dosimètre d'extrémités si débits de dose élevés aux mains ; mesures de tri si risque d'incorporation. L'employeur paie la dosimétrie, y compris pendant les cours externes et examens. Moins de 18 ans en secteur contrôlé ou surveillé : sous la responsabilité d'un adulte expérimenté, accès seulement si indispensable ; sources non scellées seulement si le risque d'incorporation et d'exposition des extrémités est faible. Aucune règle propre à la médecine nucléaire.",
+    "en": "Under 16: work involving radiation exposure forbidden (Art. 53 RPO). Age 16-18: training work allowed; limits 6 mSv/year (effective dose), 15 mSv/year (lens), 150 mSv/year (skin, extremities). From 18: occupational limits (20 / 20 / 500 mSv/year). Occupationally exposed: anyone who may exceed 1 mSv, 15 mSv lens or 50 mSv skin per year, or who is in a controlled or supervised area at least once a week. Personal dosimeter mandatory, read monthly, not shared; extremity dosimeter if hand dose rates are high; triage measurements if incorporation risk. Employer pays for dosimetry, including during external courses and exams. Under-18s in controlled or supervised areas: under an experienced adult's responsibility, access only when indispensable; unsealed sources only if incorporation and extremity exposure risks are low. No nuclear-medicine-specific rules."
+   },
+   "action": {
+    "fr": "Pour tout stagiaire ou apprenti de moins de 18 ans : vérifier l'âge (≥ 16 ans), désigner un adulte responsable, limiter l'accès au secteur contrôlé au strict nécessaire, exclure les manipulations à risque d'incorporation ou d'exposition des mains (préparation, thérapie), fournir un dosimètre personnel payé par l'employeur et appliquer la limite de 6 mSv/an.",
+    "en": "For any trainee or apprentice under 18: check age (≥ 16), appoint a responsible adult, restrict controlled-area access to what is strictly necessary, exclude tasks with incorporation or hand-exposure risk (preparation, therapy), provide an employer-paid personal dosimeter and apply the 6 mSv/year limit."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-enceintes",
+   "date": "2026-11-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection R-05-01 V1.2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/schutz-schwangeren-oder-stillenden-mitarbeiterinnen.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection des travailleuses enceintes ou qui allaitent (R-05-01, V1.2, 04.11.2026)",
+    "en": "FOPH directive: protection of pregnant or breastfeeding workers (R-05-01, V1.2, 4 Nov 2026)"
+   },
+   "summary": {
+    "fr": "Dose efficace à l'enfant à naître ≤ 1 mSv de l'annonce de la grossesse jusqu'au terme (art. 57 ORaP) ; exposition déterminée mensuellement. La travailleuse enceinte peut demander à être dispensée des travaux avec substances radioactives présentant un risque d'incorporation ou de contamination et des travaux réservés à la catégorie A. En cas de dépassement : arrêt du travail en secteur contrôlé ou surveillé jusqu'à l'accouchement (art. 58). Allaitement : pas de travail avec des substances radioactives présentant un risque d'incorporation important (art. 53 al. 6). La manipulation et l'administration d'isotopes en médecine nucléaire sont citées parmi les tâches à doses plus élevées ; contrôle d'incorporation par mesures de tri si risque. Dosimètre à hauteur de l'abdomen pendant la grossesse (second dosimètre sur le tablier si un tablier est porté) ; à hauteur de poitrine pendant l'allaitement.",
+    "en": "Effective dose to the unborn child ≤ 1 mSv from notification of pregnancy to term (Art. 57 RPO); exposure assessed monthly. A pregnant worker may ask to be exempted from work with radioactive substances carrying incorporation or contamination risk and from category A work. If exceeded: no work in controlled or supervised areas until birth (Art. 58). Breastfeeding: no work with radioactive substances carrying significant incorporation risk (Art. 53 para. 6). Handling and administering isotopes in nuclear medicine is listed among higher-dose tasks; incorporation checked by triage measurements where there is a risk. Dosimeter at abdomen level during pregnancy (second dosimeter on the apron if one is worn); at chest level while breastfeeding."
+   },
+   "action": {
+    "fr": "Mettre à jour la procédure grossesse/allaitement du service selon la V1.2 : dosimètre à l'abdomen et lecture mensuelle dès l'annonce, limite de 1 mSv à l'enfant, possibilité de dispense des préparations et injections (risque d'incorporation) et des tâches de catégorie A, exclusion des manipulations à risque d'incorporation important pendant l'allaitement.",
+    "en": "Update the department's pregnancy/breastfeeding procedure to V1.2: abdomen dosimeter read monthly from notification, 1 mSv limit to the child, option to be exempted from preparations and injections (incorporation risk) and category A tasks, exclusion of tasks with significant incorporation risk while breastfeeding."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-acces-signalisation",
+   "date": "2025-07-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/d8hVjQH6tPvw/V1-1_Directive_Accessibilite-signalisation-secteurs-controles.pdf",
+   "title": {
+    "fr": "Directive OFSP : accessibilité et signalisation des secteurs contrôlés (V1.1)",
+    "en": "FOPH directive: access and signage of controlled areas (V1.1)"
+   },
+   "summary": {
+    "fr": "Accès aux secteurs contrôlés, à certains locaux de travail et lieux de stockage réservé aux personnes autorisées (art. 80 ORaP) : personnel exposé, personnel spécialement instruit et, en médecine nucléaire, patients ; contrôle par clé, badge, code ou annonce à la réception. Entrée du secteur contrôlé : signe « secteur contrôlé ». Locaux de travail, salles de repos, stockage, salles d'attente : symbole de danger et catégorie du local ; locaux de travail et stockage avec plaque d'information (annexe 8 ORaP) pour les tiers (nettoyage, pompiers) indiquant le nucléide le plus radiotoxique ou le plus utilisé, l'activité maximale, le niveau de contamination maximal (CS ou CA), le débit de dose ambiant maximal en µSv/h et le contact de l'expert. En médecine nucléaire, les locaux de travail comprennent laboratoires A, B ou C, salles d'application, d'examen et de thérapie. Autocollants disponibles auprès de la Suva.",
+    "en": "Access to controlled areas, certain workrooms and storage sites restricted to authorised persons (Art. 80 RPO): exposed staff, specially instructed staff and, in nuclear medicine, patients; controlled by key, badge, code or reception check-in. Controlled-area entrance: 'controlled area' sign. Workrooms, rest rooms, storage, waiting rooms: hazard symbol and room category; workrooms and storage with an information plate (Annex 8 RPO) for third parties (cleaners, firefighters) stating the most radiotoxic or most used nuclide, maximum activity, maximum contamination level (CS or CA), maximum ambient dose rate in µSv/h and the expert's contact. In nuclear medicine, workrooms include type A, B or C labs, administration, examination and therapy rooms. Stickers available from Suva."
+   },
+   "action": {
+    "fr": "Faire le tour du service avec l'expert : contrôle d'accès effectif au secteur contrôlé, signe « secteur contrôlé » aux entrées, symbole et catégorie sur chaque local, plaques d'information complètes (nucléide, activité max, CS/CA, débit de dose max, contact expert) sur laboratoires, salles d'application, de thérapie et stockage.",
+    "en": "Walk through the department with the expert: effective access control to the controlled area, 'controlled area' sign at entrances, symbol and category on each room, complete information plates (nuclide, max activity, CS/CA, max dose rate, expert contact) on labs, administration and therapy rooms and storage."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "ofsp-dechets",
+   "date": "2025-07-03",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/TNkDoTdU73Jr/250703_V1-1_Radioprotection_Directive_Traitement-dechets-radioactifs.pdf",
+   "title": {
+    "fr": "Directive OFSP : traitement et élimination des déchets radioactifs dans les entreprises (V1.1)",
+    "en": "FOPH directive: treatment and disposal of radioactive waste in companies (V1.1)"
+   },
+   "summary": {
+    "fr": "Inventaire des déchets obligatoire, sauf pour ceux qui décroissent sous les limites de libération en 6 mois. Réutilisation après entreposage seulement dans les 3 ans. Libération si les trois conditions sont remplies : débit de dose ambiant net < 0,1 µSv/h à 10 cm ; activité spécifique < LL ou activité absolue < 1000 × LL ; contamination de surface < CS ; étiquettes de radioactivité retirées. Sans autorisation spécifique, au maximum 10 000 × LL par autorisation et par semaine (par site) vers ordures, recyclage, air ou eaux usées, avec registre des rejets. Nucléides de T½ < 100 jours : stockage de décroissance sur place jusqu'aux limites de libération (art. 117) ; au-delà de 3 ans, à préciser dans l'autorisation ; date de libération prévue consignée ; durée t = ln(A0 / (1000 × LL)) / (ln 2 / T½). Le reste est remis au ramassage fédéral annuel (art. 119). Rien sur les déchets de patients.",
+    "en": "Waste inventory mandatory, except for waste decaying below release limits within 6 months. Reuse after storage only within 3 years. Release if all three apply: net ambient dose rate < 0.1 µSv/h at 10 cm; specific activity < LL or total activity < 1000 × LL; surface contamination < CS; radiation labels removed. Without specific licence, max 10,000 × LL per licence per week (per site) to household waste, recycling, air or waste water, with a release log. Nuclides with T½ < 100 days: decay storage on site until release limits (Art. 117); beyond 3 years, to be stated in the licence; planned release date recorded; time t = ln(A0 / (1000 × LL)) / (ln 2 / T½). Everything else goes to the annual federal collection (Art. 119). Nothing on patient waste."
+   },
+   "action": {
+    "fr": "Vérifier dans le local de décroissance : étiquetage avec date de libération prévue, contrôle avant libération des trois critères (0,1 µSv/h à 10 cm, LL ou 1000 × LL, CS), retrait des étiquettes, registre des rejets et respect du plafond hebdomadaire de 10 000 × LL par site.",
+    "en": "Check in the decay store: labels with planned release date, pre-release check of the three criteria (0.1 µSv/h at 10 cm, LL or 1000 × LL, CS), label removal, release log and the weekly ceiling of 10,000 × LL per site."
+   },
+   "access": "full",
+   "added": "2026-12-16T15:00:00+01:00"
   }
  ]
 }
