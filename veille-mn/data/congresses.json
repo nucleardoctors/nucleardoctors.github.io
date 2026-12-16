@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T06:00:00+01:00",
+ "updated": "2026-12-16T06:00:00+01:00",
  "congresses": [
+  {
+   "name": "16th Hybrid PET: Brain and Body Hands-on Course Zurich (SGNM)",
+   "specialty": "general",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "city": "Zurich",
+   "country": "Suisse / Switzerland",
+   "url": "https://nuklearmedizin.ch/16th-hybrid-pet-brain-and-bodyhands-on-course-zurich/",
+   "verified": true
+  },
   {
    "name": "Human Amyloid Imaging (HAI) 2027",
    "specialty": "neuro",
@@ -42,6 +52,16 @@
    "verified": true
   },
   {
+   "name": "Unsicherheiten im Strahlenschutz / Les incertitudes en radioprotection – séminaire CPR/KSR",
+   "specialty": "swiss",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "city": "Berne / Bern",
+   "country": "Suisse / Switzerland",
+   "url": "https://nuklearmedizin.ch/wp-content/uploads/2026/08/2027_03_17_Strahlenschutz-Seminar.pdf",
+   "verified": true
+  },
+  {
    "name": "EAU27 – 42nd Annual EAU Congress",
    "specialty": "theranostics",
    "start": "2027-03-19",
@@ -52,6 +72,16 @@
    "verified": true
   },
   {
+   "name": "Hybrid Imaging of the Abdomen – pré-cours / pre-course IDKD Davos 2027",
+   "specialty": "general",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "city": "Davos",
+   "country": "Suisse / Switzerland",
+   "url": "https://www.idkd.org/courses/57th-idkd-davos-2027/",
+   "verified": true
+  },
+  {
    "name": "Drei-Länder-Tagung NuklearMedizin 2027 (DGN)",
    "specialty": "general",
    "start": "2027-04-07",
@@ -59,6 +89,16 @@
    "city": "Leipzig",
    "country": "Allemagne / Germany",
    "url": "https://nuklearmedizin.de",
+   "verified": true
+  },
+  {
+   "name": "ANZSNM 57th Annual Scientific Meeting 2027",
+   "specialty": "general",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "city": "Gold Coast",
+   "country": "Australie / Australia",
+   "url": "https://anzsnmconference.com/",
    "verified": true
   },
   {
@@ -136,6 +176,16 @@
    "verified": true
   },
   {
+   "name": "TRIMEDPHYS 2027 – SSRMP/DGMP/ÖGMP",
+   "specialty": "dosimetry",
+   "start": "2027-09-29",
+   "end": "2027-10-01",
+   "city": "Berne / Bern",
+   "country": "Suisse / Switzerland",
+   "url": "https://trimedphys2027.org/",
+   "verified": true
+  },
+  {
    "name": "EANM'27 – Annual Congress",
    "specialty": "general",
    "start": "2027-10-09",
@@ -158,16 +208,6 @@
    "country": "Espagne / Spain",
    "url": "https://www.urotoday.com/calendar-events/european-society-for-medical-oncology-esmo-congress-2027.html",
    "verified": false
-  },
-  {
-   "name": "ANZSNM 57th Annual Scientific Meeting 2027",
-   "specialty": "general",
-   "start": "2027-04-30",
-   "end": "2027-05-02",
-   "city": "Gold Coast",
-   "country": "Australie / Australia",
-   "url": "https://anzsnmconference.com/",
-   "verified": true
   },
   {
    "name": "ICNC 2028 – International Conference on Nuclear Cardiology",
