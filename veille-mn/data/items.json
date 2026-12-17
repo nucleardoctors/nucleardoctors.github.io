@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
   {
    "id": "pm-43132521",
@@ -753,19 +753,19 @@
    "source": "OFSP – Directive radioprotection V1.1",
    "url": "https://www.bag.admin.ch/dam/fr/sd-web/s0i6tvz9H8He/Directive-Preparation-de-produits-radiopharmaceutiques.pdf",
    "title": {
-    "fr": "Directive OFSP : exigences relatives à la préparation de produits radiopharmaceutiques (V1.1)",
-    "en": "FOPH directive: requirements for preparation of radiopharmaceuticals (V1.1)"
+    "fr": "Directive OFSP : exigences relatives à la préparation de produits radiopharmaceutiques (V1.1, 01.05.2026)",
+    "en": "FOPH directive: requirements for preparation of radiopharmaceuticals (V1.1, 1 May 2026)"
    },
    "summary": {
-    "fr": "Préparation interne à partir de kits et générateurs autorisés. Personnel avec attestation écrite de formation aseptique, qualification initiale par media fill et revalidation annuelle documentée. Pour la thérapie, responsable technique certifié EANM joignable en tout temps. PSM type II ou III, classe A, test de réception puis contrôle annuel (ISO 14644). Contrôle microbiologique annuel : < 1 UFC/m³, < 1 UFC/4 h, < 1 UFC/plaque, < 1 UFC/gant. Libération de chaque préparation sur procès-verbal et résultat de CQ.",
-    "en": "In-house preparation from approved kits and generators. Staff with written aseptic training certificate, initial media-fill qualification and documented annual revalidation. For therapy, an EANM-certified technical manager reachable at all times. Type II or III biosafety cabinet, grade A, acceptance test then annual check (ISO 14644). Annual microbiological monitoring: < 1 CFU/m³, < 1 CFU/4 h, < 1 CFU/plate, < 1 CFU/glove. Each preparation released on batch record and QC result."
+    "fr": "Préparation à usage interne à partir de kits, radionucléides et générateurs autorisés, selon l'information professionnelle suisse (art. 47 ORaP, art. 63-64 OUMR, cGRPP EANM 2021). Composant non autorisé ou écart à l'information professionnelle lors du marquage ou du CQ = fabrication, soumise à autorisation Swissmedic ou du pharmacien cantonal. Le remplissage de seringues de produits prêts à l'emploi n'est pas une préparation. Personnel : attestation de formation au travail aseptique avec sources non scellées et au CQ ; personne désignée par le titulaire pour valider le processus aseptique ; qualification initiale par media fill, revalidation annuelle de tout le personnel, procès-verbal. Postes désinfectés avant le travail ; accès au local réservé au personnel formé à l'asepsie. PSM type II ou III, air classe A (filtre HEPA) : test de réception puis contrôle d'état au moins annuel (flux d'air EN 12469, intégrité HEPA ISO 14644-3, classe A au repos ISO 14644-1). Contrôle microbiologique au moins annuel en exploitation, en fin de phase de travail avant désinfection : < 1 UFC/m³, < 1 UFC/plaque de sédimentation sur 4 h, < 1 UFC/plaque de contact, < 1 UFC/empreinte de gant. Instructions de préparation et de CQ par produit, système d'assurance qualité avec responsables désignés, libération de chaque préparation sur procès-verbal et résultat de CQ. Thérapie : en plus, formation et surveillance par un responsable technique titulaire d'un certificat EANM, qui peut être absent mais doit être joignable et intervenir en temps utile.",
+    "en": "In-house preparation from approved kits, radionuclides and generators, following the Swiss product information (Art. 47 RPO, Art. 63-64 OUMR, EANM cGRPP 2021). An unapproved component or deviation from the product information in labelling or QC counts as manufacturing, requiring a Swissmedic or cantonal pharmacist licence. Filling syringes with ready-to-use products is not a preparation. Staff: training certificate for aseptic work with unsealed sources and for QC; a person designated by the licence holder validates the aseptic process; initial media-fill qualification, annual revalidation of all staff, written record. Workstations disinfected before work; room access restricted to staff trained in aseptic work. Type II or III biosafety cabinet, grade A air (HEPA): acceptance test then status check at least yearly (airflow EN 12469, HEPA integrity ISO 14644-3, grade A at rest ISO 14644-1). Microbiological monitoring at least yearly in operation, at the end of a work session before disinfection: < 1 CFU/m³, < 1 CFU/settle plate over 4 h, < 1 CFU/contact plate, < 1 CFU/glove print. Preparation and QC instructions per product, quality system with designated responsible persons, each preparation released on its batch record and QC result. Therapy: additionally, training and supervision by a technical manager holding an EANM certificate, who need not be on site but must be reachable and help in good time."
    },
    "action": {
-    "fr": "Vérifier : attestations de formation, media fills annuels de tout le personnel, rapport de contrôle annuel du PSM, contrôle microbiologique annuel, instructions de préparation par produit, et désignation d'un responsable technique certifié EANM pour les préparations thérapeutiques.",
-    "en": "Check: training certificates, annual media fills for all staff, annual cabinet test report, annual microbiological monitoring, per-product preparation instructions, and an EANM-certified technical manager for therapeutic preparations."
+    "fr": "Vérifier : attestations de formation, désignation écrite de la personne qui valide le processus aseptique, media fills annuels de tout le personnel avec procès-verbal, rapport annuel de contrôle d'état du PSM, contrôle microbiologique annuel fait en fin de séance avant désinfection, instructions de préparation et de CQ par produit, libération documentée de chaque préparation, et désignation d'un responsable technique certifié EANM joignable pour les préparations thérapeutiques. Tout écart à l'information professionnelle suisse (marquage ou CQ) relève de la fabrication et demande une autorisation Swissmedic ou cantonale.",
+    "en": "Check: training certificates, written designation of the person validating the aseptic process, annual media fills for all staff with records, annual cabinet status-check report, annual microbiological monitoring done at the end of a session before disinfection, per-product preparation and QC instructions, documented release of each preparation, and a reachable EANM-certified technical manager for therapeutic preparations. Any deviation from the Swiss product information (labelling or QC) is manufacturing and needs a Swissmedic or cantonal licence."
    },
    "access": "full",
-   "added": "2026-12-11T15:00:00+01:00"
+   "added": "2026-12-17T14:00:00+01:00"
   },
   {
    "id": "ofsp-tep-construction",
