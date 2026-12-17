@@ -45,3 +45,11 @@ main{max-width:1150px;margin:0 auto;padding:18px 24px}
 .srclist a{color:var(--accent)}
 footer{max-width:1150px;margin:0 auto;padding:12px 24px 30px;font-size:.78rem;color:var(--muted)}
 @media(max-width:640px){.top{padding:12px 14px}main{padding:12px 14px}.tabs{padding:0 8px}}
+.osec{font-size:1rem;margin:18px 0 8px;color:var(--accent)}
+.otable td:first-child{white-space:nowrap}
+.orecent{font-weight:600}
+.onote{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.onote a{color:var(--accent)}
+.card.flash{outline:3px solid var(--warn)}
+.otable{table-layout:fixed}
+.otable th:nth-child(1){width:130px}.otable th:nth-child(3){width:90px}.otable th:nth-child(4){width:130px}
