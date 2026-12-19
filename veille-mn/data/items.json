@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "pm-43132521",
@@ -1237,6 +1237,111 @@
    },
    "access": "full",
    "added": "2026-12-13T06:00:00+01:00"
+  },
+  {
+   "id": "ofsp-dosimetrie-ns-v12",
+   "date": "2026-12-03",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/QlyGxaBesf8X/Directive-Dosimetrie-sources-non-scell%C3%A9es.pdf",
+   "title": {
+    "fr": "Directive OFSP : dosimétrie lors de l'utilisation de sources radioactives non scellées (V1.2, 3 décembre 2026)",
+    "en": "FOPH directive: dosimetry when using unsealed radioactive sources (V1.2, 3 December 2026)"
+   },
+   "summary": {
+    "fr": "Nouvelle version de la directive (V1.1 du 20.11.2025). Base légale mise à jour : ordonnance sur la dosimétrie individuelle et de l'environnement du 29 janvier 2026. Personnes professionnellement exposées : risque de dépasser 1 mSv/an (cristallin 15 mSv, peau 50 mSv) ou séjour en secteur contrôlé au moins une fois par semaine en moyenne ; manipulation de sources non scellées en secteur contrôlé = catégorie A ; personnes présentes quelques jours : dosimètre électronique, doses relevées par l'expert. Extrémités : obligatoire au-delà de 200 LA/an (gamma ou bêta Emax > 1 MeV), bague TLD/OSL face palmaire sur la phalange moyenne de l'index ou du majeur de la main non dominante, dose = 5 × lecture, facteur individuel possible avec l'accord de l'autorité. Incorporation : au-delà de 200 LA/an (20 LA volatils/gaz), mesures de tri par l'entreprise ; les seuils de tri par nucléide sont renvoyés à la directive OFSP sur la surveillance de l'incorporation ; seuils des appareils de tri vérifiés au moins tous les 3 ans ; procédures, étalonnage, AQ et résultats individuels documentés. Annexe 1 : seuils par nucléide (corps entier > 1 LA pour Tc-99m, F-18, Ga-68, I-131, Lu-177, Y-90, Ra-223, Ac-225… ; extrémités > 200 LA). Aucune liste des modifications ni date d'entrée en vigueur dans le document.",
+    "en": "New version of the directive (V1.1 of 20.11.2025). Legal basis updated: Ordinance on individual and environmental dosimetry of 29 January 2026. Occupationally exposed persons: may exceed 1 mSv/year (lens 15 mSv, skin 50 mSv) or stay in controlled areas at least once a week on average; handling unsealed sources in controlled areas = category A; persons present for a few days: electronic dosimeter, doses recorded by the expert. Extremities: required above 200 LA/year (gamma or beta Emax > 1 MeV), TLD/OSL ring palm side on middle phalanx of index or middle finger of the non-dominant hand, dose = 5 × reading, individual factor possible with authority agreement. Incorporation: above 200 LA/year (20 LA volatile/gas), screening measurements by the company; nuclide-specific screening thresholds now refer to the FOPH incorporation monitoring directive; screening device thresholds checked at least every 3 years; procedures, calibration, QA and individual results documented. Annex 1: thresholds per nuclide (whole body > 1 LA for Tc-99m, F-18, Ga-68, I-131, Lu-177, Y-90, Ra-223, Ac-225…; extremities > 200 LA). The document gives no change log and no entry-into-force date."
+   },
+   "action": {
+    "fr": "Remplacer la V1.1 par la V1.2 dans les références internes de radioprotection ; prendre les seuils de tri dans la nouvelle directive sur la surveillance de l'incorporation ; vérifier que la bague est portée sur la main non dominante, face palmaire ; vérifier la documentation des procédures de tri, de l'étalonnage (contrôle au moins tous les 3 ans) et des résultats individuels.",
+    "en": "Replace V1.1 with V1.2 in internal radiation protection references; take screening thresholds from the new incorporation monitoring directive; check that the ring is worn on the non-dominant hand, palm side; check documentation of screening procedures, calibration (checked at least every 3 years) and individual results."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-incorporation-2026",
+   "date": "2026-11-19",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/eeyOoSyWKbpx/Directive_Surveillance_incorporation_19112026_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP pour la mise en œuvre de la surveillance de l'incorporation (V1, 19 novembre 2026)",
+    "en": "FOPH directive on implementing incorporation monitoring (V1, 19 November 2026)"
+   },
+   "summary": {
+    "fr": "Nouvelle directive (bases : ODosim art. 33 et 35, annexe 9 ; ORaP art. 56-57). Travailleurs professionnellement exposés à risque de contamination interne ; apports chroniques exclus. Le tri est un contrôle oui/non par rapport à un seuil correspondant à E50 = 1 mSv/an. Méthodes : activité urinaire, contamination des mains, activité thoracique, débit de dose à l'estomac/abdomen, activité thyroïdienne, concentration dans l'air. Valeurs : F-18 et Ga-68, débit de dose à l'abdomen toutes les 4 h, seuil 1 µSv/h (tri obligatoire pour F-18 ; alternative air 4000 Bq/m³ pour F-18) ; Tc-99m 1 µSv/h (8 h dans le tableau, 8-12 h dans la fiche) ; Lu-177 et Y-90, contamination des mains après chaque application, 300 Bq/cm² ; Ra-223 12 Bq/cm² ; Ac-225 20 Bq/cm² ; I-131, thyroïde 2000 Bq, tri tous les 7 j ; I-125, 1500 Bq, tous les 30 j. Dépassement : mesure d'incorporation obligatoire par un service de dosimétrie individuelle agréé, qui détermine E50 ; pour les nucléides sans mesure d'incorporation (F-18, C-11, O-15, Ga-68, Tc-99m), investigation par un expert avec l'accord de l'autorité ; analyse approfondie si les limites ORaP sont dépassées.",
+    "en": "New directive (basis: Dosimetry Ordinance art. 33 and 35, annex 9; RPO art. 56-57). Occupationally exposed workers at risk of internal contamination; chronic intakes excluded. Screening is a yes/no check against a threshold corresponding to E50 = 1 mSv/year. Methods: urine activity, hand contamination, thorax activity, dose rate at stomach/abdomen, thyroid activity, air concentration. Values: F-18 and Ga-68, dose rate at abdomen every 4 h, threshold 1 µSv/h (screening mandatory for F-18; air alternative 4000 Bq/m³ for F-18); Tc-99m 1 µSv/h (8 h in the table, 8-12 h in the datasheet); Lu-177 and Y-90, hand contamination after each application, 300 Bq/cm²; Ra-223 12 Bq/cm²; Ac-225 20 Bq/cm²; I-131, thyroid 2000 Bq, screening every 7 d; I-125, 1500 Bq, every 30 d. Exceedance: incorporation measurement mandatory by an approved individual dosimetry service, which determines E50; for nuclides without incorporation measurement (F-18, C-11, O-15, Ga-68, Tc-99m), investigation by an expert with authority agreement; in-depth analysis if RPO limits are exceeded."
+   },
+   "action": {
+    "fr": "Mettre à jour les procédures de tri du service avec les seuils et fréquences de cette directive, en particulier Ra-223 : 12 Bq/cm² aux mains (la fiche V1.1 de la directive dosimétrie sources non scellées indiquait 50 Bq/cm²) et Ac-225 : 20 Bq/cm² ; vérifier que le tri F-18 et Ga-68 toutes les 4 h est réalisé et documenté ; définir la filière en cas de dépassement (service de dosimétrie agréé ou expert, information de l'autorité).",
+    "en": "Update departmental screening procedures with the thresholds and frequencies of this directive, especially Ra-223: 12 Bq/cm² on hands (the V1.1 unsealed sources dosimetry entry gave 50 Bq/cm²) and Ac-225: 20 Bq/cm²; check that F-18 and Ga-68 screening every 4 h is performed and documented; define the pathway after an exceedance (approved dosimetry service or expert, authority informed)."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-dosimetrie-hopital-2026",
+   "date": "2026-11-02",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection R-06-03 V1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/UVgbh5y9rga1/Dosim%C3%A9trie%20en%20milieu%20hospitalier_21102026.pdf",
+   "title": {
+    "fr": "Directive OFSP : dosimétrie en milieu hospitalier (R-06-03, V1, 2 novembre 2026)",
+    "en": "FOPH directive: dosimetry in hospitals (R-06-03, V1, 2 November 2026)"
+   },
+   "summary": {
+    "fr": "Version datée du 02.11.2026 (publiée le 05.11.2026 sur la page OFSP). Limites annuelles : adultes 20 mSv effective, 500 mSv extrémités, 20 mSv cristallin ; 16-18 ans 6/150/15 mSv ; moins de 16 ans interdit ; fœtus ≤ 1 mSv après déclaration. Dosimètre corps entier obligatoire à hauteur de poitrine (abdomen pour les femmes enceintes), sous le tablier. Extrémités obligatoires en médecine nucléaire et dès que la dose aux extrémités peut dépasser 25 mSv/an ; bague phalange médiane index ou majeur, main gauche des droitiers, facteur 5 pour les sources non scellées. Cristallin : Hp(3), facteur par défaut 0,5 ; dosimètre cristallin requis au-delà de 15 mSv/an. Médecine nucléaire (tableau) : corps entier et extrémités obligatoires ; cristallin selon étude de poste, recommandé selon le type de manipulation ; personnel de nettoyage non professionnellement exposé (≤ 1 mSv/an). Dosimètres électroniques : optimisation et formation, ne remplacent pas les dosimètres agréés. Seuils d'annonce par période : corps entier 2 mSv, peau/mains/pieds 50 mSv, cristallin 2 mSv ; annonce au titulaire et à l'OFSP sous 10 jours ; dépassement de limite : notification en 1 jour ouvrable, rapport sous 6 semaines. Lectures mensuelles.",
+    "en": "Version dated 02.11.2026 (published 05.11.2026 on the FOPH page). Annual limits: adults 20 mSv effective, 500 mSv extremities, 20 mSv lens; age 16-18 6/150/15 mSv; under 16 prohibited; fetus ≤ 1 mSv after declaration. Whole-body dosimeter mandatory at chest level (abdomen for pregnant women), under the apron. Extremity dosimetry mandatory in nuclear medicine and whenever extremity dose may exceed 25 mSv/year; ring on middle phalanx of index or middle finger, left hand for right-handers, factor 5 for unsealed sources. Lens: Hp(3), default factor 0.5; lens dosimeter required above 15 mSv/year. Nuclear medicine (table): whole body and extremities mandatory; lens per workplace study, recommended depending on handling type; cleaning staff not occupationally exposed (≤ 1 mSv/year). Electronic dosimeters: optimisation and training, do not replace approved dosimeters. Notification thresholds per period: whole body 2 mSv, skin/hands/feet 50 mSv, lens 2 mSv; notification to licence holder and FOPH within 10 days; limit exceedance: notification within 1 working day, report within 6 weeks. Monthly readings."
+   },
+   "action": {
+    "fr": "Vérifier que tout le personnel de médecine nucléaire porte dosimètre corps entier et bague ; faire réaliser par l'expert une étude de poste pour la dosimétrie du cristallin selon les manipulations ; vérifier le statut du personnel de nettoyage (≤ 1 mSv/an) ; intégrer les seuils d'annonce (2 mSv / 50 mSv / 2 mSv) et les délais (10 jours, 1 jour ouvrable, rapport sous 6 semaines) dans la procédure interne.",
+    "en": "Check that all nuclear medicine staff wear a whole-body dosimeter and a ring; have the expert perform a workplace study for lens dosimetry according to handling; check cleaning staff status (≤ 1 mSv/year); include notification thresholds (2 mSv / 50 mSv / 2 mSv) and deadlines (10 days, 1 working day, report within 6 weeks) in the internal procedure."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-enceintes-v12",
+   "date": "2026-11-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection R-05-01 V1.2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/04112026_Directive_FemmeEnceinte_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection des travailleuses enceintes ou qui allaitent contre les rayonnements ionisants (R-05-01, V1.2, 4 novembre 2026)",
+    "en": "FOPH directive: protection of pregnant or breastfeeding workers against ionising radiation (R-05-01, V1.2, 4 November 2026)"
+   },
+   "summary": {
+    "fr": "Exposition déterminée mensuellement dès la connaissance de la grossesse ; sur demande, dispense des travaux avec risque d'incorporation ou de contamination et des travaux réservés à la catégorie A ; limite de dose fœtale 1 mSv pour toute la grossesse, à démontrer par l'expert en incluant les risques d'accident ; en cas de dépassement, plus de travail en secteur contrôlé ou surveillé jusqu'à la naissance. Allaitement : interdiction de manipuler des substances radioactives à risque significatif d'incorporation. Sources non scellées : évaluation par l'expert des risques d'incorporation et d'exposition externe avant l'accès aux secteurs contrôlés ; tri selon l'annexe 9 ODosim. Dosimètre à hauteur de l'abdomen (poitrine pendant l'allaitement) ; dosimètre électronique recommandé à l'abdomen en radioscopie. L'expert évalue, mais la décision de poursuivre le travail revient au médecin qui suit la grossesse. Information de tout le personnel avant toute grossesse ; mesure privilégiée : affectation hors secteurs contrôlés et surveillés ; tablier enveloppant complet. Aucune liste des modifications par rapport à la version précédente.",
+    "en": "Exposure determined monthly once pregnancy is known; on request, exemption from work with incorporation or contamination risk and from work reserved for category A; fetal dose limit 1 mSv for the whole pregnancy, to be demonstrated by the expert including accident risks; if exceeded, no more work in controlled or supervised areas until birth. Breastfeeding: no handling of radioactive substances with significant incorporation risk. Unsealed sources: expert assessment of incorporation and external exposure risks before access to controlled areas; screening per Dosimetry Ordinance annex 9. Dosimeter at abdomen level (chest while breastfeeding); electronic dosimeter recommended at abdomen in fluoroscopy. The expert assesses, but the decision to continue working rests with the physician following the pregnancy. All staff informed before any pregnancy; preferred measure: assignment outside controlled and supervised areas; full wrap-around apron. No change log versus the previous version."
+   },
+   "action": {
+    "fr": "Mettre à jour la procédure interne grossesse/allaitement : information préalable de tout le personnel, évaluation par l'expert avant l'accès aux secteurs contrôlés, dispense des manipulations de sources non scellées à risque d'incorporation sur demande, dosimètre à l'abdomen avec lecture mensuelle, décision finale par le médecin qui suit la grossesse.",
+    "en": "Update the internal pregnancy/breastfeeding procedure: prior information of all staff, expert assessment before access to controlled areas, exemption on request from handling unsealed sources with incorporation risk, dosimeter at abdomen with monthly reading, final decision by the physician following the pregnancy."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-jeunes-v11",
+   "date": "2026-11-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/04112026_Directive_Jugendliche_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection et dosimétrie des jeunes exposés aux rayonnements ionisants pendant leur formation ou leur apprentissage (V1.1, 4 novembre 2026)",
+    "en": "FOPH directive: protection and dosimetry of young people exposed to ionising radiation during training or apprenticeship (V1.1, 4 November 2026)"
+   },
+   "summary": {
+    "fr": "Moins de 16 ans : exposition professionnelle interdite ; participation au positionnement uniquement en radiodiagnostic à faible dose, hors de la salle pendant l'exposition, avec dosimètre. 16-18 ans : travail sous rayonnement autorisé dans le cadre de la formation, sous la responsabilité d'une personne qualifiée et la surveillance d'un adulte expérimenté ; limites 6 mSv/an effective, 15 mSv cristallin, 150 mSv peau/extrémités (valeurs issues de la catégorie B et des recommandations internationales, l'ORaP n'en fixant pas pour les jeunes) ; pas de travail de catégorie A ni de rôle en situation d'urgence. Sources scellées ou non scellées seulement si le risque d'incorporation ou d'exposition des extrémités est faible ; tri selon l'annexe 15 ODosim en cas de risque d'incorporation ; bague obligatoire si débit de dose élevé aux mains. Dosimètre mensuel personnel à la poitrine, porté aussi lors des cours externes et procédures de qualification.",
+    "en": "Under 16: occupational exposure prohibited; participation in positioning only in low-dose diagnostic radiology, outside the room during exposure, with a dosimeter. Age 16-18: work with radiation allowed for training, under responsibility of a qualified person and supervision of an experienced adult; limits 6 mSv/year effective, 15 mSv lens, 150 mSv skin/extremities (values from category B and international guidance, as the RPO sets none for young people); no category A work and no emergency role. Sealed or unsealed sources only if incorporation or extremity exposure risk is low; screening per Dosimetry Ordinance annex 15 if incorporation risk; ring mandatory if high hand dose rates. Monthly personal dosimeter at chest, also worn during external courses and qualification procedures."
+   },
+   "action": {
+    "fr": "Pour les apprentis et stagiaires TRM de 16 à 18 ans en médecine nucléaire : supervision par un adulte expérimenté, aucune tâche de catégorie A, manipulation de sources non scellées limitée aux situations à faible risque d'incorporation et d'exposition des mains, tri si risque d'incorporation, dosimètre (et bague si nécessaire) y compris pendant les cours externes.",
+    "en": "For radiographer apprentices and trainees aged 16 to 18 in nuclear medicine: supervision by an experienced adult, no category A tasks, handling of unsealed sources limited to low incorporation and hand exposure risk situations, screening if incorporation risk, dosimeter (and ring if needed) including during external courses."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
   }
  ]
 }
