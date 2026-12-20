@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20T06:30:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -1342,6 +1342,28 @@
    },
    "access": "full",
    "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "pm-41506843",
+   "date": "2026-02",
+   "category": "neuro",
+   "source": "ACR / ACNM / ASNR / SNMMI – AJNR",
+   "url": "https://doi.org/10.3174/ajnr.A9105",
+   "doi": "10.3174/ajnr.A9105",
+   "title": {
+    "fr": "Practice parameter ACR–ACNM–ASNR–SNMMI : réalisation de la TEP/TDM cérébrale dans les démences (révision 2025)",
+    "en": "ACR–ACNM–ASNR–SNMMI practice parameter for the performance of brain PET/CT imaging in dementia (2025 revision)"
+   },
+   "summary": {
+    "fr": "Document révisé conjointement par l'ACR, l'ACNM, l'ASNR et la SNMMI (AJNR 2026;47(2):269-280 ; versions 2015, 2020, amendement 2023, révision 2025). Il couvre les indications cliniques, les qualifications du personnel et les spécifications techniques de la TEP/TDM dans les démences, pour tous les radiotraceurs TEP approuvés par la FDA (TEP-FDG, TEP amyloïde, TEP tau). Seul l'abstract est accessible : le détail des indications, protocoles et critères de compte rendu n'a pas pu être lu.",
+    "en": "Document jointly revised by ACR, ACNM, ASNR and SNMMI (AJNR 2026;47(2):269-280; versions 2015, 2020, amended 2023, revised 2025). It covers clinical indications, personnel qualifications and technical specifications of PET/CT in dementia, for all FDA-approved PET agents (FDG, amyloid and tau PET). Only the abstract is accessible: the detailed indications, protocols and reporting criteria could not be read."
+   },
+   "action": {
+    "fr": "Texte complet nécessaire (abonnement AJNR) pour comparer les protocoles locaux de TEP cérébrale FDG, amyloïde et tau à ce practice parameter ; l'abstract ne contient pas de recommandation opérationnelle.",
+    "en": "Full text needed (AJNR subscription) to compare local FDG, amyloid and tau brain PET protocols with this practice parameter; the abstract contains no operational recommendation."
+   },
+   "access": "abstract",
+   "added": "2026-12-20T06:30:00+01:00"
   }
  ]
 }
