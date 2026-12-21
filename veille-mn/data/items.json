@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:30:00+01:00",
+ "updated": "2026-12-21T06:30:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -1364,6 +1364,27 @@
    },
    "access": "abstract",
    "added": "2026-12-20T06:30:00+01:00"
+  },
+  {
+   "id": "sgnm-pet-zentren-2026-12",
+   "date": "2026-12-07",
+   "category": "sgnm",
+   "source": "SGNM – Tarife",
+   "url": "https://nuklearmedizin.ch/wp-content/uploads/2026/12/2026_12_07_PET_Zentren.pdf",
+   "title": {
+    "fr": "Liste des centres PET reconnus en Suisse (état au 07.12.2026)",
+    "en": "List of recognised PET centres in Switzerland (status 7 December 2026)"
+   },
+   "summary": {
+    "fr": "Liste bilingue allemand/français « Anerkannte PET-Zentren / Centres PET reconnus », état au 07.12.2026, publiée sur la page Tarife du site SGNM. Elle recense 39 centres (hôpitaux universitaires, cantonaux, cliniques privées et instituts de radiologie/médecine nucléaire), avec pour chacun un responsable de contact, une adresse électronique et une adresse postale. Le document ne précise ni l'émetteur, ni les modalités (PET/CT, PET/MR), ni les critères de reconnaissance, ni les changements par rapport à la version précédente.",
+    "en": "Bilingual German/French list \"Anerkannte PET-Zentren / Centres PET reconnus\", status 7 December 2026, posted on the Tarife page of the SGNM website. It lists 39 centres (university and cantonal hospitals, private clinics, radiology/nuclear medicine institutes), each with a contact person, e-mail address and postal address. The document does not state the issuer, the modalities (PET/CT, PET/MR), the recognition criteria or the changes from the previous version."
+   },
+   "action": {
+    "fr": "Vérifier que votre centre figure sur la liste et que le nom du responsable, l'adresse électronique et l'adresse postale sont exacts ; signaler toute correction à la SGNM. Le document ne contient pas d'autre consigne.",
+    "en": "Check that your centre is on the list and that the contact person, e-mail and postal address are correct; report any correction to SGNM. The document contains no other instruction."
+   },
+   "access": "full",
+   "added": "2026-12-21T06:30:00+01:00"
   }
  ]
 }
