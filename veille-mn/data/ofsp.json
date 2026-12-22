@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "page": "https://www.bag.admin.ch/fr/radioprotection-directives",
  "page_snapshot": "2026-09-29",
- "checked": "2026-12-17",
+ "checked": "2026-12-22",
  "note": {
-  "fr": "Liste relevée sur la page OFSP (copie du 29.09.2026, seule version accessible depuis le conteneur). Les dates et versions des directives « jeunes » et « travailleuses enceintes » viennent des PDF eux-mêmes (V1.1 et V1.2 du 04.11.2026), plus récents que la liste de la page. Versions vides : non indiquées sur la page.",
-  "en": "List taken from the FOPH page (copy of 29.09.2026, the only version reachable from the container). Dates and versions of the 'young people' and 'pregnant workers' directives come from the PDFs themselves (V1.1 and V1.2 of 04.11.2026), newer than the page list. Empty versions: not stated on the page."
+  "fr": "Liste relevée sur la page OFSP (copie du 29.09.2026, seule version accessible depuis le conteneur), complétée par les révisions trouvées ensuite dans les PDF : jeunes V1.1 et travailleuses enceintes V1.2 (04.11.2026), dosimétrie en milieu hospitalier R-06-03 V1 (02.11.2026), surveillance de l'incorporation V1 (19.11.2026), dosimétrie sources non scellées V1.2 (03.12.2026). Versions vides : non indiquées sur la page.",
+  "en": "List taken from the FOPH page (copy of 29.09.2026, the only version reachable from the container), completed with revisions later found in the PDFs: young people V1.1 and pregnant workers V1.2 (04.11.2026), dosimetry in hospitals R-06-03 V1 (02.11.2026), incorporation monitoring V1 (19.11.2026), unsealed-source dosimetry V1.2 (03.12.2026). Empty versions: not stated on the page."
  },
  "sections": [
   {
@@ -106,9 +106,9 @@
      },
      "version": "V1.1",
      "date": "2026-11-04",
-     "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/181125_Directive_Jugendliche_FR.pdf",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/04112026_Directive_Jugendliche_FR.pdf",
      "mn": true,
-     "item": "ofsp-jeunes"
+     "item": "ofsp-jeunes-v11"
     },
     {
      "title": {
@@ -138,9 +138,9 @@
      },
      "version": "V1.2",
      "date": "2026-11-04",
-     "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/schutz-schwangeren-oder-stillenden-mitarbeiterinnen.pdf",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/04112026_Directive_FemmeEnceinte_FR.pdf",
      "mn": true,
-     "item": "ofsp-enceintes"
+     "item": "ofsp-enceintes-v12"
     },
     {
      "title": {
@@ -291,6 +291,17 @@
    "docs": [
     {
      "title": {
+      "fr": "Surveillance de l'incorporation",
+      "en": "Incorporation monitoring"
+     },
+     "version": "V1",
+     "date": "2026-11-19",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/eeyOoSyWKbpx/Directive_Surveillance_incorporation_19112026_FR.pdf",
+     "mn": true,
+     "item": "ofsp-incorporation-2026"
+    },
+    {
+     "title": {
       "fr": "Estimation de la dose pour les produits radiopharmaceutiques et les substances radioactives",
       "en": "Dose estimation for radiopharmaceuticals and radioactive substances"
      },
@@ -316,11 +327,11 @@
       "fr": "Dosimétrie sources non scellées",
       "en": "Dosimetry for unsealed sources"
      },
-     "version": "V1.1",
-     "date": "2025-11-20",
-     "url": "https://www.bag.admin.ch/dam/fr/sd-web/042F9mY3tG0o/V1-1_251120_Directive_Dosimetrie-sources-non-scellees.pdf",
+     "version": "V1.2",
+     "date": "2026-12-03",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/QlyGxaBesf8X/Directive-Dosimetrie-sources-non-scell%C3%A9es.pdf",
      "mn": true,
-     "item": "ofsp-dosimetrie-ns"
+     "item": "ofsp-dosimetrie-ns-v12"
     },
     {
      "title": {
@@ -334,13 +345,14 @@
     },
     {
      "title": {
-      "fr": "R-06-03 Surveillance dosimétrique dans les hôpitaux (en cours de révision)",
-      "en": "R-06-03 Dosimetric monitoring in hospitals (under revision)"
+      "fr": "R-06-03 Dosimétrie en milieu hospitalier",
+      "en": "R-06-03 Dosimetry in hospitals"
      },
-     "version": "",
-     "date": "2010-04-01",
-     "url": "https://www.bag.admin.ch/dam/fr/sd-web/UVgbh5y9rga1/2010-04-01-r-06-03-fr.pdf",
-     "mn": true
+     "version": "V1",
+     "date": "2026-11-02",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/UVgbh5y9rga1/Dosim%C3%A9trie%20en%20milieu%20hospitalier_21102026.pdf",
+     "mn": true,
+     "item": "ofsp-dosimetrie-hopital-2026"
     },
     {
      "title": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-22T06:15:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -13,14 +13,14 @@
     "en": "18F-FDG PET in the era of GLP-1 receptor agonists: SNMMI/EANM/ACNM consensus statement"
    },
    "summary": {
-    "fr": "Les agonistes GLP-1, les doubles agonistes GIP/GLP-1 et les associations insuline/GLP-1 modifient le métabolisme glucidique, la vidange gastrique et la biodistribution du FDG. Aspects atypiques possibles : captation musculaire ou myocardique diffuse, rétention gastrique. Les preuves restent limitées.",
-    "en": "GLP-1 RAs, dual GIP/GLP-1 RAs and insulin/GLP-1 combinations alter glucose metabolism, gastric emptying and FDG biodistribution. Possible atypical patterns: diffuse skeletal muscle or myocardial uptake, gastric retention. Evidence remains limited."
+    "fr": "Les agonistes GLP-1, les doubles agonistes GIP/GLP-1 et les associations insuline/GLP-1 modifient le métabolisme glucidique, la vidange gastrique et la biodistribution du FDG. Aspects atypiques possibles : captation musculaire ou myocardique diffuse, rétention gastrique. Les preuves restent limitées. Le document indique qu'aucune préparation universellement acceptée n'impose l'arrêt de ces médicaments et qu'une suspension courte a peu de chances d'être utile pour les formes hebdomadaires (sémaglutide, tirzépatide), vu leur longue demi-vie. Aucun niveau de preuve ni vote d'accord n'est donné.",
+    "en": "GLP-1 RAs, dual GIP/GLP-1 RAs and insulin/GLP-1 combinations alter glucose metabolism, gastric emptying and FDG biodistribution. Possible atypical patterns: diffuse skeletal muscle or myocardial uptake, gastric retention. Evidence remains limited. The document states that no universally accepted preparation requires withholding these drugs, and that short holds are unlikely to matter for weekly agents (semaglutide, tirzepatide) given their long half-lives. No evidence grade or agreement vote is given."
    },
    "action": {
-    "fr": "Rechercher systématiquement ces traitements lors de l'anamnèse médicamenteuse avant TEP-FDG. Interpréter les aspects atypiques avec prudence et corrélation clinique, sans les attribuer d'emblée à une tumeur, une inflammation ou une infection. Pas d'arrêt de routine du traitement ; une répétition de l'examen ou une fenêtre thérapeutique se décide au cas par cas avec le prescripteur.",
-    "en": "Systematically screen for these drugs in the pre-scan medication review. Interpret atypical findings cautiously with clinical correlation, not automatically as malignancy, inflammation or infection. No routine discontinuation; repeat imaging or temporary washout is decided case by case with the prescriber."
+    "fr": "Rechercher systématiquement ces traitements lors de l'anamnèse médicamenteuse avant TEP-FDG. Interpréter les aspects atypiques avec prudence et corrélation clinique, sans les attribuer d'emblée à une tumeur, une inflammation ou une infection. Pas d'arrêt de routine du traitement ; une répétition de l'examen ou une fenêtre thérapeutique se décide au cas par cas avec le prescripteur. Documenter si possible : molécule, dose, voie, fréquence, date de la dernière dose, indication et symptômes digestifs. Conserver la préparation standard (jeûne, seuil glycémique, repos musculaire, gestion de l'insuline).",
+    "en": "Systematically screen for these drugs in the pre-scan medication review. Interpret atypical findings cautiously with clinical correlation, not automatically as malignancy, inflammation or infection. No routine discontinuation; repeat imaging or temporary washout is decided case by case with the prescriber. Document where feasible: agent, dose, route, frequency, date of last dose, indication and GI symptoms. Keep standard preparation (fasting, glucose threshold, muscle rest, insulin management)."
    },
-   "access": "abstract",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -123,14 +123,14 @@
     "en": "Appropriate use criteria for 18F-FET PET in patients with primary brain tumours"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Groupe de travail réuni par la SNMMI avec l'ASNR et la SNO. Échelle : 7–9 approprié, 4–6 peut être approprié, 1–3 rarement approprié. Approprié : distinguer tumeur viable et remaniements post-thérapeutiques dans les gliomes diffus de type adulte (8) ; planification de biopsie en cas de suspicion de gliome (7). Peut être approprié : planification de résection (6), évaluation de la réponse (6) et suivi longitudinal (6) des gliomes ; lésion cérébrale indéterminée (5), planification de radiothérapie (5), tumeur viable ou effet du traitement dans les tumeurs primitives du SNC autres que les gliomes diffus de type adulte (5). Limites : pas de bénéfice démontré sur la survie, données surtout rétrospectives et monocentriques pour la réponse, faux négatifs possibles dans certains gliomes IDH-mutés de grade 2. Protocole cité (notice FDA, adulte) : 185–259 MBq, acquisition statique de 20 min débutée 20 à 30 min après injection.",
+    "en": "Workgroup convened by SNMMI with ASNR and SNO. Scale: 7–9 appropriate, 4–6 may be appropriate, 1–3 rarely appropriate. Appropriate: viable tumour versus treatment-related change in adult-type diffuse glioma (8); biopsy planning in suspected glioma (7). May be appropriate: resection planning (6), response assessment (6) and longitudinal monitoring (6) in glioma; indeterminate brain lesion (5), radiation planning (5), viable tumour versus treatment effect in primary CNS tumours other than adult-type diffuse glioma (5). Limitations: no demonstrated survival benefit, mostly retrospective single-centre response data, possible false negatives in some IDH-mutant grade 2 gliomas. Protocol cited (FDA label, adults): 185–259 MBq, 20-min static acquisition starting 20 to 30 min after injection."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Retenir en priorité la TEP-FET pour la question récidive ou effet du traitement dans les gliomes diffus de type adulte et pour guider une biopsie. Discuter les autres indications au cas par cas (scores 5–6). Ne pas exclure un gliome de bas grade sur une TEP-FET négative. Les données d'activité et d'acquisition citées viennent de la notice américaine : vérifier le protocole et le statut du traceur applicables en Suisse.",
+    "en": "Prioritise FET PET for recurrence versus treatment effect in adult-type diffuse glioma and for biopsy guidance. Discuss the other indications case by case (scores 5–6). Do not exclude low-grade glioma on a negative FET PET. The activity and acquisition data cited come from the US label: check the protocol and tracer status applicable in Switzerland."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -255,14 +255,14 @@
     "en": "Update to the appropriate use criteria for 18F-FDG PET/CT for initial staging of malignant disease"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé. Fait suite au résumé des AUC publié en juillet 2025 (doi 10.2967/jnumed.125.270429).",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised. Follows the AUC summary published July 2025 (doi 10.2967/jnumed.125.270429)."
+    "fr": "Groupe de travail réuni par la SNMMI avec des membres de l'ACNM, l'ACR, l'ASCO, la SPR et l'EANM. Approprié (7–9) : ORL hors larynx glottique T1/stade I (7) et T2–T4/stades II–IV (8) ; poumon potentiellement résécable (9) ; sein IIB–IV (8) ; œsophage M0 (9) ; côlon-rectum (8) et pancréas (8) potentiellement résécables ; mélanome de stade II à haut risque, III ou IV (8) ; lymphome (9) ; myélome stades I–II (7) et III (8). Peut être approprié (4–6) : poumon non curable (6), sarcome (6), œsophage M1 (5), côlon-rectum (5) et pancréas (5) non curables, mélanome I–II (4). Rarement approprié : sein I–IIA (3). Limites : petites études rétrospectives hétérogènes, peu d'essais randomisés ; captation plus faible des lymphomes indolents et du carcinome lobulaire du sein.",
+    "en": "Workgroup convened by SNMMI with members from ACNM, ACR, ASCO, SPR and EANM. Appropriate (7–9): head and neck except glottic larynx, T1/stage I (7) and T2–T4/stage II–IV (8); potentially resectable lung cancer (9); breast IIB–IV (8); oesophagus M0 (9); potentially resectable colorectal (8) and pancreatic cancer (8); high-risk stage II, stage III or IV melanoma (8); lymphoma (9); myeloma stage I–II (7) and III (8). May be appropriate (4–6): non-curable lung cancer (6), sarcoma (6), oesophagus M1 (5), non-curable colorectal (5) and pancreatic cancer (5), melanoma I–II (4). Rarely appropriate: breast I–IIA (3). Limitations: small heterogeneous retrospective studies, few randomised trials; lower uptake in indolent lymphoma and lobular breast carcinoma."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Comparer la grille locale d'indications de la TEP-FDG initiale à ces scores ; justifier individuellement les demandes pour un cancer du sein de stade I–IIA et un mélanome de stade I–II. Pour la prise en charge en Suisse, les directives cliniques SGNM pour la TEP/CT (version 8.0) restent le document à consulter.",
+    "en": "Compare the local list of initial-staging FDG PET indications with these scores; justify requests for stage I–IIA breast cancer and stage I–II melanoma individually. For Swiss coverage, the SGNM clinical guidelines for PET/CT (version 8.0) remain the document to consult."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -1239,6 +1239,239 @@
    "added": "2026-12-13T06:00:00+01:00"
   },
   {
+   "id": "ofsp-dosimetrie-ns-v12",
+   "date": "2026-12-03",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/QlyGxaBesf8X/Directive-Dosimetrie-sources-non-scell%C3%A9es.pdf",
+   "title": {
+    "fr": "Directive OFSP : dosimétrie lors de l'utilisation de sources radioactives non scellées (V1.2, 3 décembre 2026)",
+    "en": "FOPH directive: dosimetry when using unsealed radioactive sources (V1.2, 3 December 2026)"
+   },
+   "summary": {
+    "fr": "Nouvelle version de la directive (V1.1 du 20.11.2025). Base légale mise à jour : ordonnance sur la dosimétrie individuelle et de l'environnement du 29 janvier 2026. Personnes professionnellement exposées : risque de dépasser 1 mSv/an (cristallin 15 mSv, peau 50 mSv) ou séjour en secteur contrôlé au moins une fois par semaine en moyenne ; manipulation de sources non scellées en secteur contrôlé = catégorie A ; personnes présentes quelques jours : dosimètre électronique, doses relevées par l'expert. Extrémités : obligatoire au-delà de 200 LA/an (gamma ou bêta Emax > 1 MeV), bague TLD/OSL face palmaire sur la phalange moyenne de l'index ou du majeur de la main non dominante, dose = 5 × lecture, facteur individuel possible avec l'accord de l'autorité. Incorporation : au-delà de 200 LA/an (20 LA volatils/gaz), mesures de tri par l'entreprise ; les seuils de tri par nucléide sont renvoyés à la directive OFSP sur la surveillance de l'incorporation ; seuils des appareils de tri vérifiés au moins tous les 3 ans ; procédures, étalonnage, AQ et résultats individuels documentés. Annexe 1 : seuils par nucléide (corps entier > 1 LA pour Tc-99m, F-18, Ga-68, I-131, Lu-177, Y-90, Ra-223, Ac-225… ; extrémités > 200 LA). Aucune liste des modifications ni date d'entrée en vigueur dans le document.",
+    "en": "New version of the directive (V1.1 of 20.11.2025). Legal basis updated: Ordinance on individual and environmental dosimetry of 29 January 2026. Occupationally exposed persons: may exceed 1 mSv/year (lens 15 mSv, skin 50 mSv) or stay in controlled areas at least once a week on average; handling unsealed sources in controlled areas = category A; persons present for a few days: electronic dosimeter, doses recorded by the expert. Extremities: required above 200 LA/year (gamma or beta Emax > 1 MeV), TLD/OSL ring palm side on middle phalanx of index or middle finger of the non-dominant hand, dose = 5 × reading, individual factor possible with authority agreement. Incorporation: above 200 LA/year (20 LA volatile/gas), screening measurements by the company; nuclide-specific screening thresholds now refer to the FOPH incorporation monitoring directive; screening device thresholds checked at least every 3 years; procedures, calibration, QA and individual results documented. Annex 1: thresholds per nuclide (whole body > 1 LA for Tc-99m, F-18, Ga-68, I-131, Lu-177, Y-90, Ra-223, Ac-225…; extremities > 200 LA). The document gives no change log and no entry-into-force date."
+   },
+   "action": {
+    "fr": "Remplacer la V1.1 par la V1.2 dans les références internes de radioprotection ; prendre les seuils de tri dans la nouvelle directive sur la surveillance de l'incorporation ; vérifier que la bague est portée sur la main non dominante, face palmaire ; vérifier la documentation des procédures de tri, de l'étalonnage (contrôle au moins tous les 3 ans) et des résultats individuels.",
+    "en": "Replace V1.1 with V1.2 in internal radiation protection references; take screening thresholds from the new incorporation monitoring directive; check that the ring is worn on the non-dominant hand, palm side; check documentation of screening procedures, calibration (checked at least every 3 years) and individual results."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-incorporation-2026",
+   "date": "2026-11-19",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/eeyOoSyWKbpx/Directive_Surveillance_incorporation_19112026_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP pour la mise en œuvre de la surveillance de l'incorporation (V1, 19 novembre 2026)",
+    "en": "FOPH directive on implementing incorporation monitoring (V1, 19 November 2026)"
+   },
+   "summary": {
+    "fr": "Nouvelle directive (bases : ODosim art. 33 et 35, annexe 9 ; ORaP art. 56-57). Travailleurs professionnellement exposés à risque de contamination interne ; apports chroniques exclus. Le tri est un contrôle oui/non par rapport à un seuil correspondant à E50 = 1 mSv/an. Méthodes : activité urinaire, contamination des mains, activité thoracique, débit de dose à l'estomac/abdomen, activité thyroïdienne, concentration dans l'air. Valeurs : F-18 et Ga-68, débit de dose à l'abdomen toutes les 4 h, seuil 1 µSv/h (tri obligatoire pour F-18 ; alternative air 4000 Bq/m³ pour F-18) ; Tc-99m 1 µSv/h (8 h dans le tableau, 8-12 h dans la fiche) ; Lu-177 et Y-90, contamination des mains après chaque application, 300 Bq/cm² ; Ra-223 12 Bq/cm² ; Ac-225 20 Bq/cm² ; I-131, thyroïde 2000 Bq, tri tous les 7 j ; I-125, 1500 Bq, tous les 30 j. Dépassement : mesure d'incorporation obligatoire par un service de dosimétrie individuelle agréé, qui détermine E50 ; pour les nucléides sans mesure d'incorporation (F-18, C-11, O-15, Ga-68, Tc-99m), investigation par un expert avec l'accord de l'autorité ; analyse approfondie si les limites ORaP sont dépassées.",
+    "en": "New directive (basis: Dosimetry Ordinance art. 33 and 35, annex 9; RPO art. 56-57). Occupationally exposed workers at risk of internal contamination; chronic intakes excluded. Screening is a yes/no check against a threshold corresponding to E50 = 1 mSv/year. Methods: urine activity, hand contamination, thorax activity, dose rate at stomach/abdomen, thyroid activity, air concentration. Values: F-18 and Ga-68, dose rate at abdomen every 4 h, threshold 1 µSv/h (screening mandatory for F-18; air alternative 4000 Bq/m³ for F-18); Tc-99m 1 µSv/h (8 h in the table, 8-12 h in the datasheet); Lu-177 and Y-90, hand contamination after each application, 300 Bq/cm²; Ra-223 12 Bq/cm²; Ac-225 20 Bq/cm²; I-131, thyroid 2000 Bq, screening every 7 d; I-125, 1500 Bq, every 30 d. Exceedance: incorporation measurement mandatory by an approved individual dosimetry service, which determines E50; for nuclides without incorporation measurement (F-18, C-11, O-15, Ga-68, Tc-99m), investigation by an expert with authority agreement; in-depth analysis if RPO limits are exceeded."
+   },
+   "action": {
+    "fr": "Mettre à jour les procédures de tri du service avec les seuils et fréquences de cette directive, en particulier Ra-223 : 12 Bq/cm² aux mains (la fiche V1.1 de la directive dosimétrie sources non scellées indiquait 50 Bq/cm²) et Ac-225 : 20 Bq/cm² ; vérifier que le tri F-18 et Ga-68 toutes les 4 h est réalisé et documenté ; définir la filière en cas de dépassement (service de dosimétrie agréé ou expert, information de l'autorité).",
+    "en": "Update departmental screening procedures with the thresholds and frequencies of this directive, especially Ra-223: 12 Bq/cm² on hands (the V1.1 unsealed sources dosimetry entry gave 50 Bq/cm²) and Ac-225: 20 Bq/cm²; check that F-18 and Ga-68 screening every 4 h is performed and documented; define the pathway after an exceedance (approved dosimetry service or expert, authority informed)."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-dosimetrie-hopital-2026",
+   "date": "2026-11-02",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection R-06-03 V1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/UVgbh5y9rga1/Dosim%C3%A9trie%20en%20milieu%20hospitalier_21102026.pdf",
+   "title": {
+    "fr": "Directive OFSP : dosimétrie en milieu hospitalier (R-06-03, V1, 2 novembre 2026)",
+    "en": "FOPH directive: dosimetry in hospitals (R-06-03, V1, 2 November 2026)"
+   },
+   "summary": {
+    "fr": "Version datée du 02.11.2026 (publiée le 05.11.2026 sur la page OFSP). Limites annuelles : adultes 20 mSv effective, 500 mSv extrémités, 20 mSv cristallin ; 16-18 ans 6/150/15 mSv ; moins de 16 ans interdit ; fœtus ≤ 1 mSv après déclaration. Dosimètre corps entier obligatoire à hauteur de poitrine (abdomen pour les femmes enceintes), sous le tablier. Extrémités obligatoires en médecine nucléaire et dès que la dose aux extrémités peut dépasser 25 mSv/an ; bague phalange médiane index ou majeur, main gauche des droitiers, facteur 5 pour les sources non scellées. Cristallin : Hp(3), facteur par défaut 0,5 ; dosimètre cristallin requis au-delà de 15 mSv/an. Médecine nucléaire (tableau) : corps entier et extrémités obligatoires ; cristallin selon étude de poste, recommandé selon le type de manipulation ; personnel de nettoyage non professionnellement exposé (≤ 1 mSv/an). Dosimètres électroniques : optimisation et formation, ne remplacent pas les dosimètres agréés. Seuils d'annonce par période : corps entier 2 mSv, peau/mains/pieds 50 mSv, cristallin 2 mSv ; annonce au titulaire et à l'OFSP sous 10 jours ; dépassement de limite : notification en 1 jour ouvrable, rapport sous 6 semaines. Lectures mensuelles.",
+    "en": "Version dated 02.11.2026 (published 05.11.2026 on the FOPH page). Annual limits: adults 20 mSv effective, 500 mSv extremities, 20 mSv lens; age 16-18 6/150/15 mSv; under 16 prohibited; fetus ≤ 1 mSv after declaration. Whole-body dosimeter mandatory at chest level (abdomen for pregnant women), under the apron. Extremity dosimetry mandatory in nuclear medicine and whenever extremity dose may exceed 25 mSv/year; ring on middle phalanx of index or middle finger, left hand for right-handers, factor 5 for unsealed sources. Lens: Hp(3), default factor 0.5; lens dosimeter required above 15 mSv/year. Nuclear medicine (table): whole body and extremities mandatory; lens per workplace study, recommended depending on handling type; cleaning staff not occupationally exposed (≤ 1 mSv/year). Electronic dosimeters: optimisation and training, do not replace approved dosimeters. Notification thresholds per period: whole body 2 mSv, skin/hands/feet 50 mSv, lens 2 mSv; notification to licence holder and FOPH within 10 days; limit exceedance: notification within 1 working day, report within 6 weeks. Monthly readings."
+   },
+   "action": {
+    "fr": "Vérifier que tout le personnel de médecine nucléaire porte dosimètre corps entier et bague ; faire réaliser par l'expert une étude de poste pour la dosimétrie du cristallin selon les manipulations ; vérifier le statut du personnel de nettoyage (≤ 1 mSv/an) ; intégrer les seuils d'annonce (2 mSv / 50 mSv / 2 mSv) et les délais (10 jours, 1 jour ouvrable, rapport sous 6 semaines) dans la procédure interne.",
+    "en": "Check that all nuclear medicine staff wear a whole-body dosimeter and a ring; have the expert perform a workplace study for lens dosimetry according to handling; check cleaning staff status (≤ 1 mSv/year); include notification thresholds (2 mSv / 50 mSv / 2 mSv) and deadlines (10 days, 1 working day, report within 6 weeks) in the internal procedure."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-enceintes-v12",
+   "date": "2026-11-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection R-05-01 V1.2",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/04112026_Directive_FemmeEnceinte_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection des travailleuses enceintes ou qui allaitent contre les rayonnements ionisants (R-05-01, V1.2, 4 novembre 2026)",
+    "en": "FOPH directive: protection of pregnant or breastfeeding workers against ionising radiation (R-05-01, V1.2, 4 November 2026)"
+   },
+   "summary": {
+    "fr": "Exposition déterminée mensuellement dès la connaissance de la grossesse ; sur demande, dispense des travaux avec risque d'incorporation ou de contamination et des travaux réservés à la catégorie A ; limite de dose fœtale 1 mSv pour toute la grossesse, à démontrer par l'expert en incluant les risques d'accident ; en cas de dépassement, plus de travail en secteur contrôlé ou surveillé jusqu'à la naissance. Allaitement : interdiction de manipuler des substances radioactives à risque significatif d'incorporation. Sources non scellées : évaluation par l'expert des risques d'incorporation et d'exposition externe avant l'accès aux secteurs contrôlés ; tri selon l'annexe 9 ODosim. Dosimètre à hauteur de l'abdomen (poitrine pendant l'allaitement) ; dosimètre électronique recommandé à l'abdomen en radioscopie. L'expert évalue, mais la décision de poursuivre le travail revient au médecin qui suit la grossesse. Information de tout le personnel avant toute grossesse ; mesure privilégiée : affectation hors secteurs contrôlés et surveillés ; tablier enveloppant complet. Aucune liste des modifications par rapport à la version précédente.",
+    "en": "Exposure determined monthly once pregnancy is known; on request, exemption from work with incorporation or contamination risk and from work reserved for category A; fetal dose limit 1 mSv for the whole pregnancy, to be demonstrated by the expert including accident risks; if exceeded, no more work in controlled or supervised areas until birth. Breastfeeding: no handling of radioactive substances with significant incorporation risk. Unsealed sources: expert assessment of incorporation and external exposure risks before access to controlled areas; screening per Dosimetry Ordinance annex 9. Dosimeter at abdomen level (chest while breastfeeding); electronic dosimeter recommended at abdomen in fluoroscopy. The expert assesses, but the decision to continue working rests with the physician following the pregnancy. All staff informed before any pregnancy; preferred measure: assignment outside controlled and supervised areas; full wrap-around apron. No change log versus the previous version."
+   },
+   "action": {
+    "fr": "Mettre à jour la procédure interne grossesse/allaitement : information préalable de tout le personnel, évaluation par l'expert avant l'accès aux secteurs contrôlés, dispense des manipulations de sources non scellées à risque d'incorporation sur demande, dosimètre à l'abdomen avec lecture mensuelle, décision finale par le médecin qui suit la grossesse.",
+    "en": "Update the internal pregnancy/breastfeeding procedure: prior information of all staff, expert assessment before access to controlled areas, exemption on request from handling unsealed sources with incorporation risk, dosimeter at abdomen with monthly reading, final decision by the physician following the pregnancy."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "ofsp-jeunes-v11",
+   "date": "2026-11-04",
+   "category": "swiss",
+   "source": "OFSP – Directive radioprotection V1.1",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/04112026_Directive_Jugendliche_FR.pdf",
+   "title": {
+    "fr": "Directive OFSP : protection et dosimétrie des jeunes exposés aux rayonnements ionisants pendant leur formation ou leur apprentissage (V1.1, 4 novembre 2026)",
+    "en": "FOPH directive: protection and dosimetry of young people exposed to ionising radiation during training or apprenticeship (V1.1, 4 November 2026)"
+   },
+   "summary": {
+    "fr": "Moins de 16 ans : exposition professionnelle interdite ; participation au positionnement uniquement en radiodiagnostic à faible dose, hors de la salle pendant l'exposition, avec dosimètre. 16-18 ans : travail sous rayonnement autorisé dans le cadre de la formation, sous la responsabilité d'une personne qualifiée et la surveillance d'un adulte expérimenté ; limites 6 mSv/an effective, 15 mSv cristallin, 150 mSv peau/extrémités (valeurs issues de la catégorie B et des recommandations internationales, l'ORaP n'en fixant pas pour les jeunes) ; pas de travail de catégorie A ni de rôle en situation d'urgence. Sources scellées ou non scellées seulement si le risque d'incorporation ou d'exposition des extrémités est faible ; tri selon l'annexe 15 ODosim en cas de risque d'incorporation ; bague obligatoire si débit de dose élevé aux mains. Dosimètre mensuel personnel à la poitrine, porté aussi lors des cours externes et procédures de qualification.",
+    "en": "Under 16: occupational exposure prohibited; participation in positioning only in low-dose diagnostic radiology, outside the room during exposure, with a dosimeter. Age 16-18: work with radiation allowed for training, under responsibility of a qualified person and supervision of an experienced adult; limits 6 mSv/year effective, 15 mSv lens, 150 mSv skin/extremities (values from category B and international guidance, as the RPO sets none for young people); no category A work and no emergency role. Sealed or unsealed sources only if incorporation or extremity exposure risk is low; screening per Dosimetry Ordinance annex 15 if incorporation risk; ring mandatory if high hand dose rates. Monthly personal dosimeter at chest, also worn during external courses and qualification procedures."
+   },
+   "action": {
+    "fr": "Pour les apprentis et stagiaires TRM de 16 à 18 ans en médecine nucléaire : supervision par un adulte expérimenté, aucune tâche de catégorie A, manipulation de sources non scellées limitée aux situations à faible risque d'incorporation et d'exposition des mains, tri si risque d'incorporation, dosimètre (et bague si nécessaire) y compris pendant les cours externes.",
+    "en": "For radiographer apprentices and trainees aged 16 to 18 in nuclear medicine: supervision by an experienced adult, no category A tasks, handling of unsealed sources limited to low incorporation and hand exposure risk situations, screening if incorporation risk, dosimeter (and ring if needed) including during external courses."
+   },
+   "access": "full",
+   "added": "2026-12-19T05:57:48+01:00"
+  },
+  {
+   "id": "pm-41506843",
+   "date": "2026-02",
+   "category": "neuro",
+   "source": "ACR / ACNM / ASNR / SNMMI – AJNR",
+   "url": "https://doi.org/10.3174/ajnr.A9105",
+   "doi": "10.3174/ajnr.A9105",
+   "title": {
+    "fr": "Practice parameter ACR–ACNM–ASNR–SNMMI : réalisation de la TEP/TDM cérébrale dans les démences (révision 2025)",
+    "en": "ACR–ACNM–ASNR–SNMMI practice parameter for the performance of brain PET/CT imaging in dementia (2025 revision)"
+   },
+   "summary": {
+    "fr": "Document révisé conjointement par l'ACR, l'ACNM, l'ASNR et la SNMMI (AJNR 2026;47(2):269-280 ; versions 2015, 2020, amendement 2023, révision 2025). Il couvre les indications cliniques, les qualifications du personnel et les spécifications techniques de la TEP/TDM dans les démences, pour tous les radiotraceurs TEP approuvés par la FDA (TEP-FDG, TEP amyloïde, TEP tau). Seul l'abstract est accessible : le détail des indications, protocoles et critères de compte rendu n'a pas pu être lu.",
+    "en": "Document jointly revised by ACR, ACNM, ASNR and SNMMI (AJNR 2026;47(2):269-280; versions 2015, 2020, amended 2023, revised 2025). It covers clinical indications, personnel qualifications and technical specifications of PET/CT in dementia, for all FDA-approved PET agents (FDG, amyloid and tau PET). Only the abstract is accessible: the detailed indications, protocols and reporting criteria could not be read."
+   },
+   "action": {
+    "fr": "Texte complet nécessaire (abonnement AJNR) pour comparer les protocoles locaux de TEP cérébrale FDG, amyloïde et tau à ce practice parameter ; l'abstract ne contient pas de recommandation opérationnelle.",
+    "en": "Full text needed (AJNR subscription) to compare local FDG, amyloid and tau brain PET protocols with this practice parameter; the abstract contains no operational recommendation."
+   },
+   "access": "abstract",
+   "added": "2026-12-20T06:30:00+01:00"
+  },
+  {
+   "id": "sgnm-pet-zentren-2026-12",
+   "date": "2026-12-07",
+   "category": "sgnm",
+   "source": "SGNM – Tarife",
+   "url": "https://nuklearmedizin.ch/wp-content/uploads/2026/12/2026_12_07_PET_Zentren.pdf",
+   "title": {
+    "fr": "Liste des centres PET reconnus en Suisse (état au 07.12.2026)",
+    "en": "List of recognised PET centres in Switzerland (status 7 December 2026)"
+   },
+   "summary": {
+    "fr": "Liste bilingue allemand/français « Anerkannte PET-Zentren / Centres PET reconnus », état au 07.12.2026, publiée sur la page Tarife du site SGNM. Elle recense 39 centres (hôpitaux universitaires, cantonaux, cliniques privées et instituts de radiologie/médecine nucléaire), avec pour chacun un responsable de contact, une adresse électronique et une adresse postale. Le document ne précise ni l'émetteur, ni les modalités (PET/CT, PET/MR), ni les critères de reconnaissance, ni les changements par rapport à la version précédente.",
+    "en": "Bilingual German/French list \"Anerkannte PET-Zentren / Centres PET reconnus\", status 7 December 2026, posted on the Tarife page of the SGNM website. It lists 39 centres (university and cantonal hospitals, private clinics, radiology/nuclear medicine institutes), each with a contact person, e-mail address and postal address. The document does not state the issuer, the modalities (PET/CT, PET/MR), the recognition criteria or the changes from the previous version."
+   },
+   "action": {
+    "fr": "Vérifier que votre centre figure sur la liste et que le nom du responsable, l'adresse électronique et l'adresse postale sont exacts ; signaler toute correction à la SGNM. Le document ne contient pas d'autre consigne.",
+    "en": "Check that your centre is on the list and that the contact person, e-mail and postal address are correct; report any correction to SGNM. The document contains no other instruction."
+   },
+   "access": "full",
+   "added": "2026-12-21T06:30:00+01:00"
+  },
+  {
+   "id": "snmmi-auc-mbi-2025",
+   "date": "2025-08-26",
+   "category": "oncology",
+   "source": "SNMMI – J Nucl Med Technol (AUC)",
+   "url": "https://doi.org/10.2967/jnmt.125.270865",
+   "doi": "10.2967/jnmt.125.270865",
+   "title": {
+    "fr": "Critères d'utilisation appropriée de l'imagerie moléculaire du sein (MBI au 99mTc-sestamibi)",
+    "en": "Appropriate use criteria for molecular breast imaging (99mTc-sestamibi MBI)"
+   },
+   "summary": {
+    "fr": "Groupe de travail SNMMI avec ACR, ACNM, SBI, ASBrS, ASCO et EANM ; document en ligne sur le site SNMMI depuis le 31.1.2025, publié au JNMT le 26.8.2025. Approprié : dépistage complémentaire après mammographie en cas de seins denses, risque élevé (8) ou moyen/intermédiaire (7) ; suivi de la réponse au traitement néoadjuvant (7) ; biopsie guidée par MBI (7). Peut être approprié : bilan d'extension local initial (6), signe clinique suspect avec mammographie et échographie négatives (6), imagerie indéterminée (6), surveillance après cancer du sein (5), cancer du sein de primitif inconnu (5), mammographie techniquement limitée (5), seins non denses à haut risque (4), biopsie discordante (4). Rarement approprié : seins non denses à risque moyen/intermédiaire (3), stratification du risque (3), dépistage isolé (2). Activité standard citée : 240–300 MBq ; 600–800 MBq pour la biopsie guidée.",
+    "en": "SNMMI workgroup with ACR, ACNM, SBI, ASBrS, ASCO and EANM; posted on the SNMMI website on 31 Jan 2025, published in JNMT on 26 Aug 2025. Appropriate: supplemental screening after mammography in dense breasts, high (8) or average/intermediate risk (7); neoadjuvant response monitoring (7); MBI-guided biopsy (7). May be appropriate: initial local staging (6), suspicious clinical finding with negative mammogram and ultrasound (6), indeterminate imaging (6), surveillance after breast cancer (5), unknown primary breast cancer (5), technically limited mammogram (5), non-dense breasts at high risk (4), discordant biopsy (4). Rarely appropriate: non-dense breasts at average/intermediate risk (3), risk stratification (3), standalone screening (2). Standard activity cited: 240–300 MBq; 600–800 MBq for guided biopsy."
+   },
+   "action": {
+    "fr": "Dans les services qui pratiquent la MBI : aligner les indications sur ces scores, ne pas la proposer comme dépistage isolé et comparer l'activité locale aux 240–300 MBq cités. Pour les autres services, le document n'impose aucun changement.",
+    "en": "In departments performing MBI: align indications with these scores, do not offer it as standalone screening, and compare local activity with the 240–300 MBq cited. For other departments the document requires no change."
+   },
+   "access": "full",
+   "added": "2026-12-22T06:15:00+01:00"
+  },
+  {
+   "id": "snmmi-auc-pet-mpi-2-2025",
+   "date": "2025-02-05",
+   "category": "cardio",
+   "source": "SNMMI – AUC (site SNMMI)",
+   "url": "https://snmmi.org/Web/Clinical-Practice/Appropriate-Use-Criteria/Articles/Updated_Appropriate-Use-Criteria-for-PET-Myocardial-Perfusion-Imaging_2",
+   "title": {
+    "fr": "Critères d'utilisation appropriée de la TEP de perfusion myocardique, version 2.0",
+    "en": "Updated appropriate use criteria for PET myocardial perfusion imaging, version 2.0"
+   },
+   "summary": {
+    "fr": "Document SNMMI avec ACC, ASNC, CCS, CSCNCTI, SCCT, AHA, ACP et EANM. Lecture partielle : le PDF n'a pu être lu que jusqu'au début de la section 8. Selon l'éditorial du JNM (doi 10.2967/jnumed.124.269154), l'approbation du 18F-flurpiridaz par la FDA ne modifie pas les critères existants (2020) ; l'information a été ajoutée à l'introduction. La revue systématique s'arrête à novembre 2017. Exemples de scores : patient symptomatique à probabilité prétest intermédiaire ou élevée, approprié (7–9) ; insuffisance cardiaque à fraction d'éjection réduite, approprié (7–9) ; TEP de repos pour sarcoïdose cardiaque, approprié (9) ; patient diabétique ou obèse symptomatique avec SPECT normale, approprié (8) ; patient diabétique ou obèse asymptomatique avec ECG d'effort négatif, rarement approprié (1).",
+    "en": "SNMMI document with ACC, ASNC, CCS, CSCNCTI, SCCT, AHA, ACP and EANM. Partially read: the PDF could only be read up to the start of section 8. According to the JNM editorial (doi 10.2967/jnumed.124.269154), FDA approval of 18F-flurpiridaz does not affect the existing (2020) criteria; the information was added to the introduction. The systematic review ends in November 2017. Example scores: symptomatic patient with intermediate or high pretest probability, appropriate (7–9); heart failure with reduced ejection fraction, appropriate (7–9); rest PET for cardiac sarcoidosis, appropriate (9); symptomatic diabetic or obese patient with normal SPECT, appropriate (8); asymptomatic diabetic or obese patient with negative exercise ECG, rarely appropriate (1)."
+   },
+   "action": {
+    "fr": "Pas de changement d'indication attendu si les critères de 2020 sont déjà appliqués. Dans les centres pratiquant la TEP de perfusion, consulter la grille complète des scénarios avant d'adapter une filière.",
+    "en": "No change of indication expected if the 2020 criteria are already applied. In centres performing perfusion PET, consult the full scenario table before changing a pathway."
+   },
+   "access": "abstract",
+   "added": "2026-12-22T06:15:00+01:00"
+  },
+  {
+   "id": "asnc-f18-lab-2025",
+   "date": "2025",
+   "category": "cardio",
+   "source": "ASNC – J Nucl Cardiol (information statement)",
+   "url": "https://www.journalofnuclearcardiology.org/article/S1071-3581(25)00104-7/fulltext",
+   "title": {
+    "fr": "Aspects pratiques de laboratoire pour les radiotraceurs de perfusion myocardique au 18F : information statement ASNC",
+    "en": "Laboratory considerations on the use of F-18 myocardial perfusion imaging radiotracers: an ASNC information statement"
+   },
+   "summary": {
+    "fr": "Article non lu (page du journal inaccessible). D'après un article de presse d'AuntMinnie du 4.6.2025, il couvre les aspects de radiation, cliniques, de protocole et d'interprétation des traceurs de perfusion au 18F, à l'intention de toute l'équipe de cardiologie nucléaire. Recommandations non résumées.",
+    "en": "Article not read (journal page inaccessible). According to an AuntMinnie news article of 4 June 2025, it covers radiation, clinical, protocol and interpretation aspects of F-18 perfusion tracers, for the whole nuclear cardiology team. Recommendations not summarised."
+   },
+   "action": {
+    "fr": "Lire le document complet avant d'introduire un traceur de perfusion au 18F.",
+    "en": "Read the full document before introducing an F-18 perfusion tracer."
+   },
+   "access": "title",
+   "added": "2026-12-22T06:15:00+01:00"
+  },
+  {
+   "id": "sgnm-chop-rlt-2026",
+   "date": "2026-01-22",
+   "category": "sgnm",
+   "source": "SGNM – CHOP-Codes",
+   "url": "https://nuklearmedizin.ch/wp-content/uploads/2026/01/2026_01_22_Radioligandentherapie_Gegenueberstellung_CHOP-Codes_2026.pdf",
+   "title": {
+    "fr": "Thérapie par radioligands : correspondance entre codes CHOP 2026 et substances (version 1.0)",
+    "en": "Radioligand therapy: CHOP 2026 codes matched to substances (version 1.0)"
+   },
+   "summary": {
+    "fr": "Tableau (en allemand) de la sous-catégorie CHOP 92.2A, valable dès le 1.1.2026. Les codes distinguent la cible et le mode de fabrication (préparation magistrale ou produit industriel). Exemples : [177Lu]Lu-DOTATOC magistral, 92.2A.11 ; Lutathera, 92.2A.12 ; antagonistes de la somatostatine magistraux ([161Tb]Tb-DOTA-LM3, [177Lu]Lu-satoréotide tétraxétan), 92.2A.13 ; [177Lu]Lu-PSMA-I&T magistral, 92.2A.15 ; Pluvicto et [225Ac]Ac-PSMA-617, 92.2A.16. Codes également prévus pour les ligands FAP (.17/.18) et les anticorps (.21/.22).",
+    "en": "Table (in German) for CHOP subcategory 92.2A, valid from 1 Jan 2026. Codes distinguish the target and the mode of manufacture (compounded or industrial product). Examples: compounded [177Lu]Lu-DOTATOC, 92.2A.11; Lutathera, 92.2A.12; compounded somatostatin antagonists ([161Tb]Tb-DOTA-LM3, [177Lu]Lu-satoreotide tetraxetan), 92.2A.13; compounded [177Lu]Lu-PSMA-I&T, 92.2A.15; Pluvicto and [225Ac]Ac-PSMA-617, 92.2A.16. Codes are also provided for FAP ligands (.17/.18) and antibodies (.21/.22)."
+   },
+   "action": {
+    "fr": "Vérifier avec le service de codage que chaque radioligand utilisé est associé au bon code, en distinguant préparation magistrale et produit industriel. Le tableau porte sur CHOP 2026 : pour les séjours dès 2027, contrôler les codes dans le catalogue CHOP en vigueur.",
+    "en": "Check with the coding department that each radioligand used is mapped to the correct code, distinguishing compounded from industrial products. The table covers CHOP 2026: for stays from 2027 onwards, check the codes in the CHOP catalogue then in force."
+   },
+   "access": "full",
+   "added": "2026-12-22T06:15:00+01:00"
+  },
+  {
    "id": "ofsp-expert",
    "date": "2025-12-04",
    "category": "swiss",
@@ -1297,48 +1530,6 @@
    "action": {
     "fr": "Vérifier que le registre interne couvre aussi les quasi-incidents ; intégrer à la procédure d'annonce les cas de médecine nucléaire (confusion patient/radiopharmaceutique, CQ non conforme, extravasation, surdosage injustifié) avec les délais de 30 jours et 6 semaines ; documenter l'information au patient ; organiser les réunions du groupe interdisciplinaire avec procès-verbal.",
     "en": "Check that the internal register also covers near misses; add nuclear medicine cases (patient/radiopharmaceutical mix-up, failed QC, extravasation, unjustified overdose) to the reporting procedure with the 30-day and 6-week deadlines; document patient information; hold minuted interdisciplinary working group meetings."
-   },
-   "access": "full",
-   "added": "2026-12-16T15:00:00+01:00"
-  },
-  {
-   "id": "ofsp-jeunes",
-   "date": "2026-11-04",
-   "category": "swiss",
-   "source": "OFSP – Directive radioprotection V1.1",
-   "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/181125_Directive_Jugendliche_FR.pdf",
-   "title": {
-    "fr": "Directive OFSP : protection et dosimétrie des jeunes en formation exposés aux rayonnements ionisants (V1.1, 04.11.2026)",
-    "en": "FOPH directive: protection and dosimetry of young trainees exposed to ionising radiation (V1.1, 4 Nov 2026)"
-   },
-   "summary": {
-    "fr": "Moins de 16 ans : travail exposant aux rayonnements interdit (art. 53 ORaP). 16-18 ans : travail de formation autorisé ; limites 6 mSv/an (dose efficace), 15 mSv/an (cristallin), 150 mSv/an (peau, extrémités). Dès 18 ans : limites des personnes professionnellement exposées (20 / 20 / 500 mSv/an). Est professionnellement exposé quiconque peut dépasser 1 mSv, 15 mSv cristallin ou 50 mSv peau par an, ou séjourne au moins une fois par semaine en secteur contrôlé ou surveillé. Dosimètre individuel obligatoire, lu mensuellement, non partagé ; dosimètre d'extrémités si débits de dose élevés aux mains ; mesures de tri si risque d'incorporation. L'employeur paie la dosimétrie, y compris pendant les cours externes et examens. Moins de 18 ans en secteur contrôlé ou surveillé : sous la responsabilité d'un adulte expérimenté, accès seulement si indispensable ; sources non scellées seulement si le risque d'incorporation et d'exposition des extrémités est faible. Aucune règle propre à la médecine nucléaire.",
-    "en": "Under 16: work involving radiation exposure forbidden (Art. 53 RPO). Age 16-18: training work allowed; limits 6 mSv/year (effective dose), 15 mSv/year (lens), 150 mSv/year (skin, extremities). From 18: occupational limits (20 / 20 / 500 mSv/year). Occupationally exposed: anyone who may exceed 1 mSv, 15 mSv lens or 50 mSv skin per year, or who is in a controlled or supervised area at least once a week. Personal dosimeter mandatory, read monthly, not shared; extremity dosimeter if hand dose rates are high; triage measurements if incorporation risk. Employer pays for dosimetry, including during external courses and exams. Under-18s in controlled or supervised areas: under an experienced adult's responsibility, access only when indispensable; unsealed sources only if incorporation and extremity exposure risks are low. No nuclear-medicine-specific rules."
-   },
-   "action": {
-    "fr": "Pour tout stagiaire ou apprenti de moins de 18 ans : vérifier l'âge (≥ 16 ans), désigner un adulte responsable, limiter l'accès au secteur contrôlé au strict nécessaire, exclure les manipulations à risque d'incorporation ou d'exposition des mains (préparation, thérapie), fournir un dosimètre personnel payé par l'employeur et appliquer la limite de 6 mSv/an.",
-    "en": "For any trainee or apprentice under 18: check age (≥ 16), appoint a responsible adult, restrict controlled-area access to what is strictly necessary, exclude tasks with incorporation or hand-exposure risk (preparation, therapy), provide an employer-paid personal dosimeter and apply the 6 mSv/year limit."
-   },
-   "access": "full",
-   "added": "2026-12-16T15:00:00+01:00"
-  },
-  {
-   "id": "ofsp-enceintes",
-   "date": "2026-11-04",
-   "category": "swiss",
-   "source": "OFSP – Directive radioprotection R-05-01 V1.2",
-   "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/schutz-schwangeren-oder-stillenden-mitarbeiterinnen.pdf",
-   "title": {
-    "fr": "Directive OFSP : protection des travailleuses enceintes ou qui allaitent (R-05-01, V1.2, 04.11.2026)",
-    "en": "FOPH directive: protection of pregnant or breastfeeding workers (R-05-01, V1.2, 4 Nov 2026)"
-   },
-   "summary": {
-    "fr": "Dose efficace à l'enfant à naître ≤ 1 mSv de l'annonce de la grossesse jusqu'au terme (art. 57 ORaP) ; exposition déterminée mensuellement. La travailleuse enceinte peut demander à être dispensée des travaux avec substances radioactives présentant un risque d'incorporation ou de contamination et des travaux réservés à la catégorie A. En cas de dépassement : arrêt du travail en secteur contrôlé ou surveillé jusqu'à l'accouchement (art. 58). Allaitement : pas de travail avec des substances radioactives présentant un risque d'incorporation important (art. 53 al. 6). La manipulation et l'administration d'isotopes en médecine nucléaire sont citées parmi les tâches à doses plus élevées ; contrôle d'incorporation par mesures de tri si risque. Dosimètre à hauteur de l'abdomen pendant la grossesse (second dosimètre sur le tablier si un tablier est porté) ; à hauteur de poitrine pendant l'allaitement.",
-    "en": "Effective dose to the unborn child ≤ 1 mSv from notification of pregnancy to term (Art. 57 RPO); exposure assessed monthly. A pregnant worker may ask to be exempted from work with radioactive substances carrying incorporation or contamination risk and from category A work. If exceeded: no work in controlled or supervised areas until birth (Art. 58). Breastfeeding: no work with radioactive substances carrying significant incorporation risk (Art. 53 para. 6). Handling and administering isotopes in nuclear medicine is listed among higher-dose tasks; incorporation checked by triage measurements where there is a risk. Dosimeter at abdomen level during pregnancy (second dosimeter on the apron if one is worn); at chest level while breastfeeding."
-   },
-   "action": {
-    "fr": "Mettre à jour la procédure grossesse/allaitement du service selon la V1.2 : dosimètre à l'abdomen et lecture mensuelle dès l'annonce, limite de 1 mSv à l'enfant, possibilité de dispense des préparations et injections (risque d'incorporation) et des tâches de catégorie A, exclusion des manipulations à risque d'incorporation important pendant l'allaitement.",
-    "en": "Update the department's pregnancy/breastfeeding procedure to V1.2: abdomen dosimeter read monthly from notification, 1 mSv limit to the child, option to be exempted from preparations and injections (incorporation risk) and category A tasks, exclusion of tasks with significant incorporation risk while breastfeeding."
    },
    "access": "full",
    "added": "2026-12-16T15:00:00+01:00"
