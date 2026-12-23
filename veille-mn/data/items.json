@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:15:00+01:00",
+ "updated": "2026-12-23T06:15:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -1470,6 +1470,28 @@
    },
    "access": "full",
    "added": "2026-12-22T06:15:00+01:00"
+  },
+  {
+   "id": "pm-39316095",
+   "date": "2025-01-01",
+   "category": "guidelines",
+   "source": "International Working Group on DXA Best Practices, endorsed by EANM – EJNMMI",
+   "url": "https://doi.org/10.1007/s00259-024-06912-6",
+   "doi": "10.1007/s00259-024-06912-6",
+   "title": {
+    "fr": "Guideline pratique actualisée pour l'absorptiométrie biphotonique à rayons X (DXA)",
+    "en": "Updated practice guideline for dual-energy X-ray absorptiometry (DXA)"
+   },
+   "summary": {
+    "fr": "Guideline d'un groupe de travail international, avalisée par plusieurs sociétés dont l'EANM (en ligne le 24.09.2024, numéro de janvier 2025). Elle couvre technique, interprétation, pièges, compte rendu et indications chez l'adulte ; la pédiatrie est exclue. Contrôle qualité : fantôme rachidien chaque jour avant utilisation, ou au moins trois fois par semaine. Chaque centre détermine son erreur de précision et son plus petit changement significatif (LSC = 2,77 × erreur de précision) ; maximum acceptable selon l'ISCD : 5,3 % au rachis lombaire, 5,0 % à la hanche totale. Au moins deux vertèbres évaluables sont nécessaires pour la classification diagnostique. Le trabecular bone score (TBS) est réservé aux IMC de 15 à 37 kg/m². Les valeurs de DMO ne sont pas directement comparables entre fabricants.",
+    "en": "Guideline from an international working group, endorsed by several societies including EANM (online 24 Sep 2024, January 2025 issue). It covers technique, interpretation, pitfalls, reporting and indications in adults; paediatrics is excluded. Quality control: spine phantom daily before use, or at least three times a week. Each centre determines its precision error and least significant change (LSC = 2.77 × precision error); ISCD maximum acceptable LSC is 5.3% for the lumbar spine and 5.0% for the total hip. At least two evaluable vertebrae are needed for diagnostic classification. Trabecular bone score (TBS) is limited to a BMI of 15–37 kg/m². BMD values are not directly comparable between manufacturers."
+   },
+   "action": {
+    "fr": "Pour les services qui pratiquent la DXA : vérifier la fréquence du contrôle sur fantôme, calculer le LSC propre au centre et n'annoncer un changement de DMO que s'il l'atteint ou le dépasse. Ne pas classer ni suivre un patient sur une seule vertèbre. Suivre la même hanche d'un examen à l'autre. Ajouter l'avant-bras en cas d'hyperparathyroïdie. Lors d'un remplacement par un appareil identique, scanner le fantôme dix fois sur chaque machine ; ne pas conclure à une évolution entre appareils non calibrés entre eux.",
+    "en": "For departments performing DXA: check phantom QC frequency, calculate the centre's own LSC and report a BMD change only when it meets or exceeds that value. Do not classify or monitor a patient on a single vertebra. Follow the same hip from one scan to the next. Add the forearm in hyperparathyroidism. When replacing a scanner with the same model, scan the phantom ten times on each machine; do not conclude on change between scanners that are not cross-calibrated."
+   },
+   "access": "full",
+   "added": "2026-12-23T06:15:00+01:00"
   }
  ]
 }
