@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:15:00+01:00",
+ "updated": "2026-12-24T06:15:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -1200,22 +1200,23 @@
    "id": "snmmi-ssrt-guidance-2026",
    "date": "2026-06-01",
    "category": "theranostics",
-   "source": "SNMMI Procedure Standards (lien vers The EANM Journal)",
-   "url": "https://www.sciencedirect.com/science/article/pii/S3051292126000047",
+   "source": "EANM / IAEA / SNMMI – The EANM Journal",
+   "url": "https://doi.org/10.1016/j.eanmj.2026.100017",
    "title": {
-    "fr": "Guide pratique pour la radiothérapie interne vectorisée ciblant les récepteurs de la somatostatine dans les tumeurs neuroendocrines",
-    "en": "Practical guidance on somatostatin receptor-targeted radionuclide therapy of neuroendocrine tumours"
+    "fr": "Guide pratique conjoint EANM/AIEA/SNMMI : radiothérapie interne vectorisée ciblant les récepteurs de la somatostatine dans les tumeurs neuroendocrines",
+    "en": "Joint EANM/IAEA/SNMMI practical guidance on somatostatin receptor-targeted radionuclide therapy of neuroendocrine tumours"
    },
    "summary": {
-    "fr": "Listé par la SNMMI le 1.6.2026. Sociétés, contenu et abstract non connus (article ScienceDirect inaccessible). Succède au guide conjoint IAEA/EANM/SNMMI de 2013 sur la PRRT (lien non confirmé par le document).",
-    "en": "Listed by SNMMI on 1 Jun 2026. Societies, content and abstract unknown (ScienceDirect article not accessible). Successor to the 2013 joint IAEA/EANM/SNMMI PRRT guidance (link not confirmed by the document)."
+    "fr": "Abstract seul lu (EANM J 2026;3:100017). Le guide, fondé sur la littérature récente et l'avis d'experts, couvre justification, indications, contre-indications, évaluation de la réponse et suivi de la PRRT. L'abstract rappelle environ 25 ans d'utilisation du 177Lu-DOTATATE, du 177Lu-DOTATOC et du 90Y-DOTATOC dans les TNE métastatiques ou localement avancées inopérables, avec un gain de survie sans progression et, chez la plupart des patients, une amélioration des symptômes fonctionnels et de la qualité de vie. Effets indésirables en général légers à modérés ; atteinte rénale surtout après peptides marqués au 90Y ; toxicité médullaire chronique rare (environ 2 à 6 %), avec cytopénies persistantes ou myélodysplasie. Activités, nombre de cycles et protection rénale ne figurent pas dans l'abstract.",
+    "en": "Abstract only (EANM J 2026;3:100017). The guidance, based on recent literature and expert opinion, covers the rationale, indications, contraindications, response assessment and follow-up of PRRT. The abstract notes about 25 years of use of 177Lu-DOTATATE, 177Lu-DOTATOC and 90Y-DOTATOC in metastatic or locally advanced inoperable NET, with longer progression-free survival and, in most patients, better functional symptoms and quality of life. Side effects are usually mild to moderate; renal impairment mainly after 90Y-labelled peptides; chronic marrow toxicity is rare (about 2–6%), with persistent cytopenias or myelodysplastic disease. Activities, number of cycles and renal protection are not given in the abstract."
    },
    "action": {
-    "fr": "Lire le document avant de réviser le protocole PRRT (177Lu-DOTATATE) du service.",
-    "en": "Read the document before revising the department's PRRT (177Lu-DOTATATE) protocol."
+    "fr": "Se procurer le texte complet avant de réviser le protocole PRRT du service, puis comparer indications, contre-indications, évaluation de la réponse et suivi. L'abstract ne suffit pas pour modifier activités, cycles ou protection rénale. Vérifier que le suivi local couvre la fonction rénale et l'hémogramme, les deux toxicités chroniques citées.",
+    "en": "Obtain the full text before revising the department's PRRT protocol, then compare indications, contraindications, response assessment and follow-up. The abstract is not sufficient to change activities, cycles or renal protection. Check that local follow-up covers renal function and blood counts, the two chronic toxicities cited."
    },
-   "access": "title",
-   "added": "2026-12-13T06:00:00+01:00"
+   "access": "abstract",
+   "added": "2026-12-13T06:00:00+01:00",
+   "doi": "10.1016/j.eanmj.2026.100017"
   },
   {
    "id": "snmmi-joint-preamble-2026",
@@ -1492,6 +1493,28 @@
    },
    "access": "full",
    "added": "2026-12-23T06:15:00+01:00"
+  },
+  {
+   "id": "pm-39499302",
+   "date": "2024-11-05",
+   "category": "oncology",
+   "source": "ESGAR / ESUR / PSOGI / EANM – Eur Radiol",
+   "url": "https://doi.org/10.1007/s00330-024-11124-5",
+   "doi": "10.1007/s00330-024-11124-5",
+   "title": {
+    "fr": "Imagerie des métastases péritonéales des cancers ovarien et colorectal : recommandations conjointes ESGAR/ESUR/PSOGI/EANM",
+    "en": "Imaging of peritoneal metastases of ovarian and colorectal cancer: joint recommendations of ESGAR, ESUR, PSOGI and EANM"
+   },
+   "summary": {
+    "fr": "En ligne le 5.11.2024, numéro de 2025 (Eur Radiol 35(5):2712–2722). Delphi en trois tours, consensus à partir de 80 % d'accord. Le scanner convient au bilan initial, au suivi et à la suspicion de récidive, mais sous-estime l'atteinte et ne suffit pas à sélectionner les patients pour une cytoréduction complète. L'IRM avec diffusion STIR est jugée la plus exacte pour l'étendue. La TEP/CT-FDG n'est pas assez exacte pour le bilan péritonéal préopératoire : elle manque les petites lésions et les métastases hypométaboliques, par exemple mucineuses. Elle peut révéler une atteinte extrapéritonéale et aider en cas de suspicion de maladie péritonéale ou de récidive. Ces points ont obtenu 100 % d'accord.",
+    "en": "Online 5 Nov 2024, 2025 issue (Eur Radiol 35(5):2712–2722). Three-round Delphi, consensus at 80% agreement or more. CT suits initial assessment, response monitoring and suspected recurrence, but underestimates disease and is inadequate for selecting patients for complete cytoreduction. MRI with STIR-DWI is rated the most accurate for disease extent. FDG PET/CT is not accurate enough for preoperative peritoneal staging: it misses small lesions and hypometabolic metastases, e.g. mucinous ones. It can reveal extraperitoneal disease and help when peritoneal disease or recurrence is suspected. These points reached 100% agreement."
+   },
+   "action": {
+    "fr": "Ne pas proposer la TEP/CT-FDG pour quantifier l'atteinte péritonéale avant chirurgie ; orienter vers l'IRM de diffusion. La réserver à la recherche d'adénopathies et de métastases extrapéritonéales, ou à une suspicion de récidive. Dans le compte rendu, ne pas exclure une carcinose sur une TEP négative, surtout si la tumeur est mucineuse ou les implants < 5 mm. Associer un CT de qualité diagnostique. Le document renvoie à la version 2.0 du guide EANM TEP-FDG tumeurs ; une version 3.0 a été publiée en 2025. Discuter les cas en tumorboard avec un radiologue expérimenté en imagerie péritonéale.",
+    "en": "Do not offer FDG PET/CT to quantify peritoneal disease before surgery; direct to diffusion MRI. Reserve it for lymphadenopathy and extraperitoneal metastases, or suspected recurrence. In reports, do not rule out peritoneal disease on a negative PET, especially with mucinous tumours or implants < 5 mm. Combine with a diagnostic-quality CT. The document refers to version 2.0 of the EANM FDG tumour imaging guideline; version 3.0 was published in 2025. Discuss cases in a tumour board with a radiologist experienced in peritoneal imaging."
+   },
+   "access": "full",
+   "added": "2026-12-24T06:15:00+01:00"
   }
  ]
 }

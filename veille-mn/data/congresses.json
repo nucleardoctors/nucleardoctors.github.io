@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:15:00+01:00",
+ "updated": "2026-12-24T06:15:00+01:00",
  "congresses": [
   {
    "name": "16th Hybrid PET: Brain and Body Hands-on Course Zurich (SGNM)",
@@ -38,8 +38,12 @@
    "end": "2027-02-13",
    "city": "San Francisco",
    "country": "USA",
-   "url": "https://www.urotoday.com/calendar-events/2027-american-society-of-clinical-oncology-genitourinary-asco-gu-cancers-symposium.html",
-   "verified": false
+   "url": "https://moscone.com/events/american-society-clinical-oncology-gu-cancers-symposium-2027",
+   "verified": false,
+   "note": {
+    "fr": "Moscone West ; dates affichées par le centre de congrès, page ASCO inaccessible",
+    "en": "Moscone West; dates shown by the venue, ASCO page not accessible"
+   }
   },
   {
    "name": "ENETS Annual Conference 2027",
@@ -72,6 +76,34 @@
    "verified": true
   },
   {
+   "name": "JFMN 2027 (SFMN)",
+   "specialty": "general",
+   "start": "2027-03-17",
+   "end": "2027-03-19",
+   "city": "Montrouge (Paris)",
+   "country": "France",
+   "url": "https://www.cnp-mn.fr/sfmn-accueil/jfmn-2027/",
+   "verified": true,
+   "note": {
+    "fr": "Beffroi de Montrouge ; journées AFTMN aux mêmes dates et au même lieu",
+    "en": "Beffroi de Montrouge; AFTMN technologist days on the same dates at the same venue"
+   }
+  },
+  {
+   "name": "ASTRO Multidisciplinary Radiopharmaceutical Therapy Symposium 2027",
+   "specialty": "theranostics",
+   "start": "2027-03-18",
+   "end": "2027-03-19",
+   "city": "Chantilly, VA",
+   "country": "USA",
+   "url": "https://www.astro.org/meetings-and-education/micro-sites/2027/rpt-symposium",
+   "verified": true,
+   "note": {
+    "fr": "Abstracts fermés le 20.11.2026",
+    "en": "Abstracts closed 20 Nov 2026"
+   }
+  },
+  {
    "name": "EAU27 – 42nd Annual EAU Congress",
    "specialty": "theranostics",
    "start": "2027-03-19",
@@ -100,6 +132,20 @@
    "country": "Allemagne / Germany",
    "url": "https://nuklearmedizin.de",
    "verified": true
+  },
+  {
+   "name": "Nuclear Medicine Update 2027",
+   "specialty": "general",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "city": "Singapour / Singapore",
+   "country": "Singapour / Singapore",
+   "url": "https://www.anzsnm.org.au/eventdetails/41450/nuclear-medicine-update-2027",
+   "verified": true,
+   "note": {
+    "fr": "Dates issues du calendrier de l'ANZSNM",
+    "en": "Dates from the ANZSNM calendar"
+   }
   },
   {
    "name": "ESMPE School for Theranostics in Nuclear Medicine (EFOMP)",
@@ -162,6 +208,20 @@
    "country": "Royaume-Uni / UK",
    "url": "https://www.bnms.org.uk",
    "verified": true
+  },
+  {
+   "name": "IMIC-2027 – IAEA International Conference on Integrated Medical Imaging in Cardiovascular Diseases",
+   "specialty": "cardio",
+   "start": "2027-05-18",
+   "end": "2027-05-21",
+   "city": "Vienne / Vienna",
+   "country": "Autriche / Austria",
+   "url": "https://sgr-ssr.ch/wp-content/uploads/2026/07/26-08944E_Encl.pdf",
+   "verified": false,
+   "note": {
+    "fr": "Abstracts fermés le 30.10.2026 ; dates issues de la circulaire AIEA relayée par la SGR-SSR, site AIEA inaccessible",
+    "en": "Abstracts closed 30 Oct 2026; dates from the IAEA circular relayed by SGR-SSR, IAEA site not accessible"
+   }
   },
   {
    "name": "EANM Unconference'27",
@@ -274,6 +334,16 @@
     "fr": "Soumission des abstracts ouverte dès le 1.3.2027",
     "en": "Abstract submission opens 1 Mar 2027"
    }
+  },
+  {
+   "name": "NANETS 2027 – Multidisciplinary NET Medical Symposium",
+   "specialty": "theranostics",
+   "start": "2027-10-28",
+   "end": "2027-10-30",
+   "city": "Scottsdale, AZ",
+   "country": "USA",
+   "url": "https://www.nanetssymposium.net/",
+   "verified": true
   },
   {
    "name": "JSNM 67th Annual Meeting 2027",
