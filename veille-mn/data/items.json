@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:15:00+01:00",
+ "updated": "2026-12-25T06:15:00+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -277,14 +277,14 @@
     "en": "Summary of the 2024 update of the North American guidelines for paediatric administered radiopharmaceutical activities"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Éditorial résumant la mise à jour 2024. Aucun des protocoles de 2016 n'est supprimé, neuf sont modifiés et six sont ajoutés (deux traceurs TEP cardiaques, dont l'ammoniac-13N ; 18F-DOPA, 68Ga-DOTATATE, 68Ga-DOTATOC ; 123I pour le cancer thyroïdien). D'après l'article complet (J Nucl Med Technol 2025;53:193), les modifications touchent notamment le 18F-FDG, le 18F-NaF, le 99mTc-MDP, le MAA, le MAG3 et la perfusion myocardique. Les équipements avancés peuvent permettre des activités plus basses. Les valeurs en MBq/kg ne figurent pas dans le texte lu : elles sont dans le tableau de la SNMMI et son calculateur.",
+    "en": "Editorial summarising the 2024 update. None of the 2016 protocols was removed, nine were modified and six added (two cardiac PET tracers, including N-13 ammonia; 18F-DOPA, 68Ga-DOTATATE, 68Ga-DOTATOC; 123I for thyroid cancer). According to the full article (J Nucl Med Technol 2025;53:193), modifications include 18F-FDG, 18F-NaF, 99mTc-MDP, MAA, MAG3 and myocardial perfusion. Advanced equipment may allow lower activities. MBq/kg values are not in the text read: they are in the SNMMI table and dosage calculator."
    },
    "action": {
-    "fr": "Lire le document et comparer les activités pédiatriques locales ; en Suisse, les niveaux de référence diagnostiques de l'OFSP restent la référence réglementaire.",
-    "en": "Read the document and compare local paediatric activities; in Switzerland, FOPH diagnostic reference levels remain the regulatory reference."
+    "fr": "Aucune valeur à reprendre depuis cette fiche. Comparer les activités pédiatriques locales au tableau SNMMI et à la carte de dosage EANM ; en Suisse, les niveaux de référence diagnostiques de l'OFSP restent la référence réglementaire.",
+    "en": "No values to take from this entry. Compare local paediatric activities with the SNMMI table and the EANM dosage card; in Switzerland the FOPH diagnostic reference levels remain the regulatory reference."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -343,14 +343,14 @@
     "en": "SNMMI/EANM/ASNC/ACNM procedure standard for 18F-flurpiridaz PET myocardial perfusion imaging and blood flow quantitation"
    },
    "summary": {
-    "fr": "Première guideline conjointe dédiée au 18F-flurpiridaz. L'abstract PubMed ne contient que le préambule des sociétés : contenu technique non résumé.",
-    "en": "First joint guideline dedicated to F-18 flurpiridaz. The PubMed abstract only contains the societies' preamble: technical content not summarised."
+    "fr": "Première guideline conjointe dédiée au 18F-flurpiridaz. Repos : 92,5–111 MBq. Stress pharmacologique : 222–240,5 MBq (rapport 1:2), au moins 30 min après l'injection de repos. Effort : 333–351,5 MBq (rapport 1:3), au moins 60 min après. Jeûne de 4 h, arrêt de la caféine ≥ 12 h. Seuils indicatifs pour une sténose ≥ 70 % : débit de stress 1,6–1,7 ml/min/g, réserve 2,1–2,2 ; non validés prospectivement. La réserve de débit ne peut être calculée ni après effort par modélisation classique, ni en stress seul. Dose efficace pour un protocole d'un jour : environ 6,3 mSv (repos/adénosine) ou 7,1 mSv (repos/effort). Non évalué en pédiatrie.",
+    "en": "First joint guideline dedicated to F-18 flurpiridaz. Rest: 92.5–111 MBq. Pharmacological stress: 222–240.5 MBq (1:2 ratio), at least 30 min after the rest injection. Exercise: 333–351.5 MBq (1:3 ratio), at least 60 min after. Fasting 4 h, caffeine stopped ≥ 12 h. Indicative thresholds for ≥ 70% stenosis: stress flow 1.6–1.7 mL/min/g, reserve 2.1–2.2; not prospectively validated. Flow reserve cannot be calculated after exercise by conventional modelling, nor with stress-only imaging. Effective dose for a one-day protocol: about 6.3 mSv (rest/adenosine) or 7.1 mSv (rest/exercise). Not evaluated in children."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "En cas d'introduction du traceur : reprendre ces activités et intervalles, corriger l'activité résiduelle en protocole d'un jour, choisir le stress pharmacologique si la réserve de débit est nécessaire. Ne pas appliquer aux autres traceurs les seuils du flurpiridaz. Allaitement : interruption d'au moins 12 h selon le document. Vérifier l'autorisation et la disponibilité en Suisse, non traitées par le document.",
+    "en": "If the tracer is introduced: adopt these activities and intervals, correct for residual activity in one-day protocols, choose pharmacological stress if flow reserve is needed. Do not apply flurpiridaz thresholds to other tracers. Breastfeeding: interruption of at least 12 h per the document. Check authorisation and availability in Switzerland, not covered by the document."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -365,14 +365,14 @@
     "en": "SNMMI/ACNM procedure standard for post-treatment imaging of 177Lu-based radiopharmaceuticals"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Imagerie recommandée après toute thérapie au 177Lu. Lu-PSMA-617 : après chaque cycle. Lu-DOTATATE : un cycle sur deux pour les TNE de grade 1, chaque cycle pour le grade 3 ; pas de consensus pour le grade 2, fréquence à individualiser. SPECT/CT calibré plutôt que planaire, de la base du crâne à mi-cuisses, reins toujours inclus. Environ 24 h pour l'évaluation qualitative ; 48–72 h de préférence pour la dosimétrie (environ 48 h pour le PSMA-617, 72 h pour le DOTATATE pour les organes sains). Un seul temps est acceptable en pratique ; plusieurs temps (idéalement trois) sont plus précis. La SPECT/CT post-thérapeutique peut remplacer la TEP intermédiaire dans de nombreuses situations. Limites : seuils de réponse non établis, pas de seuil de dose rénale validé.",
+    "en": "Imaging recommended after every 177Lu therapy. Lu-PSMA-617: after each cycle. Lu-DOTATATE: every other cycle for grade 1 NETs, every cycle for grade 3; no consensus for grade 2, frequency to be individualised. Calibrated SPECT/CT rather than planar, skull base to mid-thigh, kidneys always included. About 24 h for qualitative assessment; 48–72 h preferred for dosimetry (about 48 h for PSMA-617, 72 h for DOTATATE for healthy organs). Single-time-point imaging is acceptable in practice; multiple time points (ideally three) are more accurate. Post-treatment SPECT/CT can replace interim PET in many scenarios. Limits: response thresholds not established, no validated renal dose threshold."
    },
    "action": {
-    "fr": "Lire le document et comparer le protocole local d'imagerie post-thérapeutique (SPECT/CT, timing, dosimétrie). L'OFSP a publié en juin 2026 une directive sur l'estimation de dose des radiopharmaceutiques.",
-    "en": "Read the document and compare the local post-therapy imaging protocol (SPECT/CT, timing, dosimetry). FOPH published a directive on radiopharmaceutical dose estimation in June 2026."
+    "fr": "Comparer le protocole local : SPECT/CT après chaque cycle de Lu-PSMA et selon le grade pour le Lu-DOTATATE, délai constant d'un cycle à l'autre, reins dans le champ, caméra calibrée pour la quantification. Utiliser la SPECT/CT du cycle 1 comme référence pour les suivantes. Ne pas conclure sur la seule baisse de captation : intégrer morphologie, clinique et marqueurs. Relire systématiquement le CT (lésions hépatiques hypodenses possiblement PSMA-négatives).",
+    "en": "Compare the local protocol: SPECT/CT after every Lu-PSMA cycle and according to grade for Lu-DOTATATE, constant timing across cycles, kidneys in the field of view, camera calibrated for quantification. Use the cycle-1 SPECT/CT as baseline for later ones. Do not rely on reduced uptake alone: integrate morphology, clinical course and markers. Always review the CT (hypodense liver lesions may be PSMA-negative)."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -387,14 +387,14 @@
     "en": "SNMMI/EANM procedure standard 3.0: brain perfusion scintigraphy in suspected death by neurologic criteria"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Traceurs lipophiles (99mTc-HMPAO, 99mTc-ECD) fortement préférés, la phase parenchymateuse étant l'élément essentiel ; traceurs hydrophiles (DTPA, glucoheptonate, pertechnétate) seulement si les premiers sont indisponibles. Activité : 1 110 MBq chez l'adulte ; selon le poids chez l'enfant, minimum 185 MBq. Images parenchymateuses 20 min après l'injection, avec au moins une vue latérale (fosse postérieure). Toute activité parenchymateuse cérébrale, cérébelleuse ou du tronc indique une perfusion, quel que soit le temps vasculaire. Garrot du scalp plus recommandé ; signe du « nez chaud » ni assez sensible ni assez spécifique. Répétition avec un traceur lipophile : pas avant environ 24 h.",
+    "en": "Lipophilic tracers (99mTc-HMPAO, 99mTc-ECD) strongly preferred, the parenchymal phase being the essential component; hydrophilic tracers (DTPA, glucoheptonate, pertechnetate) only if these are unavailable. Activity: 1,110 MBq in adults; weight-based in children, minimum 185 MBq. Parenchymal images 20 min after injection, with at least one lateral view (posterior fossa). Any parenchymal activity in cerebrum, cerebellum or brainstem indicates perfusion, whatever the flow phase shows. Scalp tourniquet no longer recommended; the \"hot nose\" sign is neither sensitive nor specific enough. Repeat with a lipophilic agent: not before about 24 h."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Vérifier que le protocole d'urgence prévoit HMPAO ou ECD avec contrôle de qualité strict du marquage, au moins une vue latérale et l'analyse explicite de la fosse postérieure. Supprimer le garrot du scalp s'il y figure. Comparer l'activité locale aux 1 110 MBq du document avant toute modification. Dans le rapport, écrire « pas de signe de perfusion cérébrale » et non « mort cérébrale démontrée » : le diagnostic revient au médecin demandeur.",
+    "en": "Check that the emergency protocol provides for HMPAO or ECD with strict labelling quality control, at least one lateral view and explicit assessment of the posterior fossa. Remove the scalp tourniquet if listed. Compare local activity with the document's 1,110 MBq before any change. In the report, write \"no evidence of brain perfusion\", not \"demonstrates brain death\": the diagnosis belongs to the referring physician."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -409,14 +409,14 @@
     "en": "SNMMI/EANM procedure standard: paediatric gastric emptying"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Jeûne d'au moins 4 h (3 h possibles chez certains nourrissons). Diabète : glycémie avant l'examen, cible à jeun < 11,1 mmol/l ; au-delà de 15,3 mmol/l, corriger ou reporter. Arrêt d'au moins 3 jours des médicaments influençant la vidange si l'examen se fait hors traitement. 99mTc-colloïde soufré : 9,25–18,5 MBq (repas solide), 18,5–37 MBq (liquide). Repas solide standard à base de blancs d'œufs ; images juste après le repas puis chaque heure jusqu'à 4 h, moyenne géométrique. Retard, repas solide : rétention > 90 % à 1 h, > 60 % à 2 h ou > 10 % à 4 h ; vidange rapide : < 30 % à 1 h. Lait de vache ou préparation (< 5 ans) : normal < 50 % à 1 h et < 20 % à 3 h.",
+    "en": "Fasting of at least 4 h (3 h possible in some infants). Diabetes: glucose before the study, fasting target < 11.1 mmol/L; above 15.3 mmol/L, correct or postpone. Drugs affecting emptying stopped for at least 3 days if the study is done off therapy. 99mTc-sulfur colloid: 9.25–18.5 MBq (solid meal), 18.5–37 MBq (liquid). Standard egg-white solid meal; images right after the meal then hourly up to 4 h, geometric mean. Delayed, solid meal: retention > 90% at 1 h, > 60% at 2 h or > 10% at 4 h; rapid: < 30% at 1 h. Cow's milk or formula (< 5 years): normal < 50% at 1 h and < 20% at 3 h."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Comparer le protocole pédiatrique local : repas standardisé, durée jusqu'à 4 h (solide) ou 3 h (liquide), seuils de rétention. Éviter céréales, yogourt et autres repas sans valeurs de référence. Interpréter avec réserve si moins de 50 % du repas est ingéré. Mentionner dans le rapport la glycémie (si diabète) et tous les médicaments, sémaglutide compris.",
+    "en": "Compare the local paediatric protocol: standardised meal, duration up to 4 h (solid) or 3 h (liquid), retention thresholds. Avoid cereal, yogurt and other meals without reference values. Interpret with caution if less than 50% of the meal is eaten. Report blood glucose (if diabetic) and all medications, including semaglutide."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -453,14 +453,14 @@
     "en": "SNMMI/ACNM practice guideline for the use of radiopharmaceuticals 5.0"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Cadre général pour les radiopharmaceutiques diagnostiques, TEP et thérapeutiques : réception, préparation, contrôle de qualité, mesure d'activité, administration, dossiers, responsabilités. Mesure de chaque activité à l'activimètre avant administration. Écart de 20 % ou plus par rapport à la prescription : événement médical à déclarer selon les règles américaines. Test de grossesse avant tout produit pouvant délivrer ≥ 50 mSv à l'embryon ou au fœtus. Perméabilité veineuse à vérifier avant, pendant et après l'injection ; extravasation d'un produit thérapeutique : documenter volume, localisation et suivi. Le texte ne donne pas de durée d'interruption de l'allaitement. Il se réfère largement au droit américain (NRC, FDA, USP).",
+    "en": "General framework for diagnostic, PET and therapeutic radiopharmaceuticals: receipt, preparation, quality control, activity assay, administration, records, responsibilities. Every activity assayed in a dose calibrator before administration. A deviation of 20% or more from the prescription is a medical event reportable under US rules. Pregnancy test before any agent that could deliver ≥ 50 mSv to the embryo or fetus. Venous patency checked before, during and after injection; extravasation of a therapeutic agent: document volume, location and follow-up. The text gives no breastfeeding interruption times. It relies largely on US law (NRC, FDA, USP)."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Pas de transposition directe : en Suisse, la directive OFSP sur la préparation des produits radiopharmaceutiques (V1.1) et l'ORaP priment. Utilisable comme liste de contrôle pour les procédures internes : identité du patient et du produit, contrôle de la voie veineuse, documentation des extravasations de produits thérapeutiques, traçabilité des lots.",
+    "en": "Not directly transposable: in Switzerland the FOPH directive on preparation of radiopharmaceuticals (V1.1) and the Radiological Protection Ordinance take precedence. Usable as a checklist for internal procedures: patient and product identity, venous access check, documentation of therapeutic extravasations, batch traceability."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -475,14 +475,14 @@
     "en": "SNMMI procedure standard / EANM practice guideline for brain [18F]FDG PET, version 2.0"
    },
    "summary": {
-    "fr": "L'abstract PubMed ne contient que le préambule des sociétés : contenu technique non résumé.",
-    "en": "The PubMed abstract only contains the societies' preamble: technical content not summarised."
+    "fr": "Indications : troubles cognitifs et démences, syndromes parkinsoniens, épilepsie focale pharmacorésistante, encéphalites (dont auto-immunes), gliomes et lymphome cérébral. Jeûne de 4–6 h ; captation réduite au-dessus de 110 mg/dl (6,1 mmol/l), glycémie de 160–180 mg/dl (8,9–10 mmol/l) encore acceptable pour le diagnostic. Adulte : typiquement 150 MBq en mode 3D, réduction possible d'un facteur 2 ou plus sur systèmes numériques ou corps entier. Acquisition dès 30–40 min (neuro-oncologie : 60 min ou plus), 10–15 min. Reconstruction itérative, TOF si disponible ; modélisation PSF pas encore recommandée. La lecture visuelle est obligatoire ; la semi-quantification la complète sans la remplacer.",
+    "en": "Indications: cognitive impairment and dementia, parkinsonian syndromes, drug-resistant focal epilepsy, encephalitis (including autoimmune), gliomas and CNS lymphoma. Fasting 4–6 h; uptake falls above 110 mg/dL (6.1 mmol/L), glucose of 160–180 mg/dL (8.9–10 mmol/L) still diagnostically acceptable. Adults: typically 150 MBq in 3D mode, reduction by a factor of 2 or more possible on digital or total-body systems. Acquisition from 30–40 min (neuro-oncology: 60 min or later), 10–15 min. Iterative reconstruction, TOF if available; PSF modelling not yet recommended. Visual reading is mandatory; semi-quantification supports but does not replace it."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Comparer le protocole local : repos au calme, lumière tamisée, délai d'acquisition constant, reconstruction sans PSF, base normative appariée à l'âge et acquise avec la même caméra et le même protocole. Encéphalite auto-immune ou lymphome : examen avant corticoïdes si possible. Sédation au plus tôt 30–40 min après l'injection. Noter les médicaments et, en cas de parkinsonisme, l'état on/off.",
+    "en": "Compare the local protocol: quiet, dim room, constant uptake time, reconstruction without PSF, age-matched normal database acquired on the same camera and protocol. Autoimmune encephalitis or lymphoma: scan before steroids if possible. Sedation no earlier than 30–40 min after injection. Record medications and, for parkinsonism, on/off state."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -519,14 +519,14 @@
     "en": "SNMMI/ACNM procedure standard 3.0 for gastrointestinal bleeding scintigraphy"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Indication : hémorragie digestive basse ou moyenne extériorisée, après exclusion d'une origine haute ; pas pour un saignement occulte chronique. Globules rouges marqués au 99mTc, marquage in vitro par trousse en premier choix (≥ 95 %) ; in vivo modifié (environ 90 %) en alternative. Adulte : 555–1 110 MBq. Enfant : 11,8 MBq/kg (74–740 MBq) selon le consensus nord-américain, ou carte EANM (activité de base 56 MBq). Acquisition dynamique, au plus 60 s par image, pendant au moins 60 min si aucun saignement n'est vu. SPECT/CT facultative pour localiser. Trois critères requis : activité hors du compartiment vasculaire attendu, changement d'intensité entre images successives, déplacement compatible avec l'intestin.",
+    "en": "Indication: overt mid or lower GI bleeding after exclusion of an upper source; not for chronic occult bleeding. 99mTc-labelled red cells, in vitro kit labelling as first choice (≥ 95%); modified in vivo (about 90%) as alternative. Adults: 555–1,110 MBq. Children: 11.8 MBq/kg (74–740 MBq) per North American consensus, or EANM card (baseline 56 MBq). Dynamic acquisition, at most 60 s per frame, for at least 60 min if no bleeding is seen. SPECT/CT optional for localisation. Three criteria required: activity outside the expected blood pool, change in intensity on consecutive images, movement consistent with bowel."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Vérifier la disponibilité du marquage in vitro et la cadence dynamique (≤ 60 s par image, idéalement plus rapide avec sommation). Rapporter le site de la première activité détectée, pas celui de l'activité la plus intense. Surveillance médicale ou infirmière des patients instables. Prévoir la SPECT/CT en cas de foyer grêle ou douteux.",
+    "en": "Check availability of in vitro labelling and the dynamic frame rate (≤ 60 s per frame, ideally faster with summing). Report the site of the first detected activity, not the most intense. Medical or nursing monitoring of unstable patients. Plan SPECT/CT for small-bowel or equivocal foci."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -585,14 +585,14 @@
     "en": "SNMMI procedure standard / EANM practice guideline for fibroblast activation protein (FAP) PET"
    },
    "summary": {
-    "fr": "Abstract non disponible sur PubMed : fiche basée sur le titre seul. Contenu non résumé.",
-    "en": "No abstract available on PubMed: entry based on title only. Content not summarised."
+    "fr": "Le document précise qu'il n'existe aucune indication clinique approuvée pour la TEP-FAP. Usages oncologiques envisagés : stadification, restadification, réponse, sélection pour thérapie ciblant la FAP ; données non oncologiques jugées insuffisantes pour la clinique. Activités : 100–200 MBq pour le 68Ga, 175–275 MBq pour le 18F. Ni jeûne ni adaptation des antidiabétiques. Délai : 20–60 min (68Ga), 30–90 min (18F ; 60 min pour le 18F-FAPI-74). Captations bénignes fréquentes : musculosquelettiques, utérus, pancréatite, fibrose, cicatrisation postopératoire jusqu'à 8 mois. Aucun seuil de captation n'est défini pour l'éligibilité à une radiothérapie interne.",
+    "en": "The document states there are no approved clinical indications for FAP PET. Proposed oncology uses: staging, restaging, response, selection for FAP-targeted therapy; non-oncology data judged inadequate for clinical use. Activities: 100–200 MBq for 68Ga, 175–275 MBq for 18F. No fasting or change in diabetes medication. Uptake time: 20–60 min (68Ga), 30–90 min (18F; 60 min for 18F-FAPI-74). Frequent benign uptake: musculoskeletal, uterus, pancreatitis, fibrosis, surgical healing up to 8 months. No uptake threshold is defined for radioligand therapy eligibility."
    },
    "action": {
-    "fr": "Lire le document complet et comparer avec le protocole local.",
-    "en": "Read the full document and compare with the local protocol."
+    "fr": "Pas d'usage de routine sur la base de ce document. Si la TEP-FAP est utilisée (étude, usage compassionnel) : reprendre ces activités et délais, noter chirurgie récente, ménopause et traitements antifibrotiques, et demander une histologie ou une imagerie dédiée si une lésion sans corrélat CT change la prise en charge.",
+    "en": "No routine use on the basis of this document. If FAP PET is used (trial, compassionate use): adopt these activities and times, record recent surgery, menopausal status and antifibrotic drugs, and obtain histology or dedicated imaging if a lesion without CT correlate would change management."
    },
-   "access": "title",
+   "access": "full",
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
@@ -1120,12 +1120,12 @@
     "en": "[18F]FDG PET/CT: EANM procedure guidelines for tumour imaging, version 3.0"
    },
    "summary": {
-    "fr": "Remplace la version 2.0 (2015). Seuls le titre, les auteurs principaux (Boellaard et al.) et l'année sont connus ; article (ScienceDirect) et abstract non lus.",
-    "en": "Replaces version 2.0 (2015). Only the title, lead authors (Boellaard et al.) and year are known; article (ScienceDirect) and abstract not read."
+    "fr": "Remplace la version 2.0 (2015). Guideline non lue (ScienceDirect inaccessible). D'après une analyse publiée dans le Chinese Journal of Medical Imaging (2026), source secondaire : jeûne d'au moins 4 h, idéalement 6 h ; glycémie < 11 mmol/l en routine ; éviter le contact étroit mère-enfant 4 h après l'injection (12 h auparavant) ; activité réduite réservée aux TEP à long champ axial ; EARL2 préféré, non obligatoire ; SUVpeak et rapport tumeur/foie ajoutés au SUVmax.",
+    "en": "Replaces version 2.0 (2015). Guideline not read (ScienceDirect not accessible). According to an analysis in the Chinese Journal of Medical Imaging (2026), a secondary source: fasting at least 4 h, ideally 6 h; glucose < 11 mmol/L in routine; avoid close mother-infant contact for 4 h after injection (previously 12 h); reduced activity reserved for long-axial-field PET; EARL2 preferred, not mandatory; SUVpeak and tumour-to-liver ratio added alongside SUVmax."
    },
    "action": {
-    "fr": "Lire le document et mettre à jour le protocole TEP-FDG oncologique (préparation, activités, acquisition, accréditation EARL) qui se réfère encore à la version 2.0.",
-    "en": "Read the document and update the oncological FDG PET protocol (preparation, activities, acquisition, EARL accreditation) still referring to version 2.0."
+    "fr": "Lire l'original avant toute modification : les points ci-dessus viennent d'une source secondaire. Repérer les protocoles TEP-FDG oncologiques qui se réfèrent encore à la version 2.0 (préparation, allaitement, reconstruction EARL).",
+    "en": "Read the original before any change: the points above come from a secondary source. Identify oncology FDG PET protocols still referring to version 2.0 (preparation, breastfeeding, EARL reconstruction)."
    },
    "access": "title",
    "added": "2026-12-13T06:00:00+01:00"

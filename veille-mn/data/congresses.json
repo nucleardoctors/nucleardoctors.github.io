@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:15:00+01:00",
+ "updated": "2026-12-25T06:15:00+01:00",
  "congresses": [
   {
    "name": "16th Hybrid PET: Brain and Body Hands-on Course Zurich (SGNM)",
@@ -43,6 +43,20 @@
    "note": {
     "fr": "Moscone West ; dates affichées par le centre de congrès, page ASCO inaccessible",
     "en": "Moscone West; dates shown by the venue, ASCO page not accessible"
+   }
+  },
+  {
+   "name": "NMPAICON 2027 – 11th Annual Conference, Nuclear Medicine Physicists Association of India",
+   "specialty": "dosimetry",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "city": "Coimbatore",
+   "country": "Inde / India",
+   "url": "https://www.nmpaicon2027.com/",
+   "verified": true,
+   "note": {
+    "fr": "Abstracts jusqu'au 15.1.2027",
+    "en": "Abstracts until 15 Jan 2027"
    }
   },
   {
