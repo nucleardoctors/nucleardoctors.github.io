@@ -4,7 +4,10 @@
   var I18N = {
     fr: {
       title: 'Veille Médecine Nucléaire', updated: 'Dernière mise à jour',
-      tab_news: 'Nouveautés', tab_congress: 'Congrès', tab_sources: 'Sources',
+      tab_news: 'Nouveautés', tab_ofsp: 'Directives OFSP', tab_congress: 'Congrès',
+      o_mn: 'Pertinentes pour la médecine nucléaire', o_page: 'Page OFSP des directives de radioprotection',
+      o_date: 'Date', o_title: 'Directive', o_ver: 'Version', o_sheet: 'Fiche', o_see: 'Voir la fiche', o_none: '–',
+      o_snap: 'liste relevée le', o_count: 'directives affichées', o_empty: 'Aucune directive pour ces filtres.', tab_sources: 'Sources',
       search: 'Rechercher…', p_all: 'Toute la période', p_7: '7 derniers jours',
       p_30: '30 derniers jours', p_365: '12 derniers mois',
       only_new: 'Nouveau depuis ma dernière visite', show_past: 'Afficher les congrès passés',
@@ -25,7 +28,10 @@
     },
     en: {
       title: 'Nuclear Medicine Watch', updated: 'Last updated',
-      tab_news: 'Updates', tab_congress: 'Congresses', tab_sources: 'Sources',
+      tab_news: 'Updates', tab_ofsp: 'FOPH directives', tab_congress: 'Congresses',
+      o_mn: 'Relevant to nuclear medicine', o_page: 'FOPH radiation protection directives page',
+      o_date: 'Date', o_title: 'Directive', o_ver: 'Version', o_sheet: 'Summary', o_see: 'See summary', o_none: '–',
+      o_snap: 'list taken on', o_count: 'directives shown', o_empty: 'No directive matches these filters.', tab_sources: 'Sources',
       search: 'Search…', p_all: 'All time', p_7: 'Last 7 days',
       p_30: 'Last 30 days', p_365: 'Last 12 months',
       only_new: 'New since my last visit', show_past: 'Show past congresses',
@@ -52,7 +58,7 @@
   var lastVisit = localStorage.getItem('vmn_last_visit');
   localStorage.setItem('vmn_last_visit', new Date().toISOString());
 
-  var state = { items: [], congresses: [], sources: [], updated: null, cat: 'all' };
+  var state = { items: [], congresses: [], sources: [], ofsp: null, updated: null, cat: 'all' };
 
   function t(k) { return I18N[lang][k]; }
   function L(v) {
@@ -115,7 +121,7 @@
     }
     el('newsList').innerHTML = list.map(function (i) {
       var isNew = lastVisit && i.added && i.added > lastVisit;
-      return '<article class="card">' +
+      return '<article class="card" id="item-' + esc(i.id) + '">' +
         '<div class="meta">' +
           (isNew ? '<span class="badge new">' + esc(t('isnew')) + '</span>' : '') +
           '<span class="badge">' + esc(t('cat')[i.category] || i.category) + '</span>' +
@@ -180,7 +186,42 @@
     }).join('');
   }
 
-  function renderAll() { renderCats(); renderNews(); renderCongress(); renderSources(); }
+  function renderOfsp() {
+    var o = state.ofsp;
+    if (!o) { el('ofspList').innerHTML = ''; return; }
+    var q = el('oq').value.trim().toLowerCase();
+    var onlyMn = el('omn').checked;
+    var shown = 0;
+    var html = o.sections.map(function (s) {
+      var docs = s.docs.filter(function (d) {
+        if (onlyMn && !d.mn) return false;
+        if (q && [L(d.title), d.title.fr, d.title.en, d.version].join(' ').toLowerCase().indexOf(q) < 0) return false;
+        return true;
+      }).sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+      if (!docs.length) return '';
+      shown += docs.length;
+      return '<h3 class="osec">' + esc(L(s.name)) + '</h3><div class="tablewrap"><table class="ctable otable"><thead><tr>' +
+        '<th>' + esc(t('o_date')) + '</th><th>' + esc(t('o_title')) + '</th><th>' + esc(t('o_ver')) + '</th><th>' + esc(t('o_sheet')) + '</th>' +
+        '</tr></thead><tbody>' + docs.map(function (d) {
+          var recent = d.date && (Date.now() - new Date(d.date)) / 864e5 <= 365;
+          return '<tr>' +
+            '<td' + (recent ? ' class="orecent"' : '') + '>' + fmtDate(d.date) + '</td>' +
+            '<td><a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(L(d.title)) + '</a>' + (d.mn && !onlyMn ? ' <span class="badge">MN</span>' : '') + '</td>' +
+            '<td>' + esc(d.version || t('o_none')) + '</td>' +
+            '<td>' + (d.item ? '<a href="#item-' + esc(d.item) + '" class="osee" data-item="' + esc(d.item) + '">' + esc(t('o_see')) + '</a>' : esc(t('o_none'))) + '</td></tr>';
+        }).join('') + '</tbody></table></div>';
+    }).join('');
+    el('ofspList').innerHTML = html || '<p class="empty">' + esc(t('o_empty')) + '</p>';
+    el('ometa').textContent = t('o_snap') + ' ' + fmtDate(o.page_snapshot) + ' · ' + shown + ' ' + t('o_count');
+    if (o.note) el('ometa').title = L(o.note);
+  }
+
+  function showTab(id) {
+    document.querySelectorAll('.tab').forEach(function (x) { x.classList.toggle('active', x.dataset.tab === id); });
+    document.querySelectorAll('.panel').forEach(function (p) { p.classList.toggle('active', p.id === id); });
+  }
+
+  function renderAll() { renderCats(); renderNews(); renderOfsp(); renderCongress(); renderSources(); }
 
   document.querySelectorAll('.flag').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -191,10 +232,19 @@
   });
   document.querySelectorAll('.tab').forEach(function (b) {
     b.addEventListener('click', function () {
-      document.querySelectorAll('.tab').forEach(function (x) { x.classList.toggle('active', x === b); });
-      document.querySelectorAll('.panel').forEach(function (p) { p.classList.toggle('active', p.id === b.dataset.tab); });
+      showTab(b.dataset.tab);
     });
   });
+  el('ofspList').addEventListener('click', function (e) {
+    var a = e.target.closest('.osee');
+    if (!a) return;
+    e.preventDefault();
+    state.cat = 'all'; el('q').value = ''; el('period').value = '0'; el('onlyNew').checked = false;
+    renderCats(); renderNews(); showTab('news');
+    var card = el('item-' + a.dataset.item);
+    if (card) { card.scrollIntoView({ behavior: 'smooth', block: 'start' }); card.classList.add('flash'); setTimeout(function () { card.classList.remove('flash'); }, 2000); }
+  });
+  ['oq', 'omn'].forEach(function (id) { el(id).addEventListener('input', renderOfsp); });
   el('cats').addEventListener('click', function (e) {
     var c = e.target.closest('.chip');
     if (!c) return;
@@ -205,11 +255,12 @@
   ['cq', 'cspec', 'cpast'].forEach(function (id) { el(id).addEventListener('input', renderCongress); });
 
   function get(u) { return fetch(u + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }); }
-  Promise.all([get('data/items.json'), get('data/congresses.json'), get('data/sources.json')])
+  Promise.all([get('data/items.json'), get('data/congresses.json'), get('data/sources.json'), get('data/ofsp.json').catch(function () { return null; })])
     .then(function (r) {
       state.items = r[0].items || [];
       state.congresses = r[1].congresses || [];
       state.sources = r[2].sources || [];
+      state.ofsp = r[3];
       state.updated = [r[0].updated, r[1].updated].sort().pop();
       applyLang();
     })
