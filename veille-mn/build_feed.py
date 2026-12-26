@@ -26,7 +26,7 @@ MAX_ENTRIES = 50
 FEEDS = {
     'fr': {
         'file': 'feed.xml',
-        'title': 'Veille Médecine Nucléaire',
+        'title': 'TOOL GAËL – Veille en médecine nucléaire',
         'description': 'Nouvelles fiches du portail : guidelines, directives et documents de médecine nucléaire. '
                        'Résumés générés automatiquement, à valider avant toute application clinique.',
         'action': "Ce qu'il faut faire désormais :",
@@ -35,7 +35,7 @@ FEEDS = {
     },
     'en': {
         'file': 'feed-en.xml',
-        'title': 'Nuclear Medicine Watch',
+        'title': 'TOOL GAËL – Nuclear medicine monitoring',
         'description': 'New portal entries: nuclear medicine guidelines, directives and documents. '
                        'Summaries are generated automatically and must be validated before any clinical use.',
         'action': 'What to do from now on:',

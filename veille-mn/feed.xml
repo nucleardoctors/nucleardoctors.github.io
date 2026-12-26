@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
  <channel>
-  <title>Veille Médecine Nucléaire</title>
+  <title>TOOL GAËL – Veille en médecine nucléaire</title>
   <link>https://nucleardoctors.github.io/veille-mn/?lang=fr</link>
   <description>Nouvelles fiches du portail : guidelines, directives et documents de médecine nucléaire. Résumés générés automatiquement, à valider avant toute application clinique.</description>
   <language>fr</language>
