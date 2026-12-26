@@ -265,6 +265,48 @@
    "added": "2026-12-26T18:30:00+01:00"
   },
   {
+   "id": "fr-cnpmn-telemedecine-2026",
+   "date": "2026-06",
+   "category": "france",
+   "source": "CNP MN",
+   "url": "https://www.cnp-mn.fr/wp-content/uploads/2026/09/Charte-de-telemedecine-nucleaire.pdf",
+   "title": {
+    "fr": "Charte française de télémédecine nucléaire (CNP de médecine nucléaire, juin 2026)",
+    "en": "French nuclear telemedicine charter (CNP de médecine nucléaire, June 2026)"
+   },
+   "summary": {
+    "fr": "Mise en ligne le 17 septembre 2026. Couvre le télédiagnostic et la téléexpertise. La téléimagerie nucléaire doit rester exceptionnelle et temporaire. Un médecin nucléaire doit être présent sur site pour superviser l'équipe et valider la demande ; un médecin doit être auprès du manipulateur lors d'une injection de produit de contraste. L'activité de télémédecine est plafonnée à 20 % de l'activité annuelle du médecin. Visite sur site au moins une fois par semestre, audit au moins une fois par trimestre d'utilisation, écrans diagnostiques de classe IIa, authentification forte et flux chiffrés. L'interprétation à distance par un médecin nucléaire du même centre n'est pas considérée comme de la télémédecine.",
+    "en": "Posted online on 17 September 2026. Covers telediagnosis and tele-expertise. Nuclear teleimaging must remain exceptional and temporary. A nuclear medicine physician must be on site to supervise the team and validate the request; a physician must be with the technologist when contrast medium is injected. Telemedicine is capped at 20% of the physician's annual activity. On-site visit at least once every six months, audit at least once per quarter of use, class IIa diagnostic displays, strong authentication and encrypted data flows. Remote reading by a nuclear medicine physician from the same centre is not considered telemedicine."
+   },
+   "action": {
+    "fr": "Point de comparaison si le service pratique ou envisage la lecture à distance. Texte français, sans valeur contraignante en Suisse.",
+    "en": "Point of comparison if the department uses or plans remote reading. French text, not binding in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-26T20:00:00+01:00"
+  },
+  {
+   "id": "fr-sfmn-enquete-2025",
+   "date": "2026-03-11",
+   "category": "france",
+   "source": "SFMN",
+   "url": "https://www.cnp-mn.fr/wp-content/uploads/2026/03/20260311_ENQUETE_1.0_SFMN.pdf",
+   "title": {
+    "fr": "Enquête nationale SFMN 2025 : activité et moyens de la médecine nucléaire française",
+    "en": "SFMN 2025 national survey: activity and resources of French nuclear medicine"
+   },
+   "summary": {
+    "fr": "213 centres sur 223 ont répondu. 246 TEP et 151 chambres radioprotégées recensées. En 2025 : 1 087 429 examens TEP et 1 243 544 examens TEMP, dont 43,9 % en cardiologie et 29 % pour l'os. Traceurs TEP : FDG 917 868 examens, PSMA au Ga-68 30 618, PSMA au F-18 12 457, fluorocholine 41 708 (en baisse de 15,5 %). 2 917 patients traités par Lu-177 PSMA en 2025, contre 80 en 2021. Traitements à l'I-131 en baisse : 7 286 jusqu'à 740 MBq et 4 598 au-delà.",
+    "en": "213 of 223 centres replied. 246 PET systems and 151 shielded therapy rooms recorded. In 2025: 1,087,429 PET scans and 1,243,544 SPECT scans, 43.9% of them cardiac and 29% bone. PET tracers: FDG 917,868 scans, Ga-68 PSMA 30,618, F-18 PSMA 12,457, fluorocholine 41,708 (down 15.5%). 2,917 patients treated with Lu-177 PSMA in 2025, up from 80 in 2021. I-131 treatments are falling: 7,286 up to 740 MBq and 4,598 above."
+   },
+   "action": {
+    "fr": "Aucune action. Donnée de contexte pour situer l'activité du service ou étayer un projet.",
+    "en": "No action. Background data to benchmark the department's activity or support a project."
+   },
+   "access": "full",
+   "added": "2026-12-26T20:00:00+01:00"
+  },
+  {
    "id": "fr-asnr-2026-av-028",
    "date": "2026-06-02",
    "category": "france",
