@@ -186,6 +186,14 @@
    "verified": true
   },
   {
+   "id": "cnpmn-actus",
+   "name": "CNP MN et SFMN – Actualités (toutes rubriques)",
+   "category": "france",
+   "url": "https://www.cnp-mn.fr/actualites/",
+   "method": "diff",
+   "verified": true
+  },
+  {
    "id": "sfmn",
    "name": "SFMN / CNP de médecine nucléaire – Accueil et actualités",
    "category": "france",
