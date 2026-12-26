@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:15:00+01:00",
+ "updated": "2026-12-25T06:15:00+01:00",
  "congresses": [
   {
    "name": "16th Hybrid PET: Brain and Body Hands-on Course Zurich (SGNM)",
@@ -16,10 +16,10 @@
    "specialty": "neuro",
    "start": "2027-01-13",
    "end": "2027-01-15",
-   "city": "",
-   "country": "",
-   "url": "https://www.dementiaresearcher.nihr.ac.uk/event/human-amyloid-imaging-conference/",
-   "verified": false
+   "city": "San Juan",
+   "country": "Porto Rico / Puerto Rico",
+   "url": "https://hai.worldeventsforum.com/",
+   "verified": true
   },
   {
    "name": "SNMMI Mid-Winter Meeting 2027",
@@ -38,8 +38,26 @@
    "end": "2027-02-13",
    "city": "San Francisco",
    "country": "USA",
-   "url": "https://www.urotoday.com/calendar-events/2027-american-society-of-clinical-oncology-genitourinary-asco-gu-cancers-symposium.html",
-   "verified": false
+   "url": "https://moscone.com/events/american-society-clinical-oncology-gu-cancers-symposium-2027",
+   "verified": false,
+   "note": {
+    "fr": "Moscone West ; dates affichées par le centre de congrès, page ASCO inaccessible",
+    "en": "Moscone West; dates shown by the venue, ASCO page not accessible"
+   }
+  },
+  {
+   "name": "NMPAICON 2027 – 11th Annual Conference, Nuclear Medicine Physicists Association of India",
+   "specialty": "dosimetry",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "city": "Coimbatore",
+   "country": "Inde / India",
+   "url": "https://www.nmpaicon2027.com/",
+   "verified": true,
+   "note": {
+    "fr": "Abstracts jusqu'au 15.1.2027",
+    "en": "Abstracts until 15 Jan 2027"
+   }
   },
   {
    "name": "ENETS Annual Conference 2027",
@@ -52,6 +70,16 @@
    "verified": true
   },
   {
+   "name": "9th Theranostics World Congress (TWC2027)",
+   "specialty": "theranostics",
+   "start": "2027-03-11",
+   "end": "2027-03-14",
+   "city": "Osaka",
+   "country": "Japon / Japan",
+   "url": "https://www.theranostics-world-congress.org/",
+   "verified": true
+  },
+  {
    "name": "Unsicherheiten im Strahlenschutz / Les incertitudes en radioprotection – séminaire CPR/KSR",
    "specialty": "swiss",
    "start": "2027-03-17",
@@ -60,6 +88,34 @@
    "country": "Suisse / Switzerland",
    "url": "https://nuklearmedizin.ch/wp-content/uploads/2026/08/2027_03_17_Strahlenschutz-Seminar.pdf",
    "verified": true
+  },
+  {
+   "name": "JFMN 2027 (SFMN)",
+   "specialty": "general",
+   "start": "2027-03-17",
+   "end": "2027-03-19",
+   "city": "Montrouge (Paris)",
+   "country": "France",
+   "url": "https://www.cnp-mn.fr/sfmn-accueil/jfmn-2027/",
+   "verified": true,
+   "note": {
+    "fr": "Beffroi de Montrouge ; journées AFTMN aux mêmes dates et au même lieu",
+    "en": "Beffroi de Montrouge; AFTMN technologist days on the same dates at the same venue"
+   }
+  },
+  {
+   "name": "ASTRO Multidisciplinary Radiopharmaceutical Therapy Symposium 2027",
+   "specialty": "theranostics",
+   "start": "2027-03-18",
+   "end": "2027-03-19",
+   "city": "Chantilly, VA",
+   "country": "USA",
+   "url": "https://www.astro.org/meetings-and-education/micro-sites/2027/rpt-symposium",
+   "verified": true,
+   "note": {
+    "fr": "Abstracts fermés le 20.11.2026",
+    "en": "Abstracts closed 20 Nov 2026"
+   }
   },
   {
    "name": "EAU27 – 42nd Annual EAU Congress",
@@ -90,6 +146,48 @@
    "country": "Allemagne / Germany",
    "url": "https://nuklearmedizin.de",
    "verified": true
+  },
+  {
+   "name": "Nuclear Medicine Update 2027",
+   "specialty": "general",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "city": "Singapour / Singapore",
+   "country": "Singapour / Singapore",
+   "url": "https://www.anzsnm.org.au/eventdetails/41450/nuclear-medicine-update-2027",
+   "verified": true,
+   "note": {
+    "fr": "Dates issues du calendrier de l'ANZSNM",
+    "en": "Dates from the ANZSNM calendar"
+   }
+  },
+  {
+   "name": "ESMPE School for Theranostics in Nuclear Medicine (EFOMP)",
+   "specialty": "dosimetry",
+   "start": "2027-04-22",
+   "end": "2027-04-24",
+   "city": "Athènes / Athens",
+   "country": "Grèce / Greece",
+   "url": "https://www.efomp.org/uploads/esmpe-2027/ESMPE_School_for_Theranostics_in_Nuclear_Medicine.pdf",
+   "verified": true,
+   "note": {
+    "fr": "Cours de niveau expert pour physiciens médicaux",
+    "en": "Expert-level course for medical physicists"
+   }
+  },
+  {
+   "name": "LPCCC 2027 – Localised Prostate Cancer Consensus Conference",
+   "specialty": "oncology",
+   "start": "2027-04-29",
+   "end": "2027-05-01",
+   "city": "Lugano",
+   "country": "Suisse / Switzerland",
+   "url": "https://apccc.org/lpccc2027/",
+   "verified": true,
+   "note": {
+    "fr": "Palazzo dei Congressi ; plusieurs exposés sur la TEP-PSMA ; abstracts fermés",
+    "en": "Palazzo dei Congressi; several PSMA PET talks; abstracts closed"
+   }
   },
   {
    "name": "ANZSNM 57th Annual Scientific Meeting 2027",
@@ -126,6 +224,20 @@
    "verified": true
   },
   {
+   "name": "IMIC-2027 – IAEA International Conference on Integrated Medical Imaging in Cardiovascular Diseases",
+   "specialty": "cardio",
+   "start": "2027-05-18",
+   "end": "2027-05-21",
+   "city": "Vienne / Vienna",
+   "country": "Autriche / Austria",
+   "url": "https://sgr-ssr.ch/wp-content/uploads/2026/07/26-08944E_Encl.pdf",
+   "verified": false,
+   "note": {
+    "fr": "Abstracts fermés le 30.10.2026 ; dates issues de la circulaire AIEA relayée par la SGR-SSR, site AIEA inaccessible",
+    "en": "Abstracts closed 30 Oct 2026; dates from the IAEA circular relayed by SGR-SSR, IAEA site not accessible"
+   }
+  },
+  {
    "name": "EANM Unconference'27",
    "specialty": "general",
    "start": "2027-05-27",
@@ -154,6 +266,20 @@
    "country": "USA",
    "url": "https://snmmi.org/Web/Education-and-Meetings/Upcoming-Events.aspx",
    "verified": true
+  },
+  {
+   "name": "ISTR2027 – IAEA International Symposium on Trends in Radiopharmaceuticals",
+   "specialty": "radiopharmacy",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "city": "Vienne / Vienna",
+   "country": "Autriche / Austria",
+   "url": "https://www.iaea.org/events/istr2027",
+   "verified": false,
+   "note": {
+    "fr": "Abstracts fermés le 30.11.2026 ; dates issues de la circulaire AIEA relayée par des autorités nationales",
+    "en": "Abstracts closed 30 Nov 2026; dates from the IAEA circular relayed by national authorities"
+   }
   },
   {
    "name": "AAIC 2027 – Alzheimer's Association International Conference",
@@ -186,6 +312,20 @@
    "verified": true
   },
   {
+   "name": "ESMO Congress 2027",
+   "specialty": "oncology",
+   "start": "2027-09-17",
+   "end": "2027-09-21",
+   "city": "Barcelone / Barcelona",
+   "country": "Espagne / Spain",
+   "url": "https://oncodaily.com/event/esmo-congress-2027-417485",
+   "verified": false,
+   "note": {
+    "fr": "Dates issues d'un calendrier tiers, non affichées sur esmo.org",
+    "en": "Dates from a third-party calendar, not shown on esmo.org"
+   }
+  },
+  {
    "name": "TRIMEDPHYS 2027 – SSRMP/DGMP/ÖGMP",
    "specialty": "dosimetry",
    "start": "2027-09-29",
@@ -210,6 +350,16 @@
    }
   },
   {
+   "name": "NANETS 2027 – Multidisciplinary NET Medical Symposium",
+   "specialty": "theranostics",
+   "start": "2027-10-28",
+   "end": "2027-10-30",
+   "city": "Scottsdale, AZ",
+   "country": "USA",
+   "url": "https://www.nanetssymposium.net/",
+   "verified": true
+  },
+  {
    "name": "JSNM 67th Annual Meeting 2027",
    "specialty": "general",
    "start": "2027-11-11",
@@ -228,16 +378,6 @@
    "country": "Porto Rico / Puerto Rico",
    "url": "https://snmmi.org/Web/Education-and-Meetings/Upcoming-Events.aspx",
    "verified": true
-  },
-  {
-   "name": "ESMO Congress 2027",
-   "specialty": "oncology",
-   "start": null,
-   "end": null,
-   "city": "Barcelone / Barcelona",
-   "country": "Espagne / Spain",
-   "url": "https://www.urotoday.com/calendar-events/european-society-for-medical-oncology-esmo-congress-2027.html",
-   "verified": false
   },
   {
    "name": "ICNC 2028 – International Conference on Nuclear Cardiology",
