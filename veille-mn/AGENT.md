@@ -9,6 +9,7 @@ Ce fichier décrit ce que la tâche programmée fait à chaque passage. Il est l
 - `data/congresses.json` : calendrier des congrès.
 - `data/ofsp.json` : registre complet des directives de la page OFSP https://www.bag.admin.ch/fr/radioprotection-directives (onglet « Directives OFSP »), par rubrique, avec `mn` (pertinente pour la médecine nucléaire) et `item` (id de la fiche si elle existe).
 - `data/seen.json` : identifiants déjà examinés (PMID, URL de PDF, URL de pages), pour ne pas retraiter un document.
+- `feed.xml` (FR), `feed-en.xml` (EN) et `data/feed-dates.json` : flux RSS, générés par `build_feed.py`. Ne pas les modifier à la main.
 
 ## Étapes
 
@@ -25,8 +26,9 @@ Ce fichier décrit ce que la tâche programmée fait à chaque passage. Il est l
    - `title`, `summary`, `action` en `fr` et `en` ;
    - `action` = ce qu'un service de médecine nucléaire suisse doit faire concrètement, sans rien inventer au-delà du document ;
    - `access` = `full` (texte complet lu), `abstract` (abstract seul) ou `title` (rien d'autre que le titre) ;
-   - `added` = horodatage ISO de la mise à jour (Europe/Zurich).
+   - `added` = horodatage ISO de la mise à jour (Europe/Zurich). Sur une fiche existante, ne le changer que pour une nouvelle version du document : la fiche est alors republiée dans le flux RSS.
 6. Mettre à jour `updated` dans les fichiers modifiés, ajouter les identifiants à `seen.json`.
+6b. À chaque passage, même sans nouveauté : `python3 veille-mn/build_feed.py`. Une fiche fusionnée par pull request depuis la veille n'entre dans le flux qu'à ce moment ; les fichiers modifiés par le script comptent comme un changement à commiter à l'étape 7. Ne pas lancer ce script dans une pull request qui ajoute des fiches : elles seraient datées avant leur mise en ligne et Slack pourrait les ignorer.
 7. Valider le JSON, commit (`veille-mn: mise à jour du AAAA-MM-JJ`) et push sur `main` uniquement si quelque chose a changé.
 8. Ne jamais modifier de fichier hors du dossier `veille-mn/`.
 
@@ -46,5 +48,5 @@ Appliquer à chaque passage, avec l'étape 3. Fiches et sources en `category: "f
 
 - Ne rien extrapoler. Si un point n'est pas dans le document, ne pas l'écrire.
 - Dates de congrès : uniquement depuis le site officiel pour `verified:true`.
-- Ne jamais modifier l'`id` d'une fiche publiée : les notes et commentaires de l'équipe (Firestore, voir `firebase/README.md`) et les liens partagés y sont rattachés.
+- Ne jamais modifier l'`id` d'une fiche publiée : les notes et commentaires des lecteurs (Firestore, voir `firebase/README.md`) et les liens partagés y sont rattachés.
 - Pas de doublon : vérifier `seen.json` et les `doi`/`url` existants.

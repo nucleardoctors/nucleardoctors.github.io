@@ -3,15 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille Médecine Nucléaire</title>
+<title>TOOL GAËL – Veille en médecine nucléaire</title>
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="style.css">
+<!-- Changer v= ici et sur app.js à chaque modification de style.css ou app.js : sinon le navigateur peut associer la nouvelle page à un ancien fichier gardé en cache. -->
+<link rel="stylesheet" href="style.css?v=2026-12-26-1">
+<link rel="alternate" type="application/rss+xml" title="TOOL GAËL – Veille en médecine nucléaire (FR)" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="TOOL GAËL – Nuclear medicine monitoring (EN)" href="feed-en.xml">
 </head>
 <body>
 <header class="top">
   <div class="brand">
-    <h1 data-i18n="title">Veille Médecine Nucléaire</h1>
-    <p class="sub"><span data-i18n="updated">Dernière mise à jour</span> : <span id="updated">–</span></p>
+    <svg class="logo" width="48" height="48" role="img" aria-label="Swiss Nuclear Doctors" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="600" fill="#E60000"/>
+      <g transform="translate(300 300)">
+        <g stroke="white" stroke-width="12" fill="none">
+          <ellipse rx="282" ry="150"/>
+          <ellipse rx="282" ry="150" transform="rotate(60)"/>
+          <ellipse rx="282" ry="150" transform="rotate(120)"/>
+        </g>
+        <g>
+          <rect x="-45" y="-125" width="90" height="250" fill="white"/>
+          <rect x="-125" y="-45" width="250" height="90" fill="white"/>
+          <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="1.0s" repeatCount="indefinite"/>
+        </g>
+        <defs><circle id="snd-e" r="12" fill="white"/></defs>
+        <g>
+          <use href="#snd-e"><animateMotion dur="1.5s" begin="0s" repeatCount="indefinite" path="M282 0 A282 150 0 1 1 -282 0 A282 150 0 1 1 282 0"/></use>
+          <use href="#snd-e"><animateMotion dur="1.9s" begin="0.5s" repeatCount="indefinite" path="M282 0 A282 150 0 1 0 -282 0 A282 150 0 1 0 282 0"/></use>
+          <use href="#snd-e"><animateMotion dur="1.7s" begin="0.8s" repeatCount="indefinite" path="M282 0 A282 150 0 1 1 -282 0 A282 150 0 1 1 282 0"/></use>
+        </g>
+        <g transform="rotate(60)">
+          <use href="#snd-e"><animateMotion dur="1.6s" begin="0.3s" repeatCount="indefinite" path="M282 0 A282 150 0 1 0 -282 0 A282 150 0 1 0 282 0"/></use>
+          <use href="#snd-e"><animateMotion dur="1.4s" begin="1.1s" repeatCount="indefinite" path="M282 0 A282 150 0 1 1 -282 0 A282 150 0 1 1 282 0"/></use>
+          <use href="#snd-e"><animateMotion dur="2.0s" begin="0.6s" repeatCount="indefinite" path="M282 0 A282 150 0 1 0 -282 0 A282 150 0 1 0 282 0"/></use>
+        </g>
+        <g transform="rotate(120)">
+          <use href="#snd-e"><animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" path="M282 0 A282 150 0 1 1 -282 0 A282 150 0 1 1 282 0"/></use>
+          <use href="#snd-e"><animateMotion dur="1.3s" begin="0.9s" repeatCount="indefinite" path="M282 0 A282 150 0 1 0 -282 0 A282 150 0 1 0 282 0"/></use>
+          <use href="#snd-e"><animateMotion dur="1.5s" begin="0.2s" repeatCount="indefinite" path="M282 0 A282 150 0 1 1 -282 0 A282 150 0 1 1 282 0"/></use>
+        </g>
+      </g>
+    </svg>
+    <div>
+      <h1>TOOL GAËL</h1>
+      <p class="tagline" data-i18n="tagline">Portail suisse de veille règlementaire et scientifique en médecine nucléaire</p>
+    </div>
+  </div>
+  <div class="info">
+    <p class="host">© Swiss Nuclear Doctors</p>
+    <p class="sub"><span data-i18n="updated">Dernière mise à jour</span> : <span id="updated">–</span> · <a id="rss" href="feed.xml"><svg class="rssicon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#d9540b"/><circle cx="7" cy="17" r="2" fill="#fff"/><path d="M5 11a8 8 0 0 1 8 8M5 6a13 13 0 0 1 13 13" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="rss">Flux RSS</span></a></p>
   </div>
   <div class="lang" role="group" aria-label="Language">
     <button class="flag" data-lang="fr" title="Français" aria-label="Français">
@@ -42,7 +82,7 @@
       </select>
       <label class="chk"><input type="checkbox" id="onlyNew"> <span data-i18n="only_new">Nouveau depuis ma dernière visite</span></label>
     </div>
-    <div class="notesbar" id="notesBar" hidden></div>
+    <div class="notesbar" id="notesBar" role="alert" hidden></div>
     <div class="chips" id="cats"></div>
     <div id="newsList" class="list"></div>
   </section>
@@ -83,8 +123,9 @@
 </main>
 
 <footer>
+  <p><span data-i18n="hosted">Portail hébergé par Swiss Nuclear Doctors</span> · © Swiss Nuclear Doctors</p>
   <p data-i18n="disclaimer">Résumés et recommandations générés automatiquement à partir des documents sources. Ils ne remplacent pas la lecture du document original et doivent être validés avant toute application clinique.</p>
 </footer>
-<script src="app.js"></script>
+<script src="app.js?v=2026-12-26-1"></script>
 </body>
 </html>
