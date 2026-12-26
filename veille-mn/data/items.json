@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:15:00+01:00",
+ "updated": "2026-12-26T05:59:44+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -1515,6 +1515,280 @@
    },
    "access": "full",
    "added": "2026-12-24T06:15:00+01:00"
+  },
+  {
+   "id": "dgn-entlasskriterien-2026",
+   "date": "2026-12-08",
+   "category": "theranostics",
+   "source": "DGN (Allemagne) – prise de position",
+   "url": "https://nuklearmedizin.de/download/entlasskriterien_stn-dgn_261208.pdf",
+   "title": {
+    "fr": "Prise de position de la DGN : critères de sortie après thérapie par radionucléides (8 décembre 2026)",
+    "en": "DGN position statement: discharge criteria after radionuclide therapy (8 December 2026)"
+   },
+   "summary": {
+    "fr": "La DGN soutient la circulaire du ministère allemand BMUKN du 12.11.2025 sur l'application du § 122 StrlSchV. L'aptitude à la sortie ne doit pas être jugée sur le seul débit de dose externe : la mesure à 2 m ne saisit ni les contaminations ni les incorporations dues aux excrétions, particulièrement pertinentes pour les radioligands PSMA et la PRRT (grande part de l'activité éliminée dans les deux premiers jours, surtout par l'urine). En cas d'incontinence ou de sonde, des modèles indiquent un dépassement possible de la limite annuelle de dose locale à la peau (50 mSv). Les exceptions ambulatoires (radiosynoviorthèse, Ra-223) ne sont pas transposables aux radioligands à excrétion rénale importante sur la base du seul débit de dose externe. Fractionner une activité établie en applications supplémentaires exige une justification clinique et dosimétrique propre. Le document ne donne ni valeur en µSv/h, ni activité, ni durée de séjour.",
+    "en": "The DGN supports the German ministry (BMUKN) circular of 12 Nov 2025 on applying § 122 StrlSchV. Fitness for discharge must not be judged on external dose rate alone: the 2 m measurement captures neither contamination nor incorporation from excreta, which matter particularly for PSMA radioligands and PRRT (a large share of the activity is excreted in the first two days, mainly in urine). With incontinence or catheters, model calculations show the annual local skin dose limit (50 mSv) may be exceeded. Outpatient exceptions (radiosynoviorthesis, Ra-223) cannot be transferred to radioligands with relevant renal excretion on the basis of external dose rate alone. Splitting an established activity into additional administrations needs its own clinical and dosimetric justification. The document gives no µSv/h values, activities or lengths of stay."
+   },
+   "action": {
+    "fr": "Document allemand, sans valeur réglementaire en Suisse : la directive OFSP sur la thérapie par radionucléides (V2) reste la référence. À titre de comparaison, vérifier que la décision de sortie après Lu-PSMA ou PRRT documente, outre le débit de dose, la continence, la présence d'une sonde, l'état général, le besoin d'aide et l'environnement domestique, et que des consignes orales et écrites sont remises.",
+    "en": "German document with no regulatory force in Switzerland: the FOPH directive on radionuclide therapy (V2) remains the reference. For comparison, check that the discharge decision after Lu-PSMA or PRRT documents, besides dose rate, continence, catheter, general condition, need for assistance and home environment, and that oral and written instructions are given."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "odosim-revision-2026",
+   "date": "2026-03-01",
+   "category": "swiss",
+   "source": "OFSP / DFI – RS 814.501.43, rapport explicatif du 11.02.2026",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/7fiiYB3rZ6Vt/ODos_RapportExplicatif.pdf",
+   "title": {
+    "fr": "Révision totale de l'ordonnance suisse sur la dosimétrie, en vigueur depuis le 1er mars 2026 : rapport explicatif",
+    "en": "Total revision of the Swiss Dosimetry Ordinance, in force since 1 March 2026: explanatory report"
+   },
+   "summary": {
+    "fr": "Fiche fondée sur le rapport explicatif ; le texte de l'ordonnance (Fedlex) n'a pas pu être lu. Points pour les titulaires d'autorisation : dosimètre des extrémités obligatoire pour les activités pouvant dépasser 25 mSv/an aux extrémités (art. 14 al. 1 let. e), dosimètre supplémentaire exigible au cas par cas par l'autorité (al. 2) ; actes interventionnels : évaluation de trois mois avec un second dosimètre (art. 10 al. 4) ; surveillance du cristallin adaptée au risque (art. 12) ; critères de choix entre mesure de tri et mesure d'incorporation (art. 33) ; annexe 15 supprimée, seuils par radionucléide à l'annexe 9 ; le titulaire définit les procédures de surveillance de l'incorporation et en informe l'autorité (art. 38). Pour les mesures de tri, l'ancienne ordonnance reste applicable pendant une période transitoire (art. 52 al. 2) dont la durée n'a pas été trouvée dans le rapport.",
+    "en": "Entry based on the explanatory report; the ordinance text itself (Fedlex) could not be read. Points for licence holders: extremity dosimeter mandatory for activities that may exceed 25 mSv/year to the extremities (art. 14 para. 1 let. e), additional dosimeter may be required case by case by the authority (para. 2); interventional procedures: three-month evaluation with a second dosimeter (art. 10 para. 4); eye lens monitoring adapted to risk (art. 12); criteria for choosing between screening and incorporation measurement (art. 33); annex 15 removed, radionuclide-specific thresholds in annex 9; the licence holder defines incorporation monitoring procedures and informs the authority (art. 38). For screening measurements, the former ordinance continues to apply during a transition period (art. 52 para. 2) whose length was not found in the report."
+   },
+   "action": {
+    "fr": "Transmettre les nouvelles règles sur les dosimètres d'extrémités, de cristallin et le second dosimètre à l'expert en radioprotection. Définir la méthode de tri pour toute nouvelle source non scellée et la présenter à l'autorité ; revoir celle des sources déjà utilisées selon les nouveaux coefficients de dose. Appliquer avec la directive OFSP sur la surveillance de l'incorporation (19.11.2026). Vérifier la durée de la période transitoire dans le texte de l'ordonnance.",
+    "en": "Pass on the new rules on extremity, eye lens and second whole-body dosimeters to the radiation protection expert. Define the screening method for any new unsealed source and submit it to the authority; review the method for sources already in use against the new dose coefficients. Apply together with the FOPH directive on incorporation monitoring (19 Nov 2026). Check the length of the transition period in the ordinance text."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "swissmedic-rotecpsma-2025",
+   "date": "2025-08-08",
+   "category": "swiss",
+   "source": "Swissmedic – rapport de synthèse du 29.05.2026",
+   "url": "https://www.swissmedic.ch/dam/swissmedic/en/dokumente/zulassung/swisspar-public/rotecpsma-wirkstoff-trofolastat.pdf.download.pdf/Kurzbericht%20Arzneimittelzulassung%20RoTecPSMA%20EN.pdf",
+   "title": {
+    "fr": "Swissmedic : autorisation de RoTecPSMA (99mTc-trofolastat) pour la SPECT/CT PSMA",
+    "en": "Swissmedic: authorisation of RoTecPSMA (99mTc-trofolastat) for PSMA SPECT/CT"
+   },
+   "summary": {
+    "fr": "Trousse à marquer au 99mTc, autorisée en Suisse le 8 août 2025. Indication : détection de lésions PSMA-positives chez l'adulte atteint d'un cancer de la prostate métastatique, pour juger de l'opportunité d'une thérapie ciblant le PSMA. Activité recommandée : 740 ± 111 MBq IV. L'efficacité repose sur des analyses rétrospectives. Effets indésirables les plus fréquents (≥ 1 %) : céphalées, vertiges, fatigue, nausées. À la publication du rapport, l'information professionnelle n'était pas encore disponible ; elle doit paraître lorsque le produit sera disponible en Suisse.",
+    "en": "Kit for 99mTc labelling, authorised in Switzerland on 8 August 2025. Indication: detection of PSMA-positive lesions in adults with metastatic prostate cancer, to decide whether PSMA-targeted therapy is suitable. Recommended activity: 740 ± 111 MBq IV. Efficacy rests on retrospective analyses. Most common adverse reactions (≥ 1%): headache, dizziness, fatigue, nausea. When the report was published the healthcare professional information was not yet available; it is due once the product is available in Switzerland."
+   },
+   "action": {
+    "fr": "Respecter le périmètre de l'indication : sélection pour une thérapie ciblant le PSMA en situation métastatique. Avant tout usage, vérifier la disponibilité du produit et l'information professionnelle sur swissmedicinfo.",
+    "en": "Keep to the scope of the indication: selection for PSMA-targeted therapy in metastatic disease. Before any use, check product availability and the professional information on swissmedicinfo."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "swissmedic-pylclari-2025",
+   "date": "2025-05-25",
+   "category": "swiss",
+   "source": "Swissmedic – rapport de synthèse du 14.11.2025",
+   "url": "https://www.swissmedic.ch/dam/swissmedic/en/dokumente/zulassung/swisspar-public/pylclari-wirkstoff-piflufolastat-18f.pdf.download.pdf/Kurzbericht%20Arzneimittelzulassung%20Pylclari%20EN.pdf",
+   "title": {
+    "fr": "Swissmedic : autorisation de Pylclari (18F-piflufolastat) pour la TEP PSMA",
+    "en": "Swissmedic: authorisation of Pylclari (18F-piflufolastat) for PSMA PET"
+   },
+   "summary": {
+    "fr": "Première autorisation en Suisse le 25 mai 2025. Indication : détection TEP de lésions PSMA-positives chez l'adulte atteint d'un cancer de la prostate, à la stadification initiale d'un cancer à haut risque avant traitement curatif, ou pour localiser une récidive suspectée devant une remontée du PSA. Swissmedic s'est appuyé sur les évaluations de l'EMA et de la FDA ; pas de SwissPAR complet. Le rapport ne donne ni posologie, ni chiffres d'efficacité ou de sécurité.",
+    "en": "First authorised in Switzerland on 25 May 2025. Indication: PET detection of PSMA-positive lesions in adults with prostate cancer, at initial staging of high-risk disease before curative treatment, or to locate suspected recurrence when PSA rises. Swissmedic relied on the EMA and FDA assessments; no full SwissPAR. The report gives no posology and no efficacy or safety figures."
+   },
+   "action": {
+    "fr": "Pour l'utilisation, se référer à l'information professionnelle (posologie, préparation, précautions). Le rapport ne traite pas du remboursement : voir les directives cliniques PET/CT de la SGNM.",
+    "en": "For use, refer to the professional information (posology, preparation, precautions). The report does not address reimbursement: see the SGNM clinical PET/CT guidelines."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-059-fap",
+   "date": "2026-03",
+   "category": "oncology",
+   "source": "DGN (Allemagne) – S1 AWMF 031-059, V1.1",
+   "url": "https://register.awmf.org/assets/guidelines/031-059l_S1_FAP-gerichtete_Bildgebung_2026-07.pdf",
+   "title": {
+    "fr": "Recommandation DGN (S1) : imagerie ciblant la FAP, version 1.1",
+    "en": "DGN recommendation (S1): FAP-targeted imaging, version 1.1"
+   },
+   "summary": {
+    "fr": "Consensus informel fondé sur le standard SNMMI/EANM FAP. Surtout utile là où le FDG est faible ou à forte captation physiologique (métastases cérébrales et hépatiques, carcinose péritonéale, tête et cou). Usage non oncologique : preuves insuffisantes pour la routine. Pas de jeûne ni de restriction d'effort. 68Ga-FAPI 100-200 MBq (20-60 min p.i.) ; 18F-FAPI 175-275 MBq (30-90 min) ; 60 min est un standard praticable. Interprétation : FAP-RADS 1.0 (1 à 5) ; SUV peu standardisé, variation du SUV sous traitement non validée. Pièges : arthrose, enthésopathies, utérus, ovaires, sein, pancréas, IgG4, cicatrisation, cirrhose. Aucun ligand FAP n'a d'autorisation de mise sur le marché en Allemagne. La thérapie FAP n'est pas traitée.",
+    "en": "Informal consensus based on the SNMMI/EANM FAP standard. Most useful where FDG is weak or shows high physiological uptake (brain and liver metastases, peritoneal carcinomatosis, head and neck). Non-oncological use: evidence insufficient for routine. No fasting or exercise restriction. 68Ga-FAPI 100-200 MBq (20-60 min p.i.); 18F-FAPI 175-275 MBq (30-90 min); 60 min is a practical standard. Reporting: FAP-RADS 1.0 (1 to 5); SUV poorly standardised, SUV changes under therapy not validated. Pitfalls: osteoarthritis, enthesopathy, uterus, ovaries, breast, pancreas, IgG4, wound healing, cirrhosis. No FAP ligand has marketing authorisation in Germany. FAP therapy is not covered."
+   },
+   "action": {
+    "fr": "Si le service pratique la TEP-FAP : relever à l'anamnèse chirurgie, biopsie ou radiothérapie récentes et les traitements agissant sur les fibroblastes (nintédanib, pirfénidone) ; fixer un délai d'acquisition ; structurer le compte rendu avec FAP-RADS ; corréler tout foyer au CT ou à l'IRM. Le cadre légal décrit est allemand : vérifier séparément le cadre suisse.",
+    "en": "If the department performs FAP PET: record recent surgery, biopsy or radiotherapy and fibroblast-active drugs (nintedanib, pirfenidone); set a fixed acquisition time; structure reports with FAP-RADS; correlate every focus with CT or MRI. The legal framework described is German: check the Swiss framework separately."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-037-dat",
+   "date": "2026-02",
+   "category": "neuro",
+   "source": "DGN / Deutsche Gesellschaft für Neurologie (Allemagne) – S1 AWMF 031-037",
+   "url": "https://register.awmf.org/assets/guidelines/031-037l_S1_Durchf%C3%BChrung-SPECT-Untersuchungen-Gehirn-Dopamintransporter-Liganden-123I-Ioflupan_2026-04.pdf",
+   "title": {
+    "fr": "Recommandation DGN (S1) : SPECT du transporteur de la dopamine au [123I]ioflupane (mise à jour 02/2026)",
+    "en": "DGN recommendation (S1): dopamine transporter SPECT with [123I]ioflupane (02/2026 update)"
+   },
+   "summary": {
+    "fr": "Remplace la version de 05/2017. Indications : syndrome parkinsonien ou tremblement de cause incertaine, appui au diagnostic de démence à corps de Lewy ; ne différencie pas MP, AMS, PSP et DCB. Changements : arrêt des médicaments assoupli (bupropion, radafaxine et venlafaxine pas obligatoirement arrêtés, ISRS non arrêtés, prise du jour reportée après l'examen), blocage thyroïdien assoupli, image de quotient (DVR) privilégiée pour la lecture visuelle, semi-quantification relativisée, nouvelle catégorie « non concluant » (au plus 5 % des examens). Activité 110-185 MBq (NRD allemand 180 MBq, environ 4,5 mSv) ; acquisition 3 à 6 h p.i. à délai fixe ; reconstruction itérative.",
+    "en": "Replaces the 05/2017 version. Indications: parkinsonian or tremor syndrome of uncertain cause, support for the diagnosis of dementia with Lewy bodies; does not separate PD, MSA, PSP and CBD. Changes: relaxed drug withdrawal (bupropion, radafaxine and venlafaxine need not necessarily be stopped, SSRIs not stopped, same-day dose taken after the scan), relaxed thyroid blockade, ratio image (DVR) preferred for visual reading, semi-quantification given less weight, new 'inconclusive' category (at most 5% of scans). Activity 110-185 MBq (German DRL 180 MBq, about 4.5 mSv); acquisition 3 to 6 h p.i. at a fixed time; iterative reconstruction."
+   },
+   "action": {
+    "fr": "Comparer le protocole DaTSCAN du service sur quatre points : liste des médicaments à arrêter, blocage thyroïdien, délai d'acquisition fixe, lecture visuelle sur image de quotient. Suivre la proportion d'examens non concluants. Appliquer les NRD suisses, pas la valeur allemande.",
+    "en": "Compare the department's DaTSCAN protocol on four points: list of drugs to stop, thyroid blockade, fixed acquisition time, visual reading on ratio images. Track the proportion of inconclusive scans. Apply Swiss DRLs, not the German value."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-052-amyloid",
+   "date": "2025-11",
+   "category": "neuro",
+   "source": "DGN / Deutsche Gesellschaft für Neurologie / DGPPN (Allemagne) – S1 AWMF 031-052, V2.1",
+   "url": "https://register.awmf.org/assets/guidelines/031-052l_S1_Beta-Amyloid-PET-Bildgebung-Gehirn_2026-02.pdf",
+   "title": {
+    "fr": "Recommandation DGN (S1) : TEP bêta-amyloïde cérébrale, version 2.1",
+    "en": "DGN recommendation (S1): brain beta-amyloid PET, version 2.1"
+   },
+   "summary": {
+    "fr": "Sept indications, dont MCI ou démence avant 65 ans avec suspicion d'Alzheimer, présentation atypique, LCR limite, sélection pour anticorps anti-amyloïde et suivi du traitement. Lecture visuelle binaire de référence, compte rendu structuré, formation des lecteurs ; cas limites < 10 %. Florbétapir 370 MBq (30-50 min p.i., 10 min) ; florbétabène 300 MBq et flutémétamol 185 MBq (dès 90 min, 20 min). Centiloïdes : 0 = moyenne des sujets sains négatifs, 100 = moyenne des patients positifs ; seuils cités : > 30 pour l'inclusion dans les études, < 11 (une fois) ou < 25 (deux fois) pour la réponse au traitement.",
+    "en": "Seven indications, including MCI or dementia before age 65 with suspected Alzheimer's, atypical presentation, borderline CSF, selection for anti-amyloid antibodies and treatment monitoring. Binary visual reading is the standard, with structured reporting and reader training; borderline cases < 10%. Florbetapir 370 MBq (30-50 min p.i., 10 min); florbetaben 300 MBq and flutemetamol 185 MBq (from 90 min, 20 min). Centiloids: 0 = mean of healthy negatives, 100 = mean of positive patients; thresholds cited: > 30 for study inclusion, < 11 (once) or < 25 (twice) for treatment response."
+   },
+   "action": {
+    "fr": "Vérifier que les lecteurs sont formés au traceur utilisé et que le compte rendu conclut positif ou négatif. Si une quantification en centiloïdes est rendue, utiliser un logiciel marqué CE. Pour l'indication et le remboursement en Suisse, s'en tenir aux directives cliniques de la SGNM.",
+    "en": "Check that readers are trained for the tracer used and that reports conclude positive or negative. If centiloid quantification is reported, use CE-marked software. For indication and reimbursement in Switzerland, follow the SGNM clinical guidelines."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-016-perfusion",
+   "date": "2025-09",
+   "category": "neuro",
+   "source": "DGN / Deutsche Gesellschaft für Neurologie / DGPPN (Allemagne) – S1 AWMF 031-016, V5.0",
+   "url": "https://register.awmf.org/assets/guidelines/031-016l_S1_Hirnperfusions-SPECT-Untersuchungen_99mTc-markierten-Radiopharmaka_2026-01.pdf",
+   "title": {
+    "fr": "Recommandation DGN (S1) : SPECT de perfusion cérébrale aux traceurs 99mTc, version 5.0",
+    "en": "DGN recommendation (S1): brain perfusion SPECT with 99mTc tracers, version 5.0"
+   },
+   "summary": {
+    "fr": "Indications : bilan préchirurgical d'épilepsie, aide au diagnostic de mort cérébrale, réserve de perfusion si la TEP à l'eau [15O] n'est pas disponible, démence seulement si la TEP-FDG n'est pas disponible. Adultes 555-1110 MBq, typiquement 740 MBq (HMPAO 6,9 mSv ; ECD 5,7 mSv). Repos sensoriel de 10 min avant à 5 min après l'injection ; ni caféine, ni alcool, ni nicotine le jour même. SPECT ictale : injection sous vidéo-EEG, latence < 2 min, au moins 24 h entre ictal et interictal. Acétazolamide hors indication autorisée, attention à la tension. Acquisition 30-90 min p.i. à délai fixe. Caméras CZT ou dédiées et reconstruction itérative conseillées ; collimateurs LEAP et correction PSF déconseillés.",
+    "en": "Indications: presurgical epilepsy work-up, support for brain death diagnosis, perfusion reserve when [15O]water PET is unavailable, dementia only when FDG PET is unavailable. Adults 555-1110 MBq, typically 740 MBq (HMPAO 6.9 mSv; ECD 5.7 mSv). Sensory rest from 10 min before to 5 min after injection; no caffeine, alcohol or nicotine that day. Ictal SPECT: injection under video-EEG, latency < 2 min, at least 24 h between ictal and interictal scans. Acetazolamide is off-label; watch blood pressure. Acquisition 30-90 min p.i. at a fixed time. CZT or dedicated cameras and iterative reconstruction advised; LEAP collimators and PSF correction not advised."
+   },
+   "action": {
+    "fr": "Dans la démence, réserver la SPECT aux cas où la TEP-FDG n'est pas disponible. Vérifier délai d'acquisition fixe, repos sensoriel et latence d'injection ictale documentée ; ne pas échanger les bases normales HMPAO et ECD.",
+    "en": "In dementia, reserve SPECT for cases where FDG PET is unavailable. Check fixed acquisition time, sensory rest and documented ictal injection latency; do not interchange HMPAO and ECD normal databases."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-038-paed-bone",
+   "date": "2025-09",
+   "category": "guidelines",
+   "source": "DGN (Allemagne) – S1 AWMF 031-038, V3.0",
+   "url": "https://register.awmf.org/assets/guidelines/031-038l_S1_Skelettszintigraphie_SPECT_SPECTCT_Kinder_Jugendliche_2025-10.pdf",
+   "title": {
+    "fr": "Recommandation DGN (S1) : scintigraphie osseuse, SPECT et SPECT/CT de l'enfant et de l'adolescent, version 3.0",
+    "en": "DGN recommendation (S1): bone scintigraphy, SPECT and SPECT/CT in children and adolescents, version 3.0"
+   },
+   "summary": {
+    "fr": "Indications révisées face à l'IRM : ostéomyélite aiguë, scintigraphie largement remplacée par échographie, IRM et radiographie ; rhabdomyosarcome, plus recommandée ; ostéosarcome et Ewing, TEP-FDG de plus en plus préférée. Activité adaptée au poids selon l'EANM (référence adulte 500 MBq bénin, 650 MBq malin ; minimum 40 MBq ; ex. 95 MBq à 10 kg, 310 MBq à 40 kg). Phases : 30-60 s, blood pool < 10 min, tardive 2-4 h. SPECT en cas de point d'appel localisé, rachis ou bassin ; CT faible dose (environ 70-80 kV). Nouveautés : liste des interactions médicamenteuses, doses selon la CIPR 128, optimisation du CT.",
+    "en": "Indications revised against MRI: acute osteomyelitis, scintigraphy largely replaced by ultrasound, MRI and radiographs; rhabdomyosarcoma, no longer recommended; osteosarcoma and Ewing, FDG PET increasingly preferred. Weight-based activity per EANM (adult reference 500 MBq benign, 650 MBq malignant; minimum 40 MBq; e.g. 95 MBq at 10 kg, 310 MBq at 40 kg). Phases: 30-60 s, blood pool < 10 min, delayed 2-4 h. SPECT for localised findings, spine or pelvis; low-dose CT (about 70-80 kV). New: list of drug interactions, doses per ICRP 128, CT optimisation."
+   },
+   "action": {
+    "fr": "Discuter l'alternative IRM avant toute scintigraphie osseuse pédiatrique, surtout en cas d'ostéomyélite aiguë. Vérifier le protocole CT faible dose pédiatrique de la SPECT/CT et le calcul d'activité selon l'EANM.",
+    "en": "Discuss MRI as an alternative before any paediatric bone scan, especially in acute osteomyelitis. Check the paediatric low-dose CT protocol for SPECT/CT and the EANM-based activity calculation."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-040-mibg",
+   "date": "2025-12",
+   "category": "oncology",
+   "source": "DGN / GPOH (Allemagne) – S1 AWMF 031-040, V4.0",
+   "url": "https://register.awmf.org/assets/guidelines/031-040l_S1_nuklearmedizinische-Bildgebung-Neuroblastom-123I-mIBG-SPECT-CT-PET-Radiopharmaka-Kinder-Jugendliche_2006-04.pdf",
+   "title": {
+    "fr": "Recommandation DGN/GPOH (S1) : imagerie du neuroblastome au [123I]mIBG et en TEP chez l'enfant, version 4.0",
+    "en": "DGN/GPOH recommendation (S1): [123I]mIBG and PET imaging of neuroblastoma in children, version 4.0"
+   },
+   "summary": {
+    "fr": "Indications : caractérisation, stadification, suivi thérapeutique, récidive et sélection pour le [131I]mIBG. Acquisition principale vers 24 h p.i., corps entier plus SPECT/CT du tronc avec ou sans tête en standard. Activité : (370-)400 MBq à 70 kg, adaptée au poids ; minimum 37-80 MBq. Liste d'interactions révisée : pas de labétalol ; arrêt conseillé pour désipramine, fluvoxamine, réserpine et phénylpropanolamine. Score SIOPEN sur 12 régions. TEP : FDG utile si la tumeur est mIBG-négative, non systématique ; [18F]mFBG jugé le plus prometteur mais indisponible en Allemagne (état 12/2025).",
+    "en": "Indications: characterisation, staging, treatment monitoring, recurrence and selection for [131I]mIBG. Main acquisition around 24 h p.i., whole body plus SPECT/CT of the trunk with or without head as standard. Activity: (370-)400 MBq at 70 kg, weight-adapted; minimum 37-80 MBq. Revised interaction list: no labetalol; withdrawal advised for desipramine, fluvoxamine, reserpine and phenylpropanolamine. SIOPEN score over 12 regions. PET: FDG useful when the tumour is mIBG-negative, not routine; [18F]mFBG considered most promising but unavailable in Germany (as of 12/2025)."
+   },
+   "action": {
+    "fr": "Vérifier la liste d'interactions médicamenteuses, le blocage thyroïdien, la SPECT/CT systématique à 24 h et l'emploi du score SIOPEN dans le compte rendu. Pour la posologie du blocage chez l'enfant, se référer au document original.",
+    "en": "Check the drug interaction list, thyroid blockade, routine 24 h SPECT/CT and use of the SIOPEN score in reports. For paediatric blockade dosing, refer to the original document."
+   },
+   "access": "full",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "dgk-dgn-nuklearkardiologie-2026",
+   "date": "2026",
+   "category": "cardio",
+   "source": "DGK / DGN (Allemagne) – Kardiologie 2026;20:46-53",
+   "url": "https://doi.org/10.1007/s12181-025-00778-0",
+   "doi": "10.1007/s12181-025-00778-0",
+   "title": {
+    "fr": "Consensus DGK/DGN : cardiologie nucléaire, état actuel de l'application clinique",
+    "en": "DGK/DGN consensus paper: nuclear cardiology, current state of clinical application"
+   },
+   "summary": {
+    "fr": "Mise à jour de la prise de position commune de 2018. Le résumé annonce un aperçu des domaines d'utilisation : syndrome coronarien chronique avec viabilité et place particulière de la TEP, cardiomyopathies, sarcoïdose cardiaque, amyloïdose, endocardite infectieuse, inflammation des implants cardiaques. Les recommandations détaillées n'ont pas pu être lues.",
+    "en": "Update of the 2018 joint statement. The abstract announces an overview of the fields of use: chronic coronary syndrome including viability and the particular role of PET, cardiomyopathies, cardiac sarcoidosis, amyloidosis, infective endocarditis, inflammation of cardiac implants. The detailed recommendations could not be read."
+   },
+   "action": {
+    "fr": "Lire le texte original avant toute adaptation de protocole ; aucune recommandation chiffrée ne peut être tirée du résumé.",
+    "en": "Read the original text before adapting any protocol; no quantified recommendation can be drawn from the abstract."
+   },
+   "access": "abstract",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-056ol-thyroid",
+   "date": "2026-04",
+   "category": "oncology",
+   "source": "DGAV / DGE / DGN (Allemagne) – S3 AWMF 031-056OL, V1.1",
+   "url": "https://nuklearmedizin.de/de/leistungen/leitlinien",
+   "title": {
+    "fr": "Guideline allemande S3 : carcinome thyroïdien, version 1.1",
+    "en": "German S3 guideline: thyroid carcinoma, version 1.1"
+   },
+   "summary": {
+    "fr": "Version 1.1 (état 04/2026, valable jusqu'en 07/2030) repérée dans la liste de la DGN ; son texte n'a pas pu être lu et ses changements ne sont pas connus ici. Pour la première version, l'annonce de la DGN du 16.07.2025 signale : dosages de thyroglobuline hautement sensibles, suppression prolongée de la TSH limitée à la maladie active ou au risque de récidive très élevé, analyses moléculaires ouvrant des thérapies ciblées en cas de récidive ou de maladie réfractaire à l'iode.",
+    "en": "Version 1.1 (as of 04/2026, valid until 07/2030) identified in the DGN list; its text could not be read and its changes are not known here. For the first version, the DGN announcement of 16 July 2025 reports: highly sensitive thyroglobulin assays, long-term TSH suppression limited to active disease or very high recurrence risk, molecular analyses opening targeted therapies in recurrent or radioiodine-refractory disease."
+   },
+   "action": {
+    "fr": "Consulter le texte original (registre AWMF 031-056OL) avant toute adaptation des indications de radioiodothérapie ; aucune indication ni activité n'est reprise ici.",
+    "en": "Consult the original text (AWMF register 031-056OL) before adapting radioiodine therapy indications; no indication or activity is reproduced here."
+   },
+   "access": "title",
+   "added": "2026-12-26T05:59:44+01:00"
+  },
+  {
+   "id": "awmf-031-047-naf",
+   "date": "2025-12",
+   "category": "guidelines",
+   "source": "DGN (Allemagne) – S1 AWMF 031-047",
+   "url": "https://nuklearmedizin.de/de/leistungen/leitlinien#031-047",
+   "title": {
+    "fr": "Recommandation DGN (S1) : imagerie du squelette par TEP/CT au [18F]fluorure de sodium",
+    "en": "DGN recommendation (S1): skeletal imaging with [18F]sodium fluoride PET/CT"
+   },
+   "summary": {
+    "fr": "Mise à jour repérée dans la liste de la DGN (état 12/2025, valable jusqu'en 02/2031). Texte non lu.",
+    "en": "Update identified in the DGN list (as of 12/2025, valid until 02/2031). Text not read."
+   },
+   "action": {
+    "fr": "Consulter le texte original si le service pratique la TEP au NaF.",
+    "en": "Consult the original text if the department performs NaF PET."
+   },
+   "access": "title",
+   "added": "2026-12-26T05:59:44+01:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-26",
  "sources": [
   {
    "id": "eanm-gl",
@@ -246,6 +246,22 @@
    "name": "JSNM / JSNMT Annual Meeting (2026 edition site)",
    "category": "congress",
    "url": "https://www.c-linkage.co.jp/jsnm-jsnmt2026/en/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "dgn-gl",
+   "name": "DGN – Leitlinien (S1/S3, AWMF)",
+   "category": "guidelines",
+   "url": "https://nuklearmedizin.de/de/leistungen/leitlinien",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "ofsp-odosim",
+   "name": "OFSP / BAG – Révision de l'ordonnance sur la dosimétrie 2026",
+   "category": "swiss",
+   "url": "https://www.bag.admin.ch/fr/revision-totale-ordonnance-dosimetrie-2026",
    "method": "diff",
    "verified": true
   }
