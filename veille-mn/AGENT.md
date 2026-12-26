@@ -45,4 +45,5 @@ Appliquer à chaque passage, avec l'étape 3. Fiches et sources en `category: "f
 
 - Ne rien extrapoler. Si un point n'est pas dans le document, ne pas l'écrire.
 - Dates de congrès : uniquement depuis le site officiel pour `verified:true`.
+- Ne jamais modifier l'`id` d'une fiche publiée : les notes et commentaires de l'équipe (Firestore, voir `firebase/README.md`) et les liens partagés y sont rattachés.
 - Pas de doublon : vérifier `seen.json` et les `doi`/`url` existants.

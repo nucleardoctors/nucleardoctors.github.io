@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // Membre = compte Google dont l'adresse (en minuscules) est l'identifiant d'un document de « membres ».
+    function estMembre() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && exists(/databases/$(db)/documents/membres/$(request.auth.token.email.lower()));
+    }
+    match /notes/{uid} {
+      allow read: if estMembre();
+      allow create, update: if estMembre()
+        && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['n'])
+        && request.resource.data.n is map
+        && request.resource.data.n.size() <= 5000;
+    }
+    match /commentaires/{id} {
+      allow read: if estMembre();
+      allow create: if estMembre()
+        && request.resource.data.keys().hasOnly(['fiche', 'uid', 'nom', 'texte', 'date'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.nom == request.auth.token.get('name', request.auth.token.email)
+        && request.resource.data.date == request.time
+        && request.resource.data.fiche is string
+        && request.resource.data.fiche.size() <= 200
+        && request.resource.data.texte is string
+        && request.resource.data.texte.size() > 0
+        && request.resource.data.texte.size() <= 2000;
+      allow delete: if estMembre() && resource.data.uid == request.auth.uid;
+    }
+    // « membres » : aucun accès depuis la page, gestion dans la console Firebase uniquement.
+  }
+}
