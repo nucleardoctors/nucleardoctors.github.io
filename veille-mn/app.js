@@ -4,7 +4,7 @@
   var I18N = {
     fr: {
       title: 'TOOL GAËL – Veille en médecine nucléaire', tagline: 'Portail suisse de veille règlementaire et scientifique en médecine nucléaire',
-      updated: 'Dernière mise à jour', rss: 'Flux RSS', hosted: 'Portail hébergé par Swiss Nuclear Doctors',
+      updated: 'Dernière mise à jour', rss: 'Flux RSS', calc: 'Outil de calculs simples', hosted: 'Portail hébergé par Swiss Nuclear Doctors',
       tab_news: 'Nouveautés', tab_ofsp: 'Directives OFSP', tab_congress: 'Congrès',
       o_mn: 'Pertinentes pour la médecine nucléaire', o_page: 'Page OFSP des directives de radioprotection',
       o_date: 'Date', o_title: 'Directive', o_ver: 'Version', o_sheet: 'Fiche', o_see: 'Voir la fiche', o_none: '–',
@@ -38,7 +38,7 @@
     },
     en: {
       title: 'TOOL GAËL – Nuclear medicine monitoring', tagline: 'Swiss portal for regulatory and scientific monitoring in nuclear medicine',
-      updated: 'Last updated', rss: 'RSS feed', hosted: 'Portal hosted by Swiss Nuclear Doctors',
+      updated: 'Last updated', rss: 'RSS feed', calc: 'Simple calculation tool', hosted: 'Portal hosted by Swiss Nuclear Doctors',
       tab_news: 'Updates', tab_ofsp: 'FOPH directives', tab_congress: 'Congresses',
       o_mn: 'Relevant to nuclear medicine', o_page: 'FOPH radiation protection directives page',
       o_date: 'Date', o_title: 'Directive', o_ver: 'Version', o_sheet: 'Summary', o_see: 'See summary', o_none: '–',
