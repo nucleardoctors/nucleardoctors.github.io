@@ -19,16 +19,14 @@
       empty_init: 'Remplissage initial en cours.', cempty: 'Aucun congrès pour ces filtres.',
       all_spec: 'Tous les domaines', unverified: 'date non confirmée', tbd: 'à annoncer',
       open: 'Ouvrir la source',
-      rate: 'Ma note', unrated: 'non noté', unrate: 'Effacer', team: 'Équipe', novotes: 'aucune note',
+      rate: 'Ma note', unrated: 'non noté', unrate: 'Effacer', team: 'Moyenne', novotes: 'aucune note',
       votes: function (n) { return n + (n > 1 ? ' notes' : ' note'); },
-      n_out: 'Notes et commentaires de l\'équipe : connexion requise.', n_loading: 'Chargement des notes et commentaires…',
-      n_in: 'Notes et commentaires de l\'équipe, compte :', n_denied: 'Ce compte n\'est pas autorisé :',
       n_error: 'Notes et commentaires indisponibles pour le moment.', n_save: 'Note non enregistrée. Réessayer.',
       share: 'Partager', by_mail: 'Email', by_wa: 'WhatsApp', in_portal: 'Fiche dans le portail',
-      comments: 'Commentaires', c_ph: 'Commentaire visible par l\'équipe. Aucune donnée de patient.',
+      comments: 'Commentaires', c_ph: 'Commentaire public. Aucune donnée de patient.',
       c_send: 'Publier', c_del: 'Supprimer', c_fail: 'Commentaire non publié. Réessayer.',
       c_delfail: 'Commentaire non supprimé. Réessayer.', c_sure: 'Confirmer la suppression',
-      n_login: 'Se connecter avec Google', n_logout: 'Se déconnecter', n_popup: 'La connexion Google a échoué.',
+      c_author: 'Votre nom',
       stars: function (n) { return n + (n > 1 ? ' étoiles' : ' étoile') + ' sur 5'; },
       cat: {
         guidelines: 'Guidelines', swiss: 'Réglementation suisse', france: 'Sources françaises', sgnm: 'SGNM',
@@ -54,16 +52,14 @@
       empty_init: 'Initial loading in progress.', cempty: 'No congress matches these filters.',
       all_spec: 'All fields', unverified: 'date not confirmed', tbd: 'TBA',
       open: 'Open source',
-      rate: 'My rating', unrated: 'not rated', unrate: 'Clear', team: 'Team', novotes: 'no ratings',
+      rate: 'My rating', unrated: 'not rated', unrate: 'Clear', team: 'Average', novotes: 'no ratings',
       votes: function (n) { return n + (n === 1 ? ' rating' : ' ratings'); },
-      n_out: 'Team ratings and comments: sign-in required.', n_loading: 'Loading ratings and comments…',
-      n_in: 'Team ratings and comments, account:', n_denied: 'This account is not allowed:',
       n_error: 'Ratings and comments are unavailable right now.', n_save: 'Rating not saved. Try again.',
       share: 'Share', by_mail: 'Email', by_wa: 'WhatsApp', in_portal: 'Entry in the portal',
-      comments: 'Comments', c_ph: 'Comment visible to the team. No patient data.',
+      comments: 'Comments', c_ph: 'Public comment. No patient data.',
       c_send: 'Post', c_del: 'Delete', c_fail: 'Comment not posted. Try again.',
       c_delfail: 'Comment not deleted. Try again.', c_sure: 'Confirm deletion',
-      n_login: 'Sign in with Google', n_logout: 'Sign out', n_popup: 'Google sign-in failed.',
+      c_author: 'Your name',
       stars: function (n) { return n + (n === 1 ? ' star' : ' stars') + ' out of 5'; },
       cat: {
         guidelines: 'Guidelines', swiss: 'Swiss regulation', france: 'French sources', sgnm: 'SGNM',
@@ -116,14 +112,9 @@
     return avg.toLocaleString(lang === 'fr' ? 'fr-CH' : 'en-GB', { maximumFractionDigits: 1 }) + '/5 (' + t('votes')(all.length) + ')';
   }
   function renderNotesBar() {
-    var bar = el('notesBar');
-    bar.hidden = !notes;
-    if (!notes) return;
-    var s = notes.status;
-    bar.innerHTML = '<span>' + esc(t('n_' + s)) + (s === 'in' || s === 'denied' ? ' ' + esc(notes.email) : '') + '</span>' +
-      (s === 'out' ? '<button type="button" data-auth="in">' + esc(t('n_login')) + '</button>' : '') +
-      (s === 'in' || s === 'denied' || s === 'error' ? '<button type="button" data-auth="out">' + esc(t('n_logout')) + '</button>' : '') +
-      '<span class="nerr" role="alert">' + (notesMsg ? esc(t(notesMsg)) : '') + '</span>';
+    var msg = notesMsg || (notes && notes.status === 'error' ? 'n_error' : '');
+    el('notesBar').hidden = !msg;
+    el('notesBar').textContent = msg ? t(msg) : '';
   }
   function showMsg(k) { notesMsg = k; renderNotesBar(); }
   function ratingInner(id) {
@@ -150,7 +141,8 @@
         (c.uid === notes.uid ? ' <button type="button" data-c="del" data-cid="' + esc(c.id) + '">' + esc(t('c_del')) + '</button>' : '') +
         '</div><div class="ctext">' + esc(c.texte) + '</div></div>';
     }).join('') +
-      '<form class="cform"><textarea rows="2" maxlength="2000" aria-label="' + esc(t('c_ph')) + '" placeholder="' + esc(t('c_ph')) + '">' +
+      '<form class="cform"><input type="text" maxlength="80" autocomplete="name" aria-label="' + esc(t('c_author')) + '" placeholder="' + esc(t('c_author')) + '" value="' + esc(localStorage.getItem('vmn_nom') || '') + '">' +
+      '<textarea rows="2" maxlength="2000" aria-label="' + esc(t('c_ph')) + '" placeholder="' + esc(t('c_ph')) + '">' +
       esc(drafts[id] || '') + '</textarea><button type="submit">' + esc(t('c_send')) + '</button>' +
       '<span class="nerr" role="alert"></span></form>';
   }
@@ -347,21 +339,25 @@
   el('newsList').addEventListener('click', function (e) {
     var b = e.target.closest('[data-rate]');
     if (!b) return;
-    var box = b.closest('.rating'), id = box.dataset.id, uid = notes.uid;
-    var next = b.dataset.rate === 'clear' ? null : +b.dataset.rate, prev = voteOf(uid, id);
-    function put(n) {
-      var mine = notes.votes[uid] || (notes.votes[uid] = {});
-      if (n === null) delete mine[id]; else mine[id] = n;
-      document.querySelectorAll('.rating').forEach(function (x) { if (x.dataset.id === id) x.innerHTML = ratingInner(id); });
-    }
-    put(next);
-    box.querySelector('[data-rate="' + (next || 0) + '"]').focus();
+    var box = b.closest('.rating'), id = box.dataset.id;
+    var next = b.dataset.rate === 'clear' ? null : +b.dataset.rate;
     showMsg('');
-    notesApi.save(id, next).catch(function () {
-      if (!notes || notes.uid !== uid) return;
-      if (voteOf(uid, id) === next) put(prev); // sinon une note plus récente a déjà remplacé celle-ci
-      showMsg('n_save');
-    });
+    // La première note crée l'identifiant anonyme de ce navigateur.
+    notesApi.identify().then(function (uid) {
+      notes.uid = uid;
+      var prev = voteOf(uid, id);
+      function put(n) {
+        var mine = notes.votes[uid] || (notes.votes[uid] = {});
+        if (n === null) delete mine[id]; else mine[id] = n;
+        document.querySelectorAll('.rating').forEach(function (x) { if (x.dataset.id === id) x.innerHTML = ratingInner(id); });
+      }
+      put(next);
+      if (box.isConnected) box.querySelector('[data-rate="' + (next || 0) + '"]').focus({ preventScroll: true });
+      return notesApi.save(id, next).catch(function (err) {
+        if (voteOf(uid, id) === next) put(prev); // sinon une note plus récente a déjà remplacé celle-ci
+        throw err;
+      });
+    }).catch(function () { showMsg('n_save'); });
   });
   el('newsList').addEventListener('click', function (e) {
     var b = e.target.closest('[data-c]');
@@ -382,28 +378,23 @@
     }).catch(function () { redrawComments(id, 'c_delfail'); });
   });
   el('newsList').addEventListener('input', function (e) {
+    if (e.target.matches('.cform input')) localStorage.setItem('vmn_nom', e.target.value);
     if (e.target.matches('.cform textarea')) drafts[e.target.closest('.comments').dataset.id] = e.target.value;
   });
   el('newsList').addEventListener('submit', function (e) {
     if (!e.target.matches('.cform')) return;
     e.preventDefault();
     var id = e.target.closest('.comments').dataset.id, text = (drafts[id] || '').trim(), session = notes;
-    if (!text) return;
+    var name = e.target.querySelector('input'), nom = name.value.trim();
+    if (!nom) { name.focus(); return; }
+    if (!text) { e.target.querySelector('textarea').focus(); return; }
     e.target.querySelector('[type=submit]').disabled = true;
-    notesApi.addComment(id, text).then(function (c) {
+    notesApi.addComment(id, nom, text).then(function (c) {
+      session.uid = c.uid;
       session.comments.push(c);
       if ((drafts[id] || '').trim() === text) delete drafts[id];
       redrawComments(id);
     }).catch(function () { redrawComments(id, 'c_fail'); });
-  });
-  el('notesBar').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-auth]');
-    if (!b) return;
-    showMsg('');
-    if (b.dataset.auth === 'out') { notesApi.signOut(); return; }
-    notesApi.signIn().catch(function (err) {
-      if (['auth/popup-closed-by-user', 'auth/cancelled-popup-request'].indexOf(err.code) < 0) showMsg('n_popup');
-    });
   });
   ['q', 'period', 'onlyNew'].forEach(function (id) { el(id).addEventListener('input', renderNews); });
   ['cq', 'cspec', 'cpast'].forEach(function (id) { el(id).addEventListener('input', renderCongress); });
@@ -425,9 +416,7 @@
   import('./notes-config.js').then(function (c) {
     if (!c.default) return;
     return import('./notes.js').then(function (m) {
-      notesApi = m.start(c.default, function (s) {
-        if (s.status === 'out') { drafts = {}; openC = {}; }
-        notes = s; notesMsg = ''; renderNotesBar(); renderNews(); });
+      notesApi = m.start(c.default, function (s) { notes = s; renderNotesBar(); renderNews(); });
     });
   }).catch(function () { notes = { status: 'error', votes: {}, comments: [] }; renderNotesBar(); });
 })();

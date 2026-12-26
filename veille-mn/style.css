@@ -52,11 +52,12 @@ main{max-width:1150px;margin:0 auto;padding:18px 24px}
 .chead{color:var(--muted);font-size:.8rem}.chead strong{color:var(--ink)}.chead button{margin-left:8px;padding:0}
 .ctext{white-space:pre-wrap;overflow-wrap:anywhere}
 .cform{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin-top:6px}
-.cform textarea{flex:1 1 260px;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;resize:vertical}
+.cform input{flex:1 1 100%;max-width:280px}
+.cform textarea{flex:1 1 260px;resize:vertical}
+.cform input,.cform textarea{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px}
 .cform button{border:none;border-radius:6px;background:var(--accent);color:#fff;padding:8px 14px}
-.notesbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-bottom:12px;font-size:.85rem;color:var(--muted)}
+.notesbar{margin-bottom:12px;font-size:.85rem;color:var(--new)}
 .notesbar[hidden]{display:none}
-.notesbar button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 12px;font-size:.85rem;cursor:pointer}
 .nerr{color:var(--new)}
 .empty{color:var(--muted);font-style:italic;padding:24px 0}
 .tablewrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:8px}
