@@ -1,0 +1,781 @@
+{
+ "updated": "2026-12-22",
+ "page": "https://www.bag.admin.ch/fr/radioprotection-directives",
+ "page_snapshot": "2026-09-29",
+ "checked": "2026-12-22",
+ "note": {
+  "fr": "Liste relevée sur la page OFSP (copie du 29.09.2026, seule version accessible depuis le conteneur), complétée par les révisions trouvées ensuite dans les PDF : jeunes V1.1 et travailleuses enceintes V1.2 (04.11.2026), dosimétrie en milieu hospitalier R-06-03 V1 (02.11.2026), surveillance de l'incorporation V1 (19.11.2026), dosimétrie sources non scellées V1.2 (03.12.2026). Versions vides : non indiquées sur la page.",
+  "en": "List taken from the FOPH page (copy of 29.09.2026, the only version reachable from the container), completed with revisions later found in the PDFs: young people V1.1 and pregnant workers V1.2 (04.11.2026), dosimetry in hospitals R-06-03 V1 (02.11.2026), incorporation monitoring V1 (19.11.2026), unsealed-source dosimetry V1.2 (03.12.2026). Empty versions: not stated on the page."
+ },
+ "sections": [
+  {
+   "id": "org",
+   "name": {
+    "fr": "Dispositions générales et organisation des entreprises",
+    "en": "General provisions and company organisation"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Tâches de l'expert",
+      "en": "Tasks of the radiation protection expert"
+     },
+     "version": "V1.1",
+     "date": "2025-12-04",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/YqcCk87JOum7/Directive-Taches-de-lexpert.pdf",
+     "mn": true,
+     "item": "ofsp-expert"
+    },
+    {
+     "title": {
+      "fr": "Directives internes",
+      "en": "Internal company directives"
+     },
+     "version": "V1.1",
+     "date": "2025-11-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/QOx10TALsY03/V1-1_251120_Directive_Directives-internes.pdf",
+     "mn": true,
+     "item": "ofsp-directives-internes"
+    },
+    {
+     "title": {
+      "fr": "Événement radiologique médical 1 (définition et devoirs)",
+      "en": "Medical radiological events 1 (definition and duties)"
+     },
+     "version": "V2",
+     "date": "2025-03-24",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/PnTVF0T2-Hou/wegleitung-strahlenereignisse-definition-pflichten_fr-V2.pdf",
+     "mn": true,
+     "item": "ofsp-evenements-v2"
+    },
+    {
+     "title": {
+      "fr": "Événement radiologique médical 2 (rapport)",
+      "en": "Medical radiological events 2 (report)"
+     },
+     "version": "",
+     "date": "2019-06-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/exwcoRy-fVRs/wegleitung-strahlenereignisse-bericht_fr.pdf",
+     "mn": true
+    }
+   ]
+  },
+  {
+   "id": "prot",
+   "name": {
+    "fr": "Mesures de protection des personnes",
+    "en": "Protection of persons"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Ganglions lymphatiques sentinelles",
+      "en": "Sentinel lymph nodes"
+     },
+     "version": "V1",
+     "date": "2026-09-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/0mTyuHs2cPFS/Wegleitung-Sentinel-Lymphknoten.pdf",
+     "mn": true,
+     "item": "ofsp-sentinelles"
+    },
+    {
+     "title": {
+      "fr": "Protection du personnel des instituts de pathologie et de médecine légale",
+      "en": "Staff protection in pathology and forensic medicine institutes"
+     },
+     "version": "",
+     "date": "2026-05-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/ju0OwkudghJK/Directive-Protection-du-personnel-pathologie-medecine-legale.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "Scintigraphie pulmonaire de ventilation",
+      "en": "Ventilation lung scintigraphy"
+     },
+     "version": "V1.1",
+     "date": "2026-04-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/w9sRWV99k7s4/V1-1_260420_Radioprotection-Directive-Scintigraphie-pulmonaire.pdf",
+     "mn": true,
+     "item": "ofsp-ventilation"
+    },
+    {
+     "title": {
+      "fr": "Protection et dosimétrie des jeunes exposés aux rayonnements ionisants",
+      "en": "Protection and dosimetry of young people exposed to ionising radiation"
+     },
+     "version": "V1.1",
+     "date": "2026-11-04",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/OnbfG9vI11fI/04112026_Directive_Jugendliche_FR.pdf",
+     "mn": true,
+     "item": "ofsp-jeunes-v11"
+    },
+    {
+     "title": {
+      "fr": "Radioprotection dans les écoles",
+      "en": "Radiation protection in schools"
+     },
+     "version": "V1.1",
+     "date": "2025-07-10",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/J4a1PqBzLqNc/V1-1_250710_Directive_Radioprotection-ecoles.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Radiothérapie métabolique",
+      "en": "Radionuclide therapy"
+     },
+     "version": "V2",
+     "date": "2025-06-24",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/vsVYUlb8caju/V2_250624_Strahlenschutz_Wegleitung_Radionuklidtherapie_FR.pdf",
+     "mn": true,
+     "item": "ofsp-rnt-v2"
+    },
+    {
+     "title": {
+      "fr": "Protection des travailleuses enceintes ou qui allaitent (R-05-01)",
+      "en": "Protection of pregnant or breastfeeding workers (R-05-01)"
+     },
+     "version": "V1.2",
+     "date": "2026-11-04",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/Ep0uFbE9BKMa/04112026_Directive_FemmeEnceinte_FR.pdf",
+     "mn": true,
+     "item": "ofsp-enceintes-v12"
+    },
+    {
+     "title": {
+      "fr": "Radioprotection au bloc opératoire",
+      "en": "Radiation protection in the operating theatre"
+     },
+     "version": "",
+     "date": "2024-09-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/YojANyqDI91a/strahlung-im-operativen-bereich.pdf",
+     "mn": false
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "name": {
+    "fr": "Formation et formation continue",
+    "en": "Training and continuing education"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Formation en radioprotection : médecine dentaire",
+      "en": "Radiation protection training: dentistry"
+     },
+     "version": "V3",
+     "date": "2025-10-22",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/zBVYY70GyL5D/V3_Directive-Formation-en-radioprotection-medecine-dentaire.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Formation au bloc opératoire",
+      "en": "Training for the operating theatre"
+     },
+     "version": "V1",
+     "date": "2025-09-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/cBn1dVXIJZrJ/V1_Wegleitung_Ausbildung_OP-Bereich_FR.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Formation en radioprotection : entreprises commerciales",
+      "en": "Radiation protection training: commercial companies"
+     },
+     "version": "",
+     "date": "2023-08-23",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/RqNj-Mu-rPe4/ausbildung-handelsfirmen.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Formation en radioprotection : médecine vétérinaire",
+      "en": "Radiation protection training: veterinary medicine"
+     },
+     "version": "",
+     "date": "2022-06-27",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/cPhogkE6sjX7/ausbildung-veterinaermedizin.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Formation en radioprotection : médecine humaine",
+      "en": "Radiation protection training: human medicine"
+     },
+     "version": "",
+     "date": "2022-06-27",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/7Wsk-bIYfzEm/ausbildung-humanmedizin.pdf",
+     "mn": true
+    }
+   ]
+  },
+  {
+   "id": "nrd",
+   "name": {
+    "fr": "Niveaux de référence diagnostiques (NRD)",
+    "en": "Diagnostic reference levels (DRL)"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "NRD en radiologie interventionnelle",
+      "en": "DRL in interventional radiology"
+     },
+     "version": "V2",
+     "date": "2026-04-16",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/BL1xU9z377tI/NRD%20radiologie%20interventionnelle%20V2%202026-04-16.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-06-07 NRD en mammographie",
+      "en": "R-06-07 DRL in mammography"
+     },
+     "version": "",
+     "date": "2024-07-08",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/po-4cL87FAKu/2024-07-08-r-06-07-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "NRD (médecine nucléaire)",
+      "en": "DRL (nuclear medicine)"
+     },
+     "version": "",
+     "date": "2023-02-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/vbgI4F9d1cK5/drw-nuk.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "NRD pour CBCT tête cou",
+      "en": "DRL for head and neck CBCT"
+     },
+     "version": "",
+     "date": "2020-02-12",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/Xn9cmCCDwZnb/drw-cbct-kopf-hals.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-06-04 NRD en radiologie par projection",
+      "en": "R-06-04 DRL in projection radiography"
+     },
+     "version": "",
+     "date": "2018-06-15",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/tj-95RQtjKAR/R-06-04_Niveaux%20de%20reference%20diagnostiques%20en%20radiologie%20par%20projection.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-06-06 NRD en tomodensitométrie",
+      "en": "R-06-06 DRL in computed tomography"
+     },
+     "version": "",
+     "date": "2018-06-15",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/o9TMt9dOFYDC/R-06-06df.pdf",
+     "mn": true
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "name": {
+    "fr": "Dosimétrie et techniques de mesure",
+    "en": "Dosimetry and measurement"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Surveillance de l'incorporation",
+      "en": "Incorporation monitoring"
+     },
+     "version": "V1",
+     "date": "2026-11-19",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/eeyOoSyWKbpx/Directive_Surveillance_incorporation_19112026_FR.pdf",
+     "mn": true,
+     "item": "ofsp-incorporation-2026"
+    },
+    {
+     "title": {
+      "fr": "Estimation de la dose pour les produits radiopharmaceutiques et les substances radioactives",
+      "en": "Dose estimation for radiopharmaceuticals and radioactive substances"
+     },
+     "version": "V1.1",
+     "date": "2026-06-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/mh4CUC0SYXJ7/Directive-Estimation-de-la-dose-pour-radiopharmaceutiques.pdf",
+     "mn": true,
+     "item": "ofsp-dose-rph"
+    },
+    {
+     "title": {
+      "fr": "Dosimétrie des extrémités",
+      "en": "Extremity dosimetry"
+     },
+     "version": "V1.1",
+     "date": "2026-05-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/X8JJPJFXAtYU/Directive-Dosimetrie-des-extremites.pdf",
+     "mn": true,
+     "item": "ofsp-extremites"
+    },
+    {
+     "title": {
+      "fr": "Dosimétrie sources non scellées",
+      "en": "Dosimetry for unsealed sources"
+     },
+     "version": "V1.2",
+     "date": "2026-12-03",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/QlyGxaBesf8X/Directive-Dosimetrie-sources-non-scell%C3%A9es.pdf",
+     "mn": true,
+     "item": "ofsp-dosimetrie-ns-v12"
+    },
+    {
+     "title": {
+      "fr": "Affichage PDS",
+      "en": "DAP display"
+     },
+     "version": "",
+     "date": "2020-02-12",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/HlPMuRy29NDN/anzeige-dfp.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-06-03 Dosimétrie en milieu hospitalier",
+      "en": "R-06-03 Dosimetry in hospitals"
+     },
+     "version": "V1",
+     "date": "2026-11-02",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/UVgbh5y9rga1/Dosim%C3%A9trie%20en%20milieu%20hospitalier_21102026.pdf",
+     "mn": true,
+     "item": "ofsp-dosimetrie-hopital-2026"
+    },
+    {
+     "title": {
+      "fr": "R-10-01 Contrôle de l'indicateur du produit dose-surface",
+      "en": "R-10-01 Check of the dose-area product indicator"
+     },
+     "version": "",
+     "date": "2004-08-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/LH9TRqzEG2NR/2004-08-01-r-10-01-fr.pdf",
+     "mn": false
+    }
+   ]
+  },
+  {
+   "id": "qa",
+   "name": {
+    "fr": "Contrôle technique de la qualité",
+    "en": "Technical quality control"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "AQ pour caméras en médecine nucléaire",
+      "en": "QA of cameras in nuclear medicine"
+     },
+     "version": "V2.1",
+     "date": "2025-11-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/qSS0wazGSuEI/Directive-AQ-cameras-en-medecine-nucleaire.pdf",
+     "mn": true,
+     "item": "ofsp-qa-cameras"
+    },
+    {
+     "title": {
+      "fr": "R-08-02 Contrôle de qualité des installations de mammographie",
+      "en": "R-08-02 QC of mammography systems"
+     },
+     "version": "",
+     "date": "2025-07-30",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/5VtJawYhvWC-/R-08-02_Contr%C3%B4le%20de%20qualit%C3%A9%20des%20installations%20de%20mammographie.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Écrans de diagnostic : exigences et AQ",
+      "en": "Diagnostic monitors: requirements and QA"
+     },
+     "version": "",
+     "date": "2025-03-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/99q86rF0Jjan/Strahlenschutz_Wegleitung_med-Befundmonitore_FR_20.3.25.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "Contrôles de qualité CBCT",
+      "en": "CBCT quality control"
+     },
+     "version": "",
+     "date": "2024-12-12",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/i-awcJ5LEzdq/wegleitung-qs-cbct.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-08-05 Contrôle de la qualité des installations de radiographie dentaire",
+      "en": "R-08-05 QC of dental radiography systems"
+     },
+     "version": "",
+     "date": "2023-08-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/RbSDvmoiSkqX/2023-08-01-r-08-05-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-08-06 Contrôle de la qualité des systèmes de radiographie et radioscopie",
+      "en": "R-08-06 QC of radiography and fluoroscopy systems"
+     },
+     "version": "",
+     "date": "2022-01-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/1fe8QggjqFNG/2022-01-20-r-08-06-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-08-08 Contrôle de la qualité des tomodensitomètres (CT)",
+      "en": "R-08-08 QC of CT scanners"
+     },
+     "version": "",
+     "date": "2021-12-21",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/bbKebSjzyXWO/2021-12-21-r-08-08-fr.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "R-08-12 Contrôle de la qualité des TVN tête et cou",
+      "en": "R-08-12 QC of head and neck CBCT systems"
+     },
+     "version": "",
+     "date": "2021-12-21",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/Pw8-T8Mp6nbR/2021-12-21-r-08-12-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "L-09-01 Assurance qualité des activimètres",
+      "en": "L-09-01 Quality assurance of activimeters"
+     },
+     "version": "",
+     "date": "2018-01-03",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/eoJbh0zBH9xu/l-09-01-fr.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "R-08-09 Contrôle de la qualité des installations radiologiques à usage thérapeutique",
+      "en": "R-08-09 QC of therapeutic radiological systems"
+     },
+     "version": "",
+     "date": "2018-01-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/xZTnSkaa0MMu/2018-01-01-r-08-09-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-08-11 Contrôle de stabilité HDR-Afterloading",
+      "en": "R-08-11 Stability check of HDR afterloaders"
+     },
+     "version": "",
+     "date": "2018-01-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/EMxP6ce3E5P8/2018-01-01-r-08-11-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-08-13 AQ pour le développement des films",
+      "en": "R-08-13 QA for film processing"
+     },
+     "version": "",
+     "date": "2018-01-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/9a1yNP4AMQHS/2018-01-01-r-08-13-fr.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Guide pour les emballages de substances radioactives",
+      "en": "Guide for packaging radioactive substances"
+     },
+     "version": "",
+     "date": "2015-08-10",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/RB19oWQysxoH/verpackungsleitfaden.pdf",
+     "mn": true
+    }
+   ]
+  },
+  {
+   "id": "fab",
+   "name": {
+    "fr": "Exigences pour fabricants, fournisseurs et entreprises d'installation",
+    "en": "Requirements for manufacturers, suppliers and installers"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Autorisation de type pour les sources",
+      "en": "Type approval for sources"
+     },
+     "version": "",
+     "date": "2025-11-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/GwIwfRppHKue/Directive-Autorisation-de-type-sources.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Autorisation de type rayons X",
+      "en": "Type approval for X-ray devices"
+     },
+     "version": "V1",
+     "date": "2020-11-04",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/goCrBUIb064y/V1_Strahlenschutz_Wegleitung_Typenbewilligung_FR.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "L-08-04 Mesures d'AQ sur les appareils d'examen et activimètres en médecine nucléaire",
+      "en": "L-08-04 QA on examination devices and activimeters in nuclear medicine"
+     },
+     "version": "",
+     "date": "2018-09-13",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/f24hxf0ZD3bh/l-08-04-fr.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "R-04-01 Remplacement des installations radiologiques",
+      "en": "R-04-01 Replacement of radiological installations"
+     },
+     "version": "",
+     "date": "2018-01-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/3D8YqnghLSJT/R-04-01_Mesures%20relatives%20au%20remplacement%20des%20installations%20radiologiques%20ou%20de%20parties%20de%20celles-ci.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "R-06-01 Exigences pour entreprises qui installent et contrôlent des systèmes radiologiques",
+      "en": "R-06-01 Requirements for companies installing and testing radiological systems"
+     },
+     "version": "",
+     "date": "2018-01-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/N0u96GOb7Do9/2018-01-01-r-06-01-fr.pdf",
+     "mn": false
+    }
+   ]
+  },
+  {
+   "id": "constr",
+   "name": {
+    "fr": "Exigences relatives à la construction",
+    "en": "Construction requirements"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Mesures de radioprotection TEP",
+      "en": "Radiation protection measures for PET"
+     },
+     "version": "V1.1",
+     "date": "2026-05-15",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/mhYFkcR2wDuu/Directive-Mesures-de-radioprotection-TEP.pdf",
+     "mn": true,
+     "item": "ofsp-tep-construction"
+    },
+    {
+     "title": {
+      "fr": "Valeurs directrices pour les débits de dose ambiante",
+      "en": "Guidance values for ambient dose rates"
+     },
+     "version": "V1.2",
+     "date": "2025-11-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/b2cgHrtP5Kog/Directive_Valeurs-directrices-debits-de-dose-ambiante.pdf",
+     "mn": true,
+     "item": "ofsp-ddd"
+    },
+    {
+     "title": {
+      "fr": "Accessibilité et signalisation des secteurs contrôlés",
+      "en": "Access and signage of controlled areas"
+     },
+     "version": "V1.1",
+     "date": "2025-07-04",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/d8hVjQH6tPvw/V1-1_Directive_Accessibilite-signalisation-secteurs-controles.pdf",
+     "mn": true,
+     "item": "ofsp-acces-signalisation"
+    },
+    {
+     "title": {
+      "fr": "Signalisation des locaux",
+      "en": "Room signage"
+     },
+     "version": "",
+     "date": "2024-09-12",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/OTbAE51X2XOq/kennzeichnung.pdf",
+     "mn": true
+    },
+    {
+     "title": {
+      "fr": "Containers mobiles temporaires",
+      "en": "Temporary mobile containers"
+     },
+     "version": "",
+     "date": "2024-09-12",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/-hIn3d6XHuMo/mobile-ct-installationen.pdf",
+     "mn": false
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": {
+    "fr": "Techniques de travail",
+    "en": "Working techniques"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Préparation de produits radiopharmaceutiques",
+      "en": "Preparation of radiopharmaceuticals"
+     },
+     "version": "V1.1",
+     "date": "2026-05-01",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/s0i6tvz9H8He/Directive-Preparation-de-produits-radiopharmaceutiques.pdf",
+     "mn": true,
+     "item": "ofsp-prep-rph"
+    },
+    {
+     "title": {
+      "fr": "Produits de contraste avec uranium naturel (U-nat)",
+      "en": "Contrast staining with natural uranium (U-nat)"
+     },
+     "version": "",
+     "date": "2026-03-06",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/njmbSgBLNL2e/Wegleitung-Kontrastierung-mit-U-nat.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Contrôle de l'étanchéité",
+      "en": "Leak testing"
+     },
+     "version": "",
+     "date": "2020-02-11",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/g-l3uxWrcYSk/dichtheitspruefung.pdf",
+     "mn": true
+    }
+   ]
+  },
+  {
+   "id": "musee",
+   "name": {
+    "fr": "Matières radioactives dans les musées et collections",
+    "en": "Radioactive materials in museums and collections"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Matériel historique de l'armée",
+      "en": "Historical army equipment"
+     },
+     "version": "",
+     "date": "2025-08-05",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/oapVR3UwCcI0/Directive-Mat%C3%A9riel-historique-de-larmee.pdf",
+     "mn": false
+    }
+   ]
+  },
+  {
+   "id": "dechets",
+   "name": {
+    "fr": "Déchets radioactifs, déchets NORM et héritages radiologiques",
+    "en": "Radioactive waste, NORM waste and radiological legacies"
+   },
+   "docs": [
+    {
+     "title": {
+      "fr": "Matières radioactives dans les biens-fonds",
+      "en": "Radioactive materials in real estate"
+     },
+     "version": "",
+     "date": "2026-04-30",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/6ZZz7zvZPN25/Wegleitung-Radioaktive_Materialien-in-Liegenschaften.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Élimination Xofigo",
+      "en": "Xofigo disposal"
+     },
+     "version": "V1.1",
+     "date": "2025-11-20",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/CweqQqYnaKYN/Directive-Elimination-Xofigo.pdf",
+     "mn": true,
+     "item": "ofsp-xofigo"
+    },
+    {
+     "title": {
+      "fr": "Travaux sur d'anciennes décharges",
+      "en": "Work on old landfills"
+     },
+     "version": "",
+     "date": "2025-07-10",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/eKIIwf3D5x60/250710_Strahlenschutz_Wegleitung_Arbeit_in_Deponien_FR.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Élimination des déchets radioactifs dans les entreprises",
+      "en": "Disposal of radioactive waste in companies"
+     },
+     "version": "V1.1",
+     "date": "2025-07-03",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/TNkDoTdU73Jr/250703_V1-1_Radioprotection_Directive_Traitement-dechets-radioactifs.pdf",
+     "mn": true,
+     "item": "ofsp-dechets"
+    },
+    {
+     "title": {
+      "fr": "Valorisation ou incinération des déchets radioactifs (art. 115-116 ORaP)",
+      "en": "Recycling or incineration of radioactive waste (Art. 115-116 RPO)"
+     },
+     "version": "",
+     "date": "2025-02-17",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/iBIRgoPpWoBH/artikel-115-116.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Élimination des déchets NORM (art. 169 ORaP)",
+      "en": "Disposal of NORM waste (Art. 169 RPO)"
+     },
+     "version": "",
+     "date": "2024-06-27",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/KrPA4Uul4kyN/artikel-169.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Mise en décharge de déchets radioactifs (art. 114 ORaP)",
+      "en": "Landfilling of radioactive waste (Art. 114 RPO)"
+     },
+     "version": "",
+     "date": "2024-05-30",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/dnJYy0IuzvvF/artikel-114.pdf",
+     "mn": false
+    },
+    {
+     "title": {
+      "fr": "Contrôle des déchets et des matériaux de recyclage",
+      "en": "Control of waste and recycling materials"
+     },
+     "version": "",
+     "date": "2021-01-11",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/Dn8HZsFpw13R/artikel-104.pdf",
+     "mn": false
+    }
+   ]
+  }
+ ]
+}
