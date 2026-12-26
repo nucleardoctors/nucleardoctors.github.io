@@ -31,6 +31,16 @@ main{max-width:1150px;margin:0 auto;padding:18px 24px}
 .card p{margin:0 0 8px;font-size:.92rem}
 .action{background:var(--act);border-left:4px solid var(--accent);padding:8px 12px;border-radius:4px;font-size:.9rem}
 .action strong{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:var(--accent);margin-bottom:2px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;margin-top:10px;font-size:.82rem;color:var(--muted)}
+.rating button{background:none;border:none;cursor:pointer;font:inherit;color:inherit}
+.rating .rlabel{margin-right:6px}
+.rating .star,.rating .zero{min-width:32px;height:32px;padding:0;line-height:1}
+.rating .star{font-size:1.4rem;color:#b9c2cd}
+.rating .star.on{color:#d68910}
+.rating .star:hover,.rating .zero:hover{color:var(--accent)}
+.rating .zero.on{color:var(--ink);font-weight:700;text-decoration:underline}
+.rating .rval{margin:0 8px 0 6px}
+.rating .unrate{padding:6px 0;text-decoration:underline}
 .empty{color:var(--muted);font-style:italic;padding:24px 0}
 .tablewrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:8px}
 .ctable{width:100%;border-collapse:collapse;font-size:.88rem}

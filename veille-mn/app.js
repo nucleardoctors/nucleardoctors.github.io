@@ -16,6 +16,8 @@
       empty_init: 'Remplissage initial en cours.', cempty: 'Aucun congrès pour ces filtres.',
       all_spec: 'Tous les domaines', unverified: 'date non confirmée', tbd: 'à annoncer',
       open: 'Ouvrir la source',
+      rate: 'Ma note', unrated: 'non noté', unrate: 'Effacer',
+      stars: function (n) { return n + (n > 1 ? ' étoiles' : ' étoile') + ' sur 5'; },
       cat: {
         guidelines: 'Guidelines', swiss: 'Réglementation suisse', sgnm: 'SGNM',
         theranostics: 'Théranostique', neuro: 'Neurologie', cardio: 'Cardiologie',
@@ -37,6 +39,8 @@
       empty_init: 'Initial loading in progress.', cempty: 'No congress matches these filters.',
       all_spec: 'All fields', unverified: 'date not confirmed', tbd: 'TBA',
       open: 'Open source',
+      rate: 'My rating', unrated: 'not rated', unrate: 'Clear',
+      stars: function (n) { return n + (n === 1 ? ' star' : ' stars') + ' out of 5'; },
       cat: {
         guidelines: 'Guidelines', swiss: 'Swiss regulation', sgnm: 'SGNM',
         theranostics: 'Theranostics', neuro: 'Neurology', cardio: 'Cardiology',
@@ -72,6 +76,35 @@
     return dt.toLocaleDateString(lang === 'fr' ? 'fr-CH' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   }
   function el(id) { return document.getElementById(id); }
+
+  // Notes personnelles (0 à 5), propres à ce navigateur. Fiche absente = non notée, distinct de 0.
+  var ratings = loadRatings();
+  function loadRatings() {
+    try {
+      var r = JSON.parse(localStorage.getItem('vmn_ratings'));
+      return r && typeof r === 'object' && !Array.isArray(r) ? r : {};
+    } catch (e) { return {}; }
+  }
+  function ratingOf(id) {
+    var n = Object.prototype.hasOwnProperty.call(ratings, id) ? ratings[id] : null;
+    return Number.isInteger(n) && n >= 0 && n <= 5 ? n : null;
+  }
+  function setRating(id, n) {
+    var next = loadRatings(); // relu pour ne pas écraser les notes d'un autre onglet
+    if (n === null) delete next[id]; else next[id] = n;
+    try { localStorage.setItem('vmn_ratings', JSON.stringify(next)); } catch (e) { return; }
+    ratings = next;
+  }
+  function ratingInner(id) {
+    var cur = ratingOf(id), h = '<span class="rlabel">' + esc(t('rate')) + '</span>';
+    for (var n = 0; n <= 5; n++) {
+      h += '<button type="button" class="' + (n ? 'star' : 'zero') + ((n ? cur >= n : cur === 0) ? ' on' : '') +
+        '" data-rate="' + n + '" aria-pressed="' + (cur === n) + '" aria-label="' + esc(t('stars')(n)) +
+        '" title="' + esc(t('stars')(n)) + '">' + (n ? '★' : '0') + '</button>';
+    }
+    return h + '<span class="rval">' + (cur === null ? esc(t('unrated')) : cur + '/5') + '</span>' +
+      (cur === null ? '' : '<button type="button" class="unrate" data-rate="clear">' + esc(t('unrate')) + '</button>');
+  }
 
   function applyLang() {
     document.documentElement.lang = lang;
@@ -127,6 +160,7 @@
         '<h3><a href="' + esc(i.url) + '" target="_blank" rel="noopener">' + esc(L(i.title)) + '</a></h3>' +
         '<p>' + esc(L(i.summary)) + '</p>' +
         (L(i.action) ? '<div class="action"><strong>' + esc(t('action')) + '</strong>' + esc(L(i.action)) + '</div>' : '') +
+        '<div class="rating" role="group" aria-label="' + esc(t('rate')) + '" data-id="' + esc(i.id) + '">' + ratingInner(i.id) + '</div>' +
       '</article>';
     }).join('');
   }
@@ -200,6 +234,14 @@
     if (!c) return;
     state.cat = c.dataset.cat;
     renderCats(); renderNews();
+  });
+  el('newsList').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-rate]');
+    if (!b) return;
+    var box = b.closest('.rating'), v = b.dataset.rate;
+    setRating(box.dataset.id, v === 'clear' ? null : +v);
+    box.innerHTML = ratingInner(box.dataset.id);
+    box.querySelector('[data-rate="' + (v === 'clear' ? 0 : v) + '"]').focus();
   });
   ['q', 'period', 'onlyNew'].forEach(function (id) { el(id).addEventListener('input', renderNews); });
   ['cq', 'cspec', 'cpast'].forEach(function (id) { el(id).addEventListener('input', renderCongress); });

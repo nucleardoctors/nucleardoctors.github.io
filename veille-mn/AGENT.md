@@ -32,4 +32,5 @@ Ce fichier décrit ce que la tâche programmée fait à chaque passage. Il est l
 
 - Ne rien extrapoler. Si un point n'est pas dans le document, ne pas l'écrire.
 - Dates de congrès : uniquement depuis le site officiel pour `verified:true`.
+- Ne jamais modifier l'`id` d'une fiche publiée : les notes en étoiles des lecteurs (`localStorage`, clé `vmn_ratings`) y sont rattachées.
 - Pas de doublon : vérifier `seen.json` et les `doi`/`url` existants.
