@@ -5,7 +5,8 @@ Usage : python3 veille-mn/build_feed.py
 
 La date d'une entrée est celle de son arrivée dans le flux, pas celle du document
 ni le champ `added` : Slack ignore toute entrée plus ancienne que la dernière lue,
-et une fiche peut être fusionnée sur main bien après son `added`.
+et une fiche peut être fusionnée sur main bien après son `added`. Chaque date est unique :
+selon son support, l'app RSS de Slack refuse un flux valide qui contient des dates en double.
 Ces dates sont conservées dans data/feed-dates.json, une clé par `id` + `added`.
 Changer le `added` d'une fiche (nouvelle version du document) la republie donc ;
 modifier son texte sans toucher à `added` la corrige sans la republier.
@@ -54,19 +55,17 @@ def guid(item):
 
 
 def update_dates(items, path):
-    """Attribue une date de parution aux fiches encore absentes du flux."""
-    if path.exists():
-        dates = json.loads(path.read_text(encoding='utf-8'))
-        now = datetime.now(timezone.utc).replace(microsecond=0)
-        if dates:
-            # Toujours postérieur à la dernière entrée publiée, sinon Slack l'ignore.
-            now = max(now, max(map(datetime.fromisoformat, dates.values())) + timedelta(seconds=1))
-        new = {guid(i): now.isoformat() for i in items if guid(i) not in dates}
-    else:
-        # Première génération : les fiches existantes gardent leur date d'ajout.
-        dates, new = {}, {guid(i): i['added'] for i in items}
+    """Attribue une date de parution, unique, aux fiches encore absentes du flux."""
+    dates = json.loads(path.read_text(encoding='utf-8'))
+    new = [guid(i) for i in items if guid(i) not in dates]
     if new:
-        dates.update(new)
+        # Une seconde d'écart entre les entrées, la première fiche du fichier étant la plus récente,
+        # et toutes postérieures à la dernière entrée publiée.
+        now = datetime.now(timezone.utc).replace(microsecond=0)
+        last = max(map(datetime.fromisoformat, dates.values()))
+        newest = max(now, last + timedelta(seconds=len(new)))
+        for n, key in enumerate(new):
+            dates[key] = (newest - timedelta(seconds=n)).isoformat()
         path.write_text(json.dumps(dates, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return dates, len(new)
 
@@ -84,7 +83,7 @@ def entry(item, date, lang):
    <title>{text(item['title'][lang])}</title>
    <link>{text(link)}</link>
    <guid isPermaLink="false">{text(guid(item))}</guid>
-   <pubDate>{format_datetime(date)}</pubDate>
+   <pubDate>{format_datetime(date, usegmt=True)}</pubDate>
    <description>{escape(''.join(html))}</description>
   </item>"""
 
@@ -93,7 +92,7 @@ def build(entries, lang):
     c = FEEDS[lang]
     body = '\n'.join(entry(item, date, lang) for date, item in entries)
     # Date de la dernière entrée, et non l'heure du passage : sans nouveauté, le fichier ne change pas.
-    built = format_datetime(entries[0][0])
+    built = format_datetime(entries[0][0], usegmt=True)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
  <channel>
@@ -112,7 +111,7 @@ def build(entries, lang):
 def main():
     items = json.loads((ROOT / 'data/items.json').read_text(encoding='utf-8'))['items']
     dates, new = update_dates(items, ROOT / 'data/feed-dates.json')
-    entries = [(datetime.fromisoformat(dates[guid(i)]), i) for i in items]
+    entries = [(datetime.fromisoformat(dates[guid(i)]).astimezone(timezone.utc), i) for i in items]
     entries.sort(key=lambda e: e[0], reverse=True)
     for lang, c in FEEDS.items():
         (ROOT / c['file']).write_text(build(entries[:MAX_ENTRIES], lang), encoding='utf-8')
