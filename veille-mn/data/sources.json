@@ -146,6 +146,118 @@
    "verified": true
   },
   {
+   "id": "asnr-rex",
+   "name": "ASNR (ex-ASN/IRSN) – Retour d'expérience médecine nucléaire",
+   "category": "france",
+   "url": "https://reglementation-controle.asnr.fr/espace-professionnels/retour-d-experience/fiches-retour-d-experience-medecine-nucleaire",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnr-guides",
+   "name": "ASNR – Guides",
+   "category": "france",
+   "url": "https://reglementation-controle.asnr.fr/reglementation/guides-de-l-asnr",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnr-consult",
+   "name": "ASNR – Révision de la décision effluents et déchets 2008-DC-0095",
+   "category": "france",
+   "url": "https://reglementation-controle.asnr.fr/reglementation/consultations-du-public/document-d-orientation-et-de-justification-relatif-a-la-revision-de-la-decision-2008-dc-0095",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnr-mn",
+   "name": "ASNR (ex-IRSN) – Radioprotection des patients en médecine nucléaire",
+   "category": "france",
+   "url": "https://recherche-expertise.asnr.fr/professionnels-sante/radioprotection-patients/medecine-nucleaire?Cible=ProfessionnelDeSante",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnr-nrd",
+   "name": "ASNR (ex-IRSN) – Niveaux de référence diagnostiques",
+   "category": "france",
+   "url": "https://nrd.asnr.fr/contexte-reglementaire",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sfmn",
+   "name": "SFMN / CNP de médecine nucléaire – Accueil et actualités",
+   "category": "france",
+   "url": "https://cnp-mn.fr/sfmn-accueil/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sfmn-riv",
+   "name": "SFMN – Groupe Oncologie RIV",
+   "category": "france",
+   "url": "https://www.cnp-mn.fr/oncologie-riv/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sfmn-ther",
+   "name": "SFMN – Procédures thérapeutiques",
+   "category": "france",
+   "url": "https://www.cnp-mn.fr/procedures-therapeutiques/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sfmn-scinti",
+   "name": "SFMN – Procédures scintigraphies",
+   "category": "france",
+   "url": "https://www.cnp-mn.fr/procedures-scintigraphie/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sfmn-tep",
+   "name": "SFMN – Recommandations TEP",
+   "category": "france",
+   "url": "https://www.cnp-mn.fr/recommandations-tep/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "sfmn-rp",
+   "name": "SFMN – Groupe Radioprotection",
+   "category": "france",
+   "url": "https://www.cnp-mn.fr/radioprotection/",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "mednuc",
+   "name": "Revue Médecine Nucléaire (SFMN) – dernier numéro",
+   "category": "france",
+   "url": "https://www.em-consulte.com/revue/mednuc/derniernumero",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "has-ansm",
+   "name": "HAS / ANSM / INCa – radiopharmaceutiques et RIV",
+   "category": "france",
+   "url": "https://www.has-sante.fr",
+   "method": "query",
+   "verified": true
+  },
+  {
+   "id": "ifsn",
+   "name": "IFSN / ENSI – Radioprotection (installations nucléaires suisses)",
+   "category": "swiss",
+   "url": "https://ensi.admin.ch/en/menu-category/radiation-protection/",
+   "method": "diff",
+   "verified": true
+  },
+  {
    "id": "pubmed",
    "name": "PubMed – guidelines / consensus en médecine nucléaire",
    "category": "guidelines",

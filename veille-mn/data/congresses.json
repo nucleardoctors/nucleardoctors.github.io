@@ -90,6 +90,26 @@
    "verified": true
   },
   {
+   "name": "Hivernales 2027 (SFMN)",
+   "specialty": "general",
+   "start": "2027-01-24",
+   "end": "2027-01-27",
+   "city": "Serre-Chevalier (Chantemerle)",
+   "country": "France",
+   "url": "https://www.cnp-mn.fr/sfmn-accueil/hivernales-2027/",
+   "verified": true
+  },
+  {
+   "name": "Journées d'étude de la SMNO 2027",
+   "specialty": "general",
+   "start": "2027-06-17",
+   "end": "2027-06-19",
+   "city": "Sauzon (Belle-Île)",
+   "country": "France",
+   "url": "https://www.cnp-mn.fr/evenement/journees-detude-de-la-smno-2027/",
+   "verified": true
+  },
+  {
    "name": "JFMN 2027 (SFMN)",
    "specialty": "general",
    "start": "2027-03-17",

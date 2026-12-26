@@ -28,6 +28,17 @@ Ce fichier décrit ce que la tâche programmée fait à chaque passage. Il est l
 7. Valider le JSON, commit (`veille-mn: mise à jour du AAAA-MM-JJ`) et push sur `main` uniquement si quelque chose a changé.
 8. Ne jamais modifier de fichier hors du dossier `veille-mn/`.
 
+## Sources françaises
+
+Appliquer à chaque passage, avec l'étape 3. Fiches et sources en `category: "france"`.
+
+- L'ASN et l'IRSN ont fusionné en ASNR le 1er janvier 2025. Relever les pages `asnr-*` de `data/sources.json` : avis, décisions, guides, consultations, fiches de retour d'expérience, incidents en médecine nucléaire. Compléter par une recherche web « ASNR médecine nucléaire » et « ASNR radiothérapie interne vectorisée ».
+- SFMN : relever les pages `sfmn*` et `mednuc`. Le mois dans l'URL d'un PDF est sa date de mise en ligne, pas celle du document : lire la date dans le PDF (exemple : NorChol V2.0, mis en ligne en 06/2026, date de 2004).
+- HAS, ANSM, INCa : recherche web limitée à leurs domaines (radiopharmaceutiques, TEP, RIV). Les pages `jcms` de la HAS et une partie de Légifrance ne se laissent pas lire ; les PDF de la HAS et de l'ANSM, oui.
+- Attendus en 2027 : consultation puis adoption de la révision de la décision 2008-DC-0095 (effluents et déchets), avis ASNR sur les consignes aux patients après RIV. Une révision des NRD était annoncée pour 2026.
+- `action` : préciser que le texte français n'est pas contraignant en Suisse. Ne pas reprendre les lettres de suite d'inspection (INSNP-…) ni les textes sur les installations nucléaires.
+- IFSN/ENSI : ne surveille que les installations nucléaires suisses. Créer une fiche seulement si un document concerne aussi la médecine nucléaire.
+
 ## Règles
 
 - Ne rien extrapoler. Si un point n'est pas dans le document, ne pas l'écrire.
