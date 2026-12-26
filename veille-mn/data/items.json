@@ -222,6 +222,385 @@
    "added": "2026-12-11T15:00:00+01:00"
   },
   {
+   "id": "fr-sfmn-riv-2026",
+   "date": "2026-04",
+   "category": "france",
+   "source": "SFMN – Médecine Nucléaire",
+   "url": "https://www.cnp-mn.fr/wp-content/uploads/2026/04/Recos-RIV-Med-nuc-2026.pdf",
+   "doi": "10.1016/j.mednuc.2026.02.001",
+   "title": {
+    "fr": "Radiothérapie interne vectorisée et théranostique en France : recommandations de bonnes pratiques de la SFMN",
+    "en": "Radionuclide therapy and theranostics in France: SFMN good practice recommendations"
+   },
+   "summary": {
+    "fr": "Recommandations du groupe de travail RIV et théranostique de la SFMN (article accepté le 13 février 2026). L'indication doit être systématiquement validée en RCP, après consultation spécialisée et imagerie moléculaire adaptée à l'agent. L'hôpital de jour est à privilégier pour les produits au Lu-177 ; l'hospitalisation en chambre radioprotégée est recommandée pour l'I-131 au-delà de 740 MBq ou dans certaines situations particulières. Dosimétrie type : SPECT/CT quantitative à 4 h, 24 h et 96–120 h, mais la dosimétrie individualisée n'est pas jugée validée en routine. Le document ne donne ni seuil de débit de dose à la sortie ni durée d'éviction et renvoie au calculateur de la SFMN.",
+    "en": "Recommendations of the SFMN radionuclide therapy and theranostics working group (accepted 13 February 2026). The indication must always be validated by a multidisciplinary tumour board, after a specialist consultation and agent-specific molecular imaging. Day hospital is preferred for Lu-177 agents; admission to a shielded room is recommended for I-131 above 740 MBq or in certain specific situations. Typical dosimetry: quantitative SPECT/CT at 4 h, 24 h and 96–120 h, although individualised dosimetry is not considered validated for routine use. No discharge dose-rate threshold or contact-restriction time is given; the document refers to the SFMN calculator."
+   },
+   "action": {
+    "fr": "Comparer l'organisation du service à ces recommandations : validation en RCP, check-list d'administration, recherche d'une extravasation, imagerie post-thérapeutique lorsqu'elle est possible, consignes écrites adaptées au débit de dose à la sortie, plan de soins remis au patient. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Compare local organisation with these recommendations: tumour board validation, administration checklist, check for extravasation, post-therapy imaging where possible, written instructions adapted to the discharge dose rate, care plan given to the patient. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-sfmn-eviction-riv",
+   "date": "2024-03",
+   "category": "france",
+   "source": "SFMN / SFPM",
+   "url": "https://www.cnp-mn.fr/reco_riv/",
+   "title": {
+    "fr": "Durées d'éviction de l'entourage d'un patient traité par RIV : calculateur SFMN/SFPM",
+    "en": "Contact-restriction times for relatives of patients treated with radionuclide therapy: SFMN/SFPM calculator"
+   },
+   "summary": {
+    "fr": "La SFMN et la SFPM mettent à disposition un formulaire en ligne et un tableur (v1.4.7, fichier de mars 2024) qui calculent les durées d'éviction de l'entourage après RIV, avec une notice. Les durées sont présentées comme des recommandations adaptables localement. La page et la notice ont été lues ; le calculateur n'a pas pu être exécuté, donc aucune durée n'est reprise ici. L'article 2026 sur l'harmonisation française des contraintes de dose de l'entourage (ScienceDirect, S0928125826002202) n'a pas pu être ouvert.",
+    "en": "SFMN and SFPM provide an online form and a spreadsheet (v1.4.7, March 2024 file) that calculate contact-restriction times for relatives after radionuclide therapy, with a user manual. The times are presented as recommendations that can be adapted locally. The page and manual were read; the calculator could not be run, so no duration is reproduced here. The 2026 article on French harmonisation of dose constraints for relatives (ScienceDirect, S0928125826002202) could not be opened."
+   },
+   "action": {
+    "fr": "Outil de comparaison possible pour les consignes de sortie. En Suisse, les consignes remises au patient restent celles de l'OFSP et de la SGNM (fiches patients 2026).",
+    "en": "Possible comparison tool for discharge instructions. In Switzerland, the instructions given to patients remain those of the FOPH and SGNM (2026 patient leaflets)."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-2026-av-028",
+   "date": "2026-06-02",
+   "category": "france",
+   "source": "ASNR",
+   "url": "https://www.asnr.fr/sites/asnr/files/2026-06/ASNR_2026-AV-028.pdf",
+   "title": {
+    "fr": "Avis ASNR n° 2026-AV-028 : radionucléides dans la recherche clinique en médecine nucléaire",
+    "en": "ASNR opinion no. 2026-AV-028: radionuclides in nuclear medicine clinical research"
+   },
+   "summary": {
+    "fr": "L'ASNR fait siennes les recommandations de son groupe d'experts GPRP pour les essais avec radiopharmaceutiques, émetteurs alpha compris (Ac-225, Pb-212, At-211, Ra-223). Elle demande de privilégier le mode de production au taux d'impuretés le plus bas, d'étalonner les activimètres autant que possible auprès d'un laboratoire primaire ou secondaire, de démarrer dans des centres pilotes qui partagent leurs données et d'intégrer la dosimétrie des patients au protocole, y compris hors phases I et II. L'annexe demande au promoteur de fournir aux centres les données d'exposition du personnel et de l'entourage, la conduite à tenir en cas d'extravasation, les consignes de sortie et une étude d'incidence des rejets.",
+    "en": "ASNR endorses its GPRP expert group's recommendations for radiopharmaceutical trials, including alpha emitters (Ac-225, Pb-212, At-211, Ra-223). It asks for the production route with the lowest impurity level, activity meters calibrated where possible against a primary or secondary laboratory, a start in pilot centres that share their data, and patient dosimetry in the protocol, including outside phases I and II. The annex asks sponsors to give centres staff and caregiver exposure data, instructions for extravasation, discharge instructions and a discharge impact study."
+   },
+   "action": {
+    "fr": "Avant de participer à un essai avec un promoteur actif en France, s'appuyer sur l'annexe comme liste de contrôle : étalonnage, impuretés à vie longue, exposition des extrémités et du cristallin, extravasation, déchets et effluents, consignes de sortie. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Before joining a trial with a sponsor active in France, use the annex as a checklist: calibration, long-lived impurities, extremity and eye-lens exposure, extravasation, waste and effluents, discharge instructions. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-inca-riv-2026",
+   "date": "2026-07-02",
+   "category": "france",
+   "source": "ASNR / INCa",
+   "url": "https://www.asnr.fr/actualites/lasnr-et-linca-creent-un-groupe-national-de-suivi-de-la-radiotherapie-interne-vectorisee",
+   "title": {
+    "fr": "France : création d'un groupe national de suivi de la radiothérapie interne vectorisée",
+    "en": "France: national monitoring group for radionuclide therapy created"
+   },
+   "summary": {
+    "fr": "L'ASNR et l'INCa annoncent un groupe réunissant fabricants, promoteurs d'essais, professionnels et centres de médecine nucléaire, associations de patients et institutions sanitaires. Il doit dresser un état des lieux, partager les données, organiser l'accès aux traitements sur le territoire et définir des priorités. Le communiqué ne donne pas de calendrier.",
+    "en": "ASNR and INCa announce a group bringing together manufacturers, trial sponsors, nuclear medicine professionals and centres, patient associations and health institutions. It is to take stock of the field, share data, organise access to treatment across the country and set priorities. The press release gives no timetable."
+   },
+   "action": {
+    "fr": "Aucune action immédiate. Suivre les productions du groupe.",
+    "en": "No immediate action. Follow the group's output."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-2026-av-034",
+   "date": "2026-09-10",
+   "category": "france",
+   "source": "ASNR",
+   "url": "https://reglementation-controle.asnr.fr/content/download/210884/file/2026-AV-034.pdf",
+   "title": {
+    "fr": "Avis ASNR n° 2026-AV-034 : déchets radioactifs, dont ceux des services de médecine nucléaire et des patients à domicile",
+    "en": "ASNR opinion no. 2026-AV-034: radioactive waste, including nuclear medicine departments and patients at home"
+   },
+   "summary": {
+    "fr": "La partie G traite de la médecine nucléaire. L'essor de la RIV augmente les déchets gérés hors de l'hôpital : les patients doivent les entreposer plusieurs semaines à domicile et les déclenchements de portiques des centres de traitement se multiplient, notamment à cause du Lu-177. La décision 2008-DC-0095 ne couvre pas ces déchets ; l'ASNR demande sa révision, une homogénéisation nationale des consignes aux patients (avis attendu en 2027) et un suivi annuel des déclenchements de portiques.",
+    "en": "Part G covers nuclear medicine. The growth of radionuclide therapy increases waste managed outside hospitals: patients must store it at home for several weeks, and portal alarms at waste treatment centres are rising, notably because of Lu-177. Decision 2008-DC-0095 does not cover this waste; ASNR asks for its revision, nationally consistent patient instructions (opinion expected in 2027) and annual monitoring of portal alarms."
+   },
+   "action": {
+    "fr": "Vérifier que les consignes de sortie après Lu-177 abordent les déchets à domicile (protections, matériel souillé). Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Check that discharge instructions after Lu-177 address waste at home (incontinence pads, soiled items). French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-doj-effluents-2026",
+   "date": "2026-03-06",
+   "category": "france",
+   "source": "ASNR",
+   "url": "https://reglementation-controle.asnr.fr/reglementation/consultations-du-public/document-d-orientation-et-de-justification-relatif-a-la-revision-de-la-decision-2008-dc-0095",
+   "title": {
+    "fr": "Révision des règles françaises sur les effluents et déchets contaminés : document d'orientation de l'ASNR",
+    "en": "Revision of French rules on contaminated effluents and waste: ASNR orientation document"
+   },
+   "summary": {
+    "fr": "Document soumis à consultation du 6 mars au 5 mai 2026. Orientations provisoires : remplacer les seuils de 10 et 100 Bq/L des cuves par deux critères (décroissance équivalant à 10 périodes et activité globale, sans valeur fixée à ce stade), ne plus imposer d'office le zonage déchets, demander un calcul d'impact pour les travailleurs de l'assainissement (CIDRRE ou équivalent) et abroger la lettre circulaire Lu-177 de juin 2020. Calendrier annoncé : consultation sur le projet de décision au 1er trimestre 2027, adoption et homologation en 2027.",
+    "en": "Document open for consultation from 6 March to 5 May 2026. Provisional orientations: replace the 10 and 100 Bq/L tank thresholds with two criteria (decay equivalent to 10 half-lives and total activity, no value set yet), stop imposing waste zoning by default, require an impact calculation for sewerage workers (CIDRRE or equivalent) and repeal the June 2020 Lu-177 circular letter. Announced timetable: consultation on the draft decision in Q1 2027, adoption and approval in 2027."
+   },
+   "action": {
+    "fr": "Rien ne change tant que la nouvelle décision n'est pas adoptée. Surveiller la consultation du 1er trimestre 2027. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Nothing changes until the new decision is adopted. Watch for the Q1 2027 consultation. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-2008-dc-0095",
+   "date": "2008-01-29",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000019278241",
+   "title": {
+    "fr": "Décision ASN n° 2008-DC-0095 : élimination des effluents et déchets contaminés (texte de référence, en révision)",
+    "en": "ASN decision no. 2008-DC-0095: disposal of contaminated effluents and waste (reference text, under revision)"
+   },
+   "summary": {
+    "fr": "Plan de gestion des effluents et déchets obligatoire. Gestion par décroissance réservée aux radionucléides de période inférieure à 100 jours, avec élimination après plus de 10 périodes et une activité résiduelle ne dépassant pas deux fois le bruit de fond. Rejet des effluents liquides après décroissance sous 10 Bq/L, ou 100 Bq/L pour les effluents des chambres de patients traités à l'I-131.",
+    "en": "An effluent and waste management plan is mandatory. Decay storage is limited to radionuclides with half-lives under 100 days, with disposal after more than 10 half-lives and residual activity no higher than twice background. Liquid effluents may be discharged after decay below 10 Bq/L, or 100 Bq/L for effluents from rooms of patients treated with I-131."
+   },
+   "action": {
+    "fr": "Texte de référence pour lire les documents français sur les effluents. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Reference text for reading French documents on effluents. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-lu177-circulaire-2020",
+   "date": "2020-06-12",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://reglementation-controle.asnr.fr/content/download/171592/pdf_file/ASN-lettre-circulaire-12-juin-2020-%C3%A9volutions-recommdantions-lutetium-177-Mai-2017.pdf",
+   "title": {
+    "fr": "Lettre circulaire ASN du 12 juin 2020 : conditions d'utilisation du lutétium-177",
+    "en": "ASN circular letter of 12 June 2020: conditions for using lutetium-177"
+   },
+   "summary": {
+    "fr": "L'hospitalisation de 24 h en chambre de RIV n'est plus systématiquement exigée. Les urines sont collectées vers des cuves pendant au moins 6 h après la fin de l'administration. À titre transitoire, des toilettes reliées à une fosse septique sont admises si les premières urines sont recueillies pendant 6 h et si l'évaluation CIDRRE reste sous 1 mSv/an pour tous les travailleurs de l'assainissement. Contrainte de dose de 3 mSv sur 12 mois pour les personnes qui soutiennent le patient (ce n'est pas une limite) ; 1 mSv/an pour les enfants et femmes enceintes. Consignes par défaut : éviter le contact avec femmes enceintes et jeunes enfants et faire lit séparé pendant 7 jours. Les cuves contenant du Lu-177m peuvent être rejetées après 10 périodes du Lu-177, même au-dessus de 100 Bq/L, si le dépassement vient du seul Lu-177 issu du Lu-177m et que c'est démontré par mesure.",
+    "en": "A 24 h stay in a therapy room is no longer always required. Urine is collected into tanks for at least 6 h after the end of administration. As a transitional option, toilets connected to a septic tank are accepted if the first urine is collected for 6 h and the CIDRRE assessment stays under 1 mSv/year for all sewerage workers. Dose constraint of 3 mSv over 12 months for people supporting the patient (not a limit); 1 mSv/year for children and pregnant women. Default instructions: avoid contact with pregnant women and young children and sleep in a separate bed for 7 days. Tanks containing Lu-177m may be released after 10 half-lives of Lu-177, even above 100 Bq/L, if the excess comes only from Lu-177 generated by Lu-177m and this is shown by measurement."
+   },
+   "action": {
+    "fr": "Point de comparaison pour l'organisation des traitements au Lu-177. L'abrogation de cette lettre est prévue avec la révision de la décision 2008-DC-0095. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Point of comparison for organising Lu-177 treatments. This letter is due to be repealed with the revision of decision 2008-DC-0095. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-guide-32",
+   "date": "2020-02-10",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://reglementation-controle.asnr.fr/reglementation/guides-de-l-asnr/guide-de-l-asn-n-32-installations-de-medecine-nucleaire-in-vivo-regles-techniques-minimales-de-conception-d-exploitation-et-de-maintenance",
+   "title": {
+    "fr": "Guide ASN n° 32 et décision n° 2014-DC-0463 : conception et exploitation des installations de médecine nucléaire in vivo",
+    "en": "ASN guide no. 32 and decision no. 2014-DC-0463: design and operation of in vivo nuclear medicine facilities"
+   },
+   "summary": {
+    "fr": "Le guide explicite la décision de 2014. Ventilation du secteur indépendante du bâtiment et sans recyclage de l'air ; chambres de RIV individuelles, dédiées et en dépression ; enceintes ventilées en dépression ; toilettes des patients reliées à un dispositif évitant le rejet direct ; contrôle des canalisations au moins tous les six mois ; pas de salle d'attente commune aux patients injectés et non injectés, pas d'attente dans un espace de circulation. Emballages de transport interne : moins de 100 µSv/h à 5 cm des parois.",
+    "en": "The guide explains the 2014 decision. Ventilation independent of the rest of the building with no air recirculation; single, dedicated therapy rooms under negative pressure; hot cells ventilated under negative pressure; patient toilets connected to a system preventing direct discharge; pipework checked at least every six months; no shared waiting room for injected and non-injected patients, no waiting in circulation areas. Internal transport packaging: under 100 µSv/h at 5 cm from the walls."
+   },
+   "action": {
+    "fr": "Source d'idées pour un projet de construction ou de transformation. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Source of ideas for a construction or refurbishment project. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-nrd-2019-dc-0667",
+   "date": "2019-04-18",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://reglementation-controle.asnr.fr/content/download/164554/file/2019-DC-0667.pdf",
+   "title": {
+    "fr": "Décision ASN n° 2019-DC-0667 : niveaux de référence diagnostiques français, dont la médecine nucléaire",
+    "en": "ASN decision no. 2019-DC-0667: French diagnostic reference levels, including nuclear medicine"
+   },
+   "summary": {
+    "fr": "En vigueur depuis le 1er juillet 2019. Évaluation au moins tous les 12 mois pour au moins deux actes, sur au moins 30 patients adultes consécutifs, et transmission à l'IRSN (aujourd'hui ASNR). Exemples de NRD adultes : TEP au FDG 245 MBq ou 3,5 MBq/kg ; squelette 670 MBq ou 9,5 MBq/kg ; perfusion pulmonaire MAA 225 MBq ; thyroïde Tc-99m 110 MBq, I-123 8 MBq. Partie scanner du TEP-FDG jusqu'à mi-cuisses : 7 mGy et 650 mGy.cm. Le rapport annuel 2025 de l'ASNR annonce une modification des règles sur les NRD en 2026 ; aucun nouveau texte n'a été trouvé au 26.12.2026.",
+    "en": "In force since 1 July 2019. Evaluation at least every 12 months for at least two procedures, on at least 30 consecutive adult patients, with data sent to IRSN (now ASNR). Examples of adult DRLs: FDG PET 245 MBq or 3.5 MBq/kg; bone scan 670 MBq or 9.5 MBq/kg; MAA lung perfusion 225 MBq; thyroid Tc-99m 110 MBq, I-123 8 MBq. CT part of FDG PET to mid-thigh: 7 mGy and 650 mGy.cm. ASNR's 2025 annual report announces a change to the DRL rules in 2026; no new text was found as of 26.12.2026."
+   },
+   "action": {
+    "fr": "Comparer les activités du service à titre indicatif. Les NRD applicables en Suisse sont ceux de l'OFSP.",
+    "en": "Compare local activities for information. The DRLs that apply in Switzerland are those of the FOPH."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-2019-dc-0660",
+   "date": "2019-01-15",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://annual-report.asn.fr/content/download/163271/file/D%C3%A9cision%20n%C2%B0%202019-DC-0660%20de%20l%27ASN%20du%2015%20janvier%202019%20.pdf",
+   "title": {
+    "fr": "Décision ASN n° 2019-DC-0660 : assurance de la qualité en imagerie médicale, dont la médecine nucléaire diagnostique",
+    "en": "ASN decision no. 2019-DC-0660: quality assurance in medical imaging, including diagnostic nuclear medicine"
+   },
+   "summary": {
+    "fr": "En vigueur depuis le 1er juillet 2019. Formalisation de la justification et de l'optimisation, procédures écrites par type d'acte, prise en charge des patients à risque (femmes enceintes, enfants), évaluation des doses par rapport aux NRD, habilitation des nouveaux arrivants et lors d'un changement de poste ou de dispositif, enregistrement et analyse des événements.",
+    "en": "In force since 1 July 2019. Formalised justification and optimisation, written procedures per type of procedure, management of at-risk patients (pregnant women, children), dose evaluation against DRLs, authorisation of newcomers and of staff changing post or device, recording and analysis of events."
+   },
+   "action": {
+    "fr": "Grille de lecture possible pour un audit interne. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Possible framework for an internal audit. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-2021-dc-0708",
+   "date": "2021-04-06",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://annual-report.asn.fr/content/download/177791/file/D%C3%A9cision%202021-DC-0708%20du%2006_04_2021%20-%20Obligations%20assurance%20qualit%C3%A9%20du%20C.._.pdf",
+   "title": {
+    "fr": "Décision ASN n° 2021-DC-0708 : assurance de la qualité des actes thérapeutiques, RIV incluse",
+    "en": "ASN decision no. 2021-DC-0708: quality assurance for therapeutic procedures, including radionuclide therapy"
+   },
+   "summary": {
+    "fr": "S'applique à la RIV, y compris en recherche. Exige un système de gestion de la qualité évalué au moins tous les deux ans, une analyse des risques a priori par une équipe pluriprofessionnelle, des modalités d'habilitation au poste, un processus encadrant tout changement (dispositif, locaux, pratique), l'enregistrement et l'analyse des événements, et des audits cliniques par les pairs.",
+    "en": "Applies to radionuclide therapy, including research. Requires a quality management system evaluated at least every two years, prospective risk analysis by a multidisciplinary team, authorisation procedures for each post, a process governing any change (device, premises, practice), recording and analysis of events, and clinical peer audits."
+   },
+   "action": {
+    "fr": "Modèle possible pour l'analyse de risques avant l'introduction d'une nouvelle RIV. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Possible model for risk analysis before introducing a new radionuclide therapy. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-rex-extravasation-2025",
+   "date": "2025-09-26",
+   "category": "france",
+   "source": "ASNR",
+   "url": "https://reglementation-controle.asnr.fr/espace-professionnels/retour-d-experience/fiches-retour-d-experience-medecine-nucleaire/traitement-au-177-lu-psma-atout-de-la-detection-systematique-de-l-extravasation-en-fin-d-injection",
+   "title": {
+    "fr": "Retour d'expérience ASNR : extravasation de 177Lu-PSMA et détection systématique",
+    "en": "ASNR experience feedback: 177Lu-PSMA extravasation and systematic detection"
+   },
+   "summary": {
+    "fr": "Lors d'une cinquième cure, environ 45 à 50 % du produit a diffusé en sous-cutané, sans douleur ni alarme de la pompe. L'imagerie systématique à 4 h a permis la découverte. Dose absorbée au bras estimée à 2,8–8,8 Gy par l'établissement et 5,3–9,3 Gy par l'ASNR. Un rinçage sous-cutané a retiré environ 50 % du produit extravasé. Le groupe de travail recommande une évaluation du capital veineux, une imagerie planaire systématique au plus tard à 4 h et, en cas d'extravasation, un nouvel examen au moins 3 h plus tard, si possible en SPECT/CT.",
+    "en": "During a fifth cycle, about 45–50% of the product diffused subcutaneously, with no pain and no pump alarm. Routine imaging at 4 h revealed it. Absorbed dose to the arm was estimated at 2.8–8.8 Gy by the hospital and 5.3–9.3 Gy by ASNR. Subcutaneous washout removed about 50% of the extravasated product. The working group recommends assessing venous access, systematic planar imaging no later than 4 h and, if extravasation occurs, a repeat scan at least 3 h later, with SPECT/CT if possible."
+   },
+   "action": {
+    "fr": "Vérifier que la procédure Lu-177 du service prévoit une évaluation du capital veineux, une recherche d'extravasation par imagerie et un arbre décisionnel pluridisciplinaire. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "Check that the local Lu-177 procedure includes venous access assessment, imaging to look for extravasation and a multidisciplinary decision tree. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asn-rex-y90-2024",
+   "date": "2024-12-30",
+   "category": "france",
+   "source": "ASN (ASNR)",
+   "url": "https://reglementation-controle.asnr.fr/espace-professionnels/retour-d-experience/fiches-retour-d-experience-medecine-nucleaire/complications-extra-hepatiques-suite-a-l-emploi-de-microspheres-d-90y-pour-traiter-un-cancer-du-foie",
+   "title": {
+    "fr": "Retour d'expérience ASN : irradiation extra-hépatique après radioembolisation à l'Y-90",
+    "en": "ASN experience feedback: extrahepatic irradiation after Y-90 radioembolisation"
+   },
+   "summary": {
+    "fr": "Après une SIRT pour carcinome hépatocellulaire, la dosimétrie 3D post-traitement montre 27 Gy aux poumons (6 Gy planifiés) et 30 Gy au duodénum. Le micro-cathéter était décalé de 5 mm entre préparation et traitement. Causes relevées : salles d'imagerie différentes, images de préparation indisponibles pendant le traitement, deux radiologues différents, pas de contrôle formalisé de la position. Patient asymptomatique au moment de l'événement.",
+    "en": "After SIRT for hepatocellular carcinoma, post-treatment 3D dosimetry showed 27 Gy to the lungs (6 Gy planned) and 30 Gy to the duodenum. The microcatheter had shifted 5 mm between work-up and treatment. Causes identified: different imaging rooms, work-up images unavailable during treatment, two different radiologists, no formal position check. The patient was asymptomatic at the time of the event."
+   },
+   "action": {
+    "fr": "Pour la SIRT : même équipe pour la préparation et le traitement si possible, images de préparation disponibles en salle, position du cathéter contrôlée et archivée, bases pulmonaires incluses dans la TEP post-traitement. Texte français, sans valeur contraignante en Suisse, où s'appliquent l'ORaP et les directives OFSP.",
+    "en": "For SIRT: same team for work-up and treatment where possible, work-up images available in the room, catheter position checked and archived, lung bases included in post-treatment PET. French text, not binding in Switzerland, where the RPO and FOPH directives apply."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-hcl-lu177-2026",
+   "date": "2026-07-22",
+   "category": "france",
+   "source": "ASNR",
+   "url": "https://www.asnr.fr/actualites/hospices-civils-de-lyon-contamination-externe-dun-travailleur-conduisant-au-depassement",
+   "title": {
+    "fr": "Incident de niveau 2 à Lyon : contamination cutanée d'un travailleur au Lu-177",
+    "en": "INES level 2 incident in Lyon: skin contamination of a worker with Lu-177"
+   },
+   "summary": {
+    "fr": "Le 11 mai 2026, le conditionnement d'un médicament au Lu-177 s'est rompu pendant le transfert du porte-flacon plombé vers l'enceinte. Une goutte a contaminé un travailleur du service de médecine nucléaire des Hospices Civils de Lyon. La limite réglementaire de dose équivalente à la peau a été dépassée ; la valeur n'est pas publiée. Classement INES 2. Les actions correctives portent sur la manipulation des flacons, la tenue, les équipements de protection et la préparation aux contaminations.",
+    "en": "On 11 May 2026, the container of a Lu-177 medicine broke while the lead vial holder was being moved to the hot cell. One drop contaminated a nuclear medicine worker at Hospices Civils de Lyon. The regulatory equivalent dose limit to the skin was exceeded; the value is not published. Rated INES 2. Corrective actions cover vial handling, clothing, protective equipment and preparedness for contamination."
+   },
+   "action": {
+    "fr": "Revoir avec l'équipe la manipulation des flacons de Lu-177 hors enceinte, la tenue (peau couverte) et la procédure de décontamination.",
+    "en": "Review with the team the handling of Lu-177 vials outside the hot cell, clothing (covered skin) and the decontamination procedure."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-asnr-expo-pro-2025",
+   "date": "2026-09-14",
+   "category": "france",
+   "source": "ASNR",
+   "url": "https://www.asnr.fr/actualites/bilan-2025-des-expositions-professionnelles-aux-rayonnements-ionisants-en-france-un",
+   "title": {
+    "fr": "Bilan ASNR 2025 des expositions professionnelles aux rayonnements ionisants",
+    "en": "ASNR 2025 review of occupational exposure to ionising radiation"
+   },
+   "summary": {
+    "fr": "265 484 travailleurs suivis en France, dose moyenne 0,32 mSv, 90 % sous 1 mSv. 38 dépassements de la limite annuelle de 20 mSv, dont 30 liés au radon en milieu souterrain. La page ne donne pas de chiffres propres à la médecine nucléaire ; le rapport complet (PDF) n'a pas été lu.",
+    "en": "265,484 workers monitored in France, mean dose 0.32 mSv, 90% below 1 mSv. 38 exceeded the 20 mSv annual limit, 30 of them because of radon underground. The page gives no figures specific to nuclear medicine; the full report (PDF) was not read."
+   },
+   "action": {
+    "fr": "Aucune action. Donnée de contexte.",
+    "en": "No action. Background data."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-ansm-lutathera-cpc-2026",
+   "date": "2026-09-15",
+   "category": "france",
+   "source": "ANSM",
+   "url": "https://ansm.sante.fr/uploads/2026/09/15/20260915-cpc-lutathera-put-sp.pdf",
+   "title": {
+    "fr": "ANSM : cadre de prescription compassionnelle de Lutathera, protocole V3 (septembre 2026)",
+    "en": "ANSM: compassionate prescription framework for Lutathera, protocol V3 (September 2026)"
+   },
+   "summary": {
+    "fr": "Encadre en France l'usage hors AMM du 177Lu-oxodotréotide, avec fixation à la TEP des récepteurs de la somatostatine et décision en RCP : phéochromocytome/paragangliome, tumeurs neuroendocrines bronchiques, thymiques et autres TNE hors AMM (primitif inconnu compris), méningiome de tous grades exprimant SSTR2 après échec ou impossibilité du traitement de référence. Posologie : 4 perfusions de 7 400 MBq espacées de 8 semaines (± 1). Cadre établi le 5 avril 2022, renouvelé le 2 avril 2025. Lecture partielle : la fin du document (données cliniques) n'a pas été lue entièrement.",
+    "en": "Governs off-label use of 177Lu-oxodotreotide in France, with uptake on somatostatin receptor PET and a tumour board decision: phaeochromocytoma/paraganglioma, bronchial, thymic and other off-label NETs (including unknown primary), and SSTR2-expressing meningioma of any grade after failure or impossibility of standard treatment. Dosage: 4 infusions of 7,400 MBq, 8 weeks apart (± 1). Framework set on 5 April 2022, renewed on 2 April 2025. Partly read: the end of the document (clinical data) was not read in full."
+   },
+   "action": {
+    "fr": "Référence utile en RCP pour discuter ces indications hors AMM. Ce cadre ne vaut pas autorisation ni remboursement en Suisse.",
+    "en": "Useful tumour board reference when discussing these off-label indications. This framework is neither an authorisation nor a reimbursement decision in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
+   "id": "fr-has-isoprotrace-2026",
+   "date": "2026-10-07",
+   "category": "france",
+   "source": "HAS",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2026-10/dir3/isoprotrace_pis_ei_ins_avisdef_ct21774.pdf",
+   "title": {
+    "fr": "HAS : avis sur Isoprotrace (68Ga-gozétotide) pour la TEP PSMA",
+    "en": "HAS: opinion on Isoprotrace (68Ga-gozetotide) for PSMA PET"
+   },
+   "summary": {
+    "fr": "Avis favorable à l'inscription hospitalière. Service médical rendu important, sans amélioration par rapport à l'existant (ASMR V). Place retenue : examen optionnel pour la stadification initiale d'un cancer de la prostate à haut risque, examen de 1re intention en cas de suspicion de récidive sur élévation du PSA. Activité recommandée : 1,8 à 2,2 MBq/kg, minimum 111 MBq, maximum 259 MBq.",
+    "en": "Favourable opinion for hospital listing. Substantial clinical benefit, no improvement over existing options (ASMR V). Place in strategy: optional examination for initial staging of high-risk prostate cancer, first-line examination for suspected recurrence based on rising PSA. Recommended activity: 1.8 to 2.2 MBq/kg, minimum 111 MBq, maximum 259 MBq."
+   },
+   "action": {
+    "fr": "Information sur le positionnement français de la TEP PSMA. Le statut du produit en Suisse n'a pas été vérifié.",
+    "en": "Information on how France positions PSMA PET. The product's status in Switzerland was not checked."
+   },
+   "access": "full",
+   "added": "2026-12-26T18:30:00+01:00"
+  },
+  {
    "id": "pm-42360330",
    "date": "2026-06-26",
    "category": "oncology",

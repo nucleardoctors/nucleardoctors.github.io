@@ -20,7 +20,7 @@
       all_spec: 'Tous les domaines', unverified: 'date non confirmée', tbd: 'à annoncer',
       open: 'Ouvrir la source',
       cat: {
-        guidelines: 'Guidelines', swiss: 'Réglementation suisse', sgnm: 'SGNM',
+        guidelines: 'Guidelines', swiss: 'Réglementation suisse', france: 'Sources françaises', sgnm: 'SGNM',
         theranostics: 'Théranostique', neuro: 'Neurologie', cardio: 'Cardiologie',
         radiopharmacy: 'Radiopharmacie', oncology: 'Oncologie', dosimetry: 'Dosimétrie / physique',
         congress: 'Congrès', general: 'Général'
@@ -44,7 +44,7 @@
       all_spec: 'All fields', unverified: 'date not confirmed', tbd: 'TBA',
       open: 'Open source',
       cat: {
-        guidelines: 'Guidelines', swiss: 'Swiss regulation', sgnm: 'SGNM',
+        guidelines: 'Guidelines', swiss: 'Swiss regulation', france: 'French sources', sgnm: 'SGNM',
         theranostics: 'Theranostics', neuro: 'Neurology', cardio: 'Cardiology',
         radiopharmacy: 'Radiopharmacy', oncology: 'Oncology', dosimetry: 'Dosimetry / physics',
         congress: 'Congresses', general: 'General'
