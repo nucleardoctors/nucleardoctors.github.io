@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:59:44+01:00",
+ "updated": "2026-12-27T05:59:33+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -2315,6 +2315,91 @@
    },
    "access": "full",
    "added": "2026-12-16T15:00:00+01:00"
+  },
+  {
+   "id": "swissmedic-pluvicto-ext-2026",
+   "date": "2026-04-21",
+   "category": "swiss",
+   "source": "Swissmedic – SwissPAR du 04.09.2026",
+   "url": "https://www.swissmedic.ch/dam/swissmedic/en/dokumente/zulassung/swisspar/68684-69027-pluvicto-02-swisspar-20260904.pdf.download.pdf/SwissPAR_Pluvicto_CA%20IE_final.pdf",
+   "title": {
+    "fr": "Swissmedic : Pluvicto et Pluvicto CA (177Lu-vipivotide tétraxétan) autorisés avant la chimiothérapie par taxane",
+    "en": "Swissmedic: Pluvicto and Pluvicto CA (177Lu-vipivotide tetraxetan) authorised before taxane chemotherapy"
+   },
+   "summary": {
+    "fr": "Extension d'indication approuvée le 21 avril 2026 : adultes atteints d'un cancer de la prostate métastatique résistant à la castration, progressif et PSMA-positif, déjà traités par un inhibiteur de la voie du récepteur aux androgènes (ARPI), chez qui il est jugé approprié de différer la chimiothérapie par taxane ou qui l'ont déjà reçue. Base : essai PSMAfore contre changement d'ARPI. Survie sans progression radiologique médiane 9,3 contre 5,6 mois (HR 0,41 ; IC 95 % 0,29–0,56). Survie globale 24,5 contre 23,1 mois, différence non significative (HR 0,91 ; 0,72–1,14), environ 60 % du groupe contrôle ayant reçu le traitement après progression. Événements indésirables de grade 3 ou plus : 35,7 % contre 48,3 %. Limites relevées par Swissmedic : comparateur discutable et choix de différer la chimiothérapie laissé au jugement de l'investigateur, sans critère objectif. Dans l'UE, Novartis a retiré la demande correspondante (annonce du 24 avril 2026) après un avis défavorable annoncé par le CHMP, lié au groupe contrôle de PSMAfore.",
+    "en": "Extension of indication approved on 21 April 2026: adults with progressive, PSMA-positive metastatic castration-resistant prostate cancer previously treated with an androgen receptor pathway inhibitor (ARPI), for whom delaying taxane chemotherapy is considered appropriate or who have already received it. Basis: PSMAfore trial versus ARPI switch. Median radiographic progression-free survival 9.3 versus 5.6 months (HR 0.41; 95% CI 0.29–0.56). Overall survival 24.5 versus 23.1 months, not significantly different (HR 0.91; 0.72–1.14), with about 60% of the control arm receiving the treatment after progression. Grade 3 or higher adverse events: 35.7% versus 48.3%. Limitations noted by Swissmedic: debatable comparator, and the decision to delay chemotherapy left to investigator judgment without objective criteria. In the EU, Novartis withdrew the corresponding application (announced 24 April 2026) after the CHMP indicated it would not support it because of the PSMAfore control arm."
+   },
+   "action": {
+    "fr": "Mettre à jour les critères d'éligibilité locaux : la chimiothérapie préalable par taxane n'est plus exigée par l'autorisation suisse. Documenter l'imagerie PSMA positive, le traitement ARPI antérieur et la raison de différer la chimiothérapie. Schéma : 7400 MBq toutes les 6 semaines (± 1), 6 doses au maximum. Contrôler hématologie, fonction rénale et hépatique dans les 7 jours avant chaque dose, puis 4 à 6 semaines après la dernière et tous les 2 à 4 mois. Non recommandé si la clairance de la créatinine est de 15 à 29 ml/min ou en insuffisance rénale terminale. Pluvicto CA contient du 177mLu : en tenir compte pour les déchets. Le rapport ne traite pas du remboursement : le vérifier séparément.",
+    "en": "Update local eligibility criteria: prior taxane chemotherapy is no longer required by the Swiss authorisation. Document positive PSMA imaging, prior ARPI treatment and the reason for delaying chemotherapy. Regimen: 7400 MBq every 6 weeks (± 1), up to 6 doses. Check haematology, kidney and liver function within 7 days before each dose, then 4 to 6 weeks after the last dose and every 2 to 4 months. Not recommended with creatinine clearance of 15 to 29 ml/min or end-stage renal disease. Pluvicto CA contains 177mLu: take this into account for waste. The report does not address reimbursement: check it separately."
+   },
+   "access": "full",
+   "added": "2026-12-27T05:59:33+01:00"
+  },
+  {
+   "id": "pm-43228320",
+   "date": "2026-12-22",
+   "category": "theranostics",
+   "source": "APCCC 2026 – Ann Oncol",
+   "url": "https://doi.org/10.1016/j.annonc.2026.12.006",
+   "doi": "10.1016/j.annonc.2026.12.006",
+   "title": {
+    "fr": "Cancer de la prostate métastatique : rapport de la conférence de consensus APCCC 2026, dont 21 questions sur le 177Lu-PSMA",
+    "en": "Metastatic prostate cancer: report of the APCCC 2026 consensus conference, including 21 questions on 177Lu-PSMA"
+   },
+   "summary": {
+    "fr": "Vote de 133 experts internationaux ; consensus (75 % ou plus) sur 51 des 179 questions consacrées à la maladie métastatique, dont 18 consensus forts (90 % ou plus). La carte des votes publiée par l'APCCC comporte un chapitre sur le 177Lu-PSMA (questions 257 à 277). Seules 3 de ces 21 questions atteignent le consensus : une sur le suivi de la réponse dans la maladie hormonosensible (85 %), une sur le suivi sans progression clinique ni du PSA dans la maladie résistante à la castration (82 %), une sur la durée du traitement selon la fixation PSMA résiduelle (84 %). Aucun consensus sur l'imagerie et les critères d'éligibilité (45 % et 47 %). La carte ne donne pas l'énoncé des questions ; le texte complet n'a pas pu être lu. Les auteurs précisent que ces votes ne reposent pas sur une revue formelle de la littérature.",
+    "en": "Vote by 133 international experts; consensus (75% or more) on 51 of the 179 questions on metastatic disease, including 18 with strong consensus (90% or more). The voting map published by APCCC has a chapter on 177Lu-PSMA (questions 257 to 277). Only 3 of these 21 questions reach consensus: one on response monitoring in hormone-sensitive disease (85%), one on monitoring without PSA or clinical progression in castration-resistant disease (82%), one on treatment duration based on residual PSMA uptake (84%). No consensus on imaging modality and eligibility criteria (45% and 47%). The map does not give the wording of the questions; the full text could not be read. The authors state that these votes do not rest on a formal literature review."
+   },
+   "action": {
+    "fr": "Ne pas modifier de protocole sur la base de l'abstract. Lire dans l'article ou son supplément les questions 257 à 277 avant de réviser le suivi et la durée du traitement par 177Lu-PSMA, et les discuter en colloque interdisciplinaire. Pour l'éligibilité par imagerie, s'en tenir aux guidelines et à l'information professionnelle suisse, faute de consensus.",
+    "en": "Do not change protocols on the basis of the abstract. Read questions 257 to 277 in the article or its supplement before revising 177Lu-PSMA monitoring and treatment duration, and discuss them at the multidisciplinary board. For imaging eligibility, keep to guidelines and the Swiss professional information, as there is no consensus."
+   },
+   "access": "abstract",
+   "added": "2026-12-27T05:59:33+01:00"
+  },
+  {
+   "id": "awmf-031-049-paed-fdg",
+   "date": "2026-10",
+   "category": "oncology",
+   "source": "DGN (Allemagne) – S1 AWMF 031-049",
+   "url": "https://nuklearmedizin.de/de/leistungen/leitlinien#031-049",
+   "title": {
+    "fr": "Recommandation DGN (S1) : TEP et TEP/CT corps entier au [18F]FDG chez l'enfant atteint d'une maladie oncologique",
+    "en": "DGN recommendation (S1): whole-body [18F]FDG PET and PET/CT in children with oncological disease"
+   },
+   "summary": {
+    "fr": "Version repérée dans la liste de la DGN (état 10/2026, valable jusqu'en 10/2031 au plus tard ; auteurs C. Franzius et L. Kurch). Texte non lu.",
+    "en": "Version identified in the DGN list (as of 10/2026, valid until 10/2031 at the latest; authors C. Franzius and L. Kurch). Text not read."
+   },
+   "action": {
+    "fr": "Consulter le texte original si le service pratique la TEP au FDG chez l'enfant.",
+    "en": "Consult the original text if the department performs FDG PET in children."
+   },
+   "access": "title",
+   "added": "2026-12-27T05:59:33+01:00"
+  },
+  {
+   "id": "swissmedic-galli-ad-2026",
+   "date": "2026-08-25",
+   "category": "radiopharmacy",
+   "source": "Swissmedic Journal 08/2026",
+   "url": "https://www.swissmedic.ch/dam/swissmedic/de/dokumente/stab/journal/swissmedic-journal-2026-08.pdf.download.pdf/Swissmedic%20Journal%2008-2026_web.pdf",
+   "title": {
+    "fr": "Swissmedic : autorisation de Galli Ad, générateur 68Ge/68Ga",
+    "en": "Swissmedic: authorisation of Galli Ad, a 68Ge/68Ga generator"
+   },
+   "summary": {
+    "fr": "Nouvelle autorisation du 25 août 2026 (n° 70362, titulaire b.e.imaging.ag, Schwyz), valable jusqu'au 24 août 2031. Usage : radiomarquage de ligands pour l'imagerie TEP. Le produit n'est pas destiné à une administration directe au patient. Catégorie de remise A.",
+    "en": "New authorisation of 25 August 2026 (no. 70362, holder b.e.imaging.ag, Schwyz), valid until 24 August 2031. Use: radiolabelling of ligands for PET imaging. The product is not intended for direct administration to patients. Dispensing category A."
+   },
+   "action": {
+    "fr": "En radiopharmacie, tenir compte de ce générateur autorisé lors du choix ou du remplacement d'un générateur 68Ge/68Ga. Se référer à l'information professionnelle pour l'élution et les contrôles, que l'annonce ne décrit pas.",
+    "en": "In radiopharmacy, consider this authorised generator when choosing or replacing a 68Ge/68Ga generator. Refer to the professional information for elution and quality controls, which the notice does not describe."
+   },
+   "access": "full",
+   "added": "2026-12-27T05:59:33+01:00"
   }
  ]
 }
