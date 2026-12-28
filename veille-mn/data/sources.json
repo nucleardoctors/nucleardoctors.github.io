@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "sources": [
   {
    "id": "eanm-gl",
@@ -382,6 +382,22 @@
    "name": "OFSP / BAG – Révision de l'ordonnance sur la dosimétrie 2026",
    "category": "swiss",
    "url": "https://www.bag.admin.ch/fr/revision-totale-ordonnance-dosimetrie-2026",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "swissmedic-journal",
+   "name": "Swissmedic Journal 2026 – autorisations et pharmacopée (mensuel)",
+   "category": "swiss",
+   "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/swissmedic-journal/swissmedic-journal-2026-.html",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "edqm-pheur",
+   "name": "EDQM – Pharmacopée européenne, actualités",
+   "category": "radiopharmacy",
+   "url": "https://www.edqm.eu/en/newsroom-pheur",
    "method": "diff",
    "verified": true
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:59:33+01:00",
+ "updated": "2026-12-28T05:58:52+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -2400,6 +2400,48 @@
    },
    "access": "full",
    "added": "2026-12-27T05:59:33+01:00"
+  },
+  {
+   "id": "pheur-13-1-endotoxines-2027",
+   "date": "2027-01-01",
+   "category": "radiopharmacy",
+   "source": "Ph. Eur. 13.1 – EDQM",
+   "url": "https://www.edqm.eu/documents/52006/278487/Supplementcomments13_1E.pdf/b6ad1251-a58b-b7e8-2cb5-04674f4d8bf7?t=1774366038633",
+   "title": {
+    "fr": "Pharmacopée européenne 13.1 : essai des endotoxines bactériennes révisé, en vigueur le 1er janvier 2027",
+    "en": "European Pharmacopoeia 13.1: revised bacterial endotoxins test, in force on 1 January 2027"
+   },
+   "summary": {
+    "fr": "Le numéro 13.1 entre en vigueur le 1er janvier 2027, date également annoncée pour la Suisse par le Swissmedic Journal 06/2026. Le chapitre 2.6.14 (endotoxines bactériennes) reçoit une méthode G : méthode fluorimétrique en point final au facteur C recombinant. Le chapitre 2.6.32, qui décrivait cette méthode, est supprimé à la même date. Les chapitres 5.1.10 et 5.1.13 et les monographies Préparations parentérales (0520) et Eau pour préparations injectables (0169) sont adaptés en conséquence. La liste du numéro 13.1 ne contient aucune monographie de radiopharmaceutique. Résumé établi à partir de la liste des textes et des commentaires de l'EDQM ; les chapitres eux-mêmes n'ont pas été lus.",
+    "en": "Issue 13.1 takes effect on 1 January 2027, a date also announced for Switzerland in Swissmedic Journal 06/2026. Chapter 2.6.14 (bacterial endotoxins) gains a method G: a fluorimetric end-point method using recombinant factor C. Chapter 2.6.32, which described this method, is suppressed on the same date. Chapters 5.1.10 and 5.1.13 and the monographs Parenteral preparations (0520) and Water for injections (0169) are adapted accordingly. The issue 13.1 list contains no radiopharmaceutical monograph. Summary based on the EDQM list of texts and comments; the chapters themselves were not read."
+   },
+   "action": {
+    "fr": "En radiopharmacie, rechercher les renvois au chapitre 2.6.32 dans les procédures et spécifications de contrôle des endotoxines et les remplacer par 2.6.14. Si un laboratoire externe réalise l'essai, lui demander quelle méthode il applique. Lire le chapitre 2.6.14 révisé avant tout changement de méthode : les documents consultés ne précisent pas les exigences de validation.",
+    "en": "In radiopharmacy, look for references to chapter 2.6.32 in endotoxin control procedures and specifications and replace them with 2.6.14. If an external laboratory performs the test, ask which method it uses. Read the revised chapter 2.6.14 before any change of method: the documents consulted do not state the validation requirements."
+   },
+   "access": "abstract",
+   "added": "2026-12-28T05:58:52+01:00"
+  },
+  {
+   "id": "pheur-3205-jk-psma-7-2026",
+   "date": "2026-04-01",
+   "category": "radiopharmacy",
+   "source": "Ph. Eur. 12.2 – Swissmedic Journal 03/2026",
+   "url": "https://www.swissmedic.ch/dam/jcr:05296408-16d4-4811-93b2-7e129fd614dc/swissmedic-journal-2026-03_de_fr.f2af33fc90af2303282c345a870f1db4.pdf",
+   "title": {
+    "fr": "Pharmacopée européenne : nouvelle monographie JK-PSMA-7 (18F), solution injectable (3205)",
+    "en": "European Pharmacopoeia: new monograph JK-PSMA-7 (18F) injection (3205)"
+   },
+   "summary": {
+    "fr": "Le Conseil de l'institut de Swissmedic a mis en vigueur le numéro 12.2 de la Pharmacopée européenne au 1er avril 2026. C'est le seul texte radiopharmaceutique de ce numéro. Le texte de la monographie n'a pas pu être lu : ses spécifications ne sont pas reprises ici. Il s'agit d'une norme de qualité, et non d'une autorisation de mise sur le marché.",
+    "en": "The Swissmedic Agency Council brought issue 12.2 of the European Pharmacopoeia into force on 1 April 2026. This is the only radiopharmaceutical text in that issue. The monograph itself could not be read, so its specifications are not reported here. It is a quality standard, not a marketing authorisation."
+   },
+   "action": {
+    "fr": "Les services qui préparent ou reçoivent du 18F-JK-PSMA-7 doivent se procurer la monographie 3205 et y comparer leurs spécifications de contrôle de qualité. Pour les autres services, aucune action.",
+    "en": "Departments that prepare or receive 18F-JK-PSMA-7 should obtain monograph 3205 and compare their quality control specifications with it. No action for other departments."
+   },
+   "access": "title",
+   "added": "2026-12-28T05:58:52+01:00"
   }
  ]
 }
