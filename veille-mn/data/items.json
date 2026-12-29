@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:58:52+01:00",
+ "updated": "2026-12-29T05:57:15+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -1340,7 +1340,7 @@
    "date": "2026-09-01",
    "category": "swiss",
    "source": "OFSP – Directive radioprotection V1",
-   "url": "https://www.bag.admin.ch/dam/fr/sd-web/0mTyuHs2cPFS/Wegleitung-Sentinel-Lymphknoten.pdf",
+   "url": "https://www.bag.admin.ch/dam/fr/sd-web/0mTyuHs2cPFS/Directive-Ganglions-lymphatiques-sentinelles.pdf",
    "title": {
     "fr": "Directive OFSP : marquage et biopsie des ganglions lymphatiques sentinelles (V1)",
     "en": "FOPH directive: sentinel lymph node marking and biopsy (V1)"
@@ -2442,6 +2442,111 @@
    },
    "access": "title",
    "added": "2026-12-28T05:58:52+01:00"
+  },
+  {
+   "id": "fr-asnr-aix-i123-mibg-2026",
+   "date": "2026-10-19",
+   "category": "france",
+   "source": "ASNR – Avis d'incident",
+   "url": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/activites-medicales/avis-d-incident-domaine-medical/erreur-d-injection-de-mrp-a-12-patients-dans-le-cadre-d-examens-scintigraphiques-de-la-parathyroide",
+   "title": {
+    "fr": "Erreur de radiopharmaceutique chez 12 patients : confusion entre 123I et 123I-MIBG (Aix-Pertuis)",
+    "en": "Wrong radiopharmaceutical in 12 patients: mix-up between 123I and 123I-MIBG (Aix-Pertuis)"
+   },
+   "summary": {
+    "fr": "Au Centre hospitalier intercommunal d'Aix-Pertuis, 12 patients ont reçu un mauvais radiopharmaceutique en octobre 2025 lors de scintigraphies parathyroïdiennes. Erreur détectée le 14 novembre 2025, déclarée le 3 décembre 2025. Causes retenues : nouveau mode de commande sur le site de Curium Pharma, par simple code produit ; erreur de saisie entre deux codes très proches (123I et 123I-MIBG) ; vérifications croisées du service qui n'ont pas détecté l'erreur. Conséquences jugées très limitées par l'établissement, patients rappelés si le diagnostic devait être confirmé. Mesures : sensibilisation, cartographie des risques révisée, procédures de commande, de réception et de traçabilité renforcées ; site de commande plus sûr attendu en 2027-2028. Événement hors échelle INES.",
+    "en": "At the Aix-Pertuis hospital, 12 patients received the wrong radiopharmaceutical in October 2025 during parathyroid scintigraphy. The error was detected on 14 November 2025 and reported on 3 December 2025. Causes: a new ordering process on the Curium Pharma website using only a product code; a keying error between two very similar codes (123I and 123I-MIBG); departmental cross-checks that missed the error. The hospital considers the consequences very limited; patients whose diagnosis needed confirmation were recalled. Measures: staff awareness, revised risk mapping, stronger ordering, receipt and traceability procedures; a safer ordering site is expected in 2027–2028. Outside the INES scale."
+   },
+   "action": {
+    "fr": "Si le service commande des produits à l'iode-123 par code produit, contrôler le libellé complet à la commande, puis comparer commande, bon de livraison et étiquette du flacon à la réception. Avis français, sans valeur contraignante en Suisse.",
+    "en": "If the department orders iodine-123 products by product code, check the full product name when ordering, then compare order, delivery note and vial label on receipt. French notice, not binding in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-29T05:57:15+01:00"
+  },
+  {
+   "id": "fr-asnr-meaux-fdg-psma-2026",
+   "date": "2026-04-07",
+   "category": "france",
+   "source": "ASNR – Avis d'incident",
+   "url": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/activites-medicales/avis-d-incident-domaine-medical/erreur-d-administration-d-une-cohorte-de-six-patients-en-medecine-nucleaire",
+   "title": {
+    "fr": "18F-FDG injecté à la place du 18F-PSMA chez six patients (Meaux)",
+    "en": "18F-FDG injected instead of 18F-PSMA in six patients (Meaux)"
+   },
+   "summary": {
+    "fr": "Le 29 janvier 2026, le Centre de médecine nucléaire EVESIO IDF de Meaux a déclaré l'injection de 18F-FDG au lieu de 18F-PSMA à six patients attendus pour une TEP-TDM de la prostate. Le flacon de FDG avait été installé dans l'automate de préparation et d'injection : le colis de FDG était arrivé le premier dans le sas, alors que le PSMA devait être utilisé avant. L'erreur a été reconnue sur les images du premier patient ; cinq autres avaient déjà été injectés. Événement déclaré sans conséquence clinique, patients informés et reconvoqués. Mesures : contrôle documentaire (marquage, étiquette, bon de livraison) avant toute installation dans l'automate, signalétique distinguant les produits en radiopharmacie. Hors échelle INES.",
+    "en": "On 29 January 2026, the EVESIO IDF nuclear medicine centre in Meaux reported that 18F-FDG had been injected instead of 18F-PSMA in six patients scheduled for prostate PET/CT. The FDG vial had been loaded into the automated preparation and injection device: the FDG parcel arrived first in the delivery airlock, although PSMA was to be used first. The error was recognised on the first patient's images; five others had already been injected. Reported as without clinical consequence; patients were informed and rebooked. Measures: documentary check (markings, label, delivery note) before anything is loaded into the device, and signage separating products in the radiopharmacy. Outside the INES scale."
+   },
+   "action": {
+    "fr": "Vérifier que l'identité du flacon est contrôlée (étiquette et bon de livraison) avant chaque installation dans l'automate, sans se fier à l'ordre d'arrivée des colis, surtout les jours où plusieurs traceurs au 18F sont livrés. Avis français, sans valeur contraignante en Suisse.",
+    "en": "Check that vial identity is verified (label and delivery note) before each loading into the automated device, without relying on the order of parcel arrival, especially on days when several 18F tracers are delivered. French notice, not binding in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-29T05:57:15+01:00"
+  },
+  {
+   "id": "fr-asnr-agen-contamination-2026",
+   "date": "2026-04-27",
+   "category": "france",
+   "source": "ASNR – Avis d'incident",
+   "url": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/activites-medicales/avis-d-incident-domaine-medical/contamination-corporelle-externe-d-un-salarie-du-service-de-medecine-nucleaire",
+   "title": {
+    "fr": "Incident de niveau 2 à Agen : contamination du visage lors du dépannage d'un automate TEP",
+    "en": "INES level 2 incident in Agen: facial contamination while troubleshooting a PET dispenser"
+   },
+   "summary": {
+    "fr": "Le 17 février 2026, au Centre hospitalier d'Agen-Nérac, un manipulateur préparait un examen TEP quand l'automate n'a pas prélevé tout le volume prescrit, ce qui a mis le flacon en surpression. En débranchant le kit d'aiguilles, il a reçu des gouttelettes sur le front et les lunettes. La limite annuelle de dose à la peau (500 mSv) a été dépassée, de façon très localisée ; l'avis ne nomme pas le radionucléide et ne donne pas la dose. La décontamination n'a eu lieu qu'environ 2 h 30 plus tard, après la fin des examens, sans alerte du conseiller en radioprotection présent. Cause : cale en mousse du fournisseur absente, flacon trop haut, aiguilles mal positionnées. Classement INES 2.",
+    "en": "On 17 February 2026, at the Agen-Nérac hospital, a technologist was preparing a PET scan when the automated dispenser failed to draw the full prescribed volume, which overpressurised the vial. While disconnecting the needle kit, droplets hit the forehead and glasses. The annual skin dose limit (500 mSv) was exceeded in a very localised area; the notice does not name the radionuclide or give the dose. Decontamination took place only about 2 h 30 min later, after the scheduled scans, and the radiation protection officer on site was not alerted. Cause: the supplier's foam wedge was missing, so the vial sat too high and the needles were misaligned. Rated INES 2."
+   },
+   "action": {
+    "fr": "Rappeler à l'équipe : gants et visière pour toute intervention sur un automate en défaut, décontamination immédiate avant de poursuivre le programme, alerte de l'expert en radioprotection. Vérifier la présence de la cale du flacon avant l'installation. Avis français, sans valeur contraignante en Suisse.",
+    "en": "Remind the team: gloves and visor for any work on a faulty dispenser, immediate decontamination before continuing the schedule, and alert the radiation protection expert. Check that the vial wedge is present before loading. French notice, not binding in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-29T05:57:15+01:00"
+  },
+  {
+   "id": "fr-asnr-tours-tc99m-2026",
+   "date": "2026-10-22",
+   "category": "france",
+   "source": "ASNR – Avis d'incident",
+   "url": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/activites-medicales/avis-d-incident-domaine-medical/contamination-d-un-salarie-d-un-service-de-medecine-nucleaire2",
+   "title": {
+    "fr": "Incident de niveau 1 près de Tours : contamination de la main au Tc-99m, aiguille désolidarisée",
+    "en": "INES level 1 incident near Tours: hand contamination with Tc-99m after a needle came loose"
+   },
+   "summary": {
+    "fr": "Le 30 septembre 2026, à la SELARL Médecine Nucléaire Tourangelle (Chambray-lès-Tours), l'aiguille d'une seringue s'est désolidarisée pendant sa manipulation et une goutte de Tc-99m a atteint la main de l'opérateur. Contamination confirmée dans les 5 minutes, après un premier lavage. Avec des hypothèses prudentes (10 minutes de contact), l'exposition est estimée supérieure au quart de la limite annuelle aux extrémités ; la valeur n'est pas publiée. Classement INES 1. Le rapport d'analyse des causes était attendu dans les deux mois.",
+    "en": "On 30 September 2026, at SELARL Médecine Nucléaire Tourangelle (Chambray-lès-Tours), a syringe needle came loose during handling and a drop of Tc-99m reached the operator's hand. Contamination was confirmed within 5 minutes, after a first hand wash. With conservative assumptions (10 minutes of contact), exposure is estimated at more than a quarter of the annual extremity limit; the value is not published. Rated INES 1. The root cause report was due within two months."
+   },
+   "action": {
+    "fr": "Rappeler à l'équipe de vérifier la fixation de l'aiguille avant manipulation et de contrôler la contamination dès une projection. L'avis ne contient pas encore de mesures correctives. Avis français, sans valeur contraignante en Suisse.",
+    "en": "Remind staff to check that the needle is secured before handling and to check for contamination immediately after any splash. The notice does not yet contain corrective measures. French notice, not binding in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-29T05:57:15+01:00"
+  },
+  {
+   "id": "eanm-nm-guide-2026",
+   "date": "2026-01-08",
+   "category": "guidelines",
+   "source": "EANM / UEMS-EBNM",
+   "url": "https://eanm.org/publications/useful-resources/nuclear-medicine-guide/",
+   "title": {
+    "fr": "European Nuclear Medicine Guide, édition 2026 (EANM / UEMS-EBNM)",
+    "en": "European Nuclear Medicine Guide, 2026 edition (EANM / UEMS-EBNM)"
+   },
+   "summary": {
+    "fr": "Édition 2026 du guide de référence européen, annoncée le 8 janvier 2026, gratuite dans le navigateur (doi.org/10.52717/TDVK9247) ou par application iOS et Android. Il couvre les bases scientifiques, l'imagerie in vivo et hybride, la chirurgie radioguidée, la dosimétrie, la thérapie par radionucléides, la radiobiologie et la radioprotection. Il s'appuie sur les exigences de formation de l'UEMS/EBNM. La page de l'EANM ne détaille pas les changements par rapport à l'édition précédente ; le contenu du guide n'a pas été lu.",
+    "en": "2026 edition of the European reference guide, announced on 8 January 2026, free in a browser (doi.org/10.52717/TDVK9247) or through an iOS and Android app. It covers basic science, in vivo and hybrid imaging, radionuclide-guided surgery, dosimetry, radionuclide therapy, radiobiology and radiation protection. It is based on the UEMS/EBNM training requirements. The EANM page does not detail changes from the previous edition; the content of the guide was not read."
+   },
+   "action": {
+    "fr": "Remplacer l'ancienne édition dans les supports de formation du service. L'EANM demande de désinstaller l'ancienne application (Syveon) avant d'installer la nouvelle.",
+    "en": "Replace the previous edition in the department's training material. EANM asks users to uninstall the older app (Syveon) before installing the new one."
+   },
+   "access": "title",
+   "added": "2026-12-29T05:57:15+01:00"
   }
  ]
 }

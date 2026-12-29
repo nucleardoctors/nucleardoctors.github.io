@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources": [
   {
    "id": "eanm-gl",
@@ -150,6 +150,14 @@
    "name": "ASNR (ex-ASN/IRSN) – Retour d'expérience médecine nucléaire",
    "category": "france",
    "url": "https://reglementation-controle.asnr.fr/espace-professionnels/retour-d-experience/fiches-retour-d-experience-medecine-nucleaire",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "asnr-incidents",
+   "name": "ASNR – Avis d'incident, domaine médical",
+   "category": "france",
+   "url": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/activites-medicales/avis-d-incident-domaine-medical",
    "method": "diff",
    "verified": true
   },
