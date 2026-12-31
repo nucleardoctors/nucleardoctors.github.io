@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:57:15+01:00",
+ "updated": "2026-12-31T05:56:21+01:00",
  "items": [
   {
    "id": "pm-43132521",
@@ -2547,6 +2547,27 @@
    },
    "access": "title",
    "added": "2026-12-29T05:57:15+01:00"
+  },
+  {
+   "id": "fr-ppl-riv-2026",
+   "date": "2026-10-13",
+   "category": "france",
+   "source": "Sénat / Assemblée nationale",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3297.html",
+   "title": {
+    "fr": "France : proposition de loi sur la médecine nucléaire thérapeutique en oncologie, adoptée par le Sénat",
+    "en": "France: bill on therapeutic nuclear medicine in oncology, passed by the Senate"
+   },
+   "summary": {
+    "fr": "Texte adopté en première lecture par le Sénat le 13 octobre 2026 et transmis le même jour à l'Assemblée nationale (n° 3297). Ce n'est pas une loi en vigueur : le dossier du Sénat, à jour au 24 novembre 2026, n'indique aucun examen par l'Assemblée. Contenu : plan national quinquennal de médecine nucléaire proposé par l'INCa ; saisine anticipée, facultative, de l'ASNR par les promoteurs et investigateurs de recherches utilisant des substances radioactives ; pratique avancée pour les manipulateurs exerçant en médecine nucléaire ; conditions d'exercice et titre de physicien médical ; préparation hospitalière des radiopharmaceutiques sous la responsabilité d'un radiopharmacien. L'article sur la coordination du parcours de soins a été supprimé. Selon la commission du Sénat : un peu plus de 3 000 patients traités par RIV en 2024 dans les nouvelles indications, 81 structures en 2026, offre couvrant 40 % des besoins.",
+    "en": "Passed at first reading by the Senate on 13 October 2026 and sent the same day to the National Assembly (no. 3297). It is not a law in force: the Senate file, updated on 24 November 2026, shows no examination by the Assembly. Content: five-year national nuclear medicine plan proposed by INCa; optional early referral to ASNR by sponsors and investigators of research using radioactive substances; advanced practice for radiographers working in nuclear medicine; conditions for practising as, and using the title of, medical physicist; hospital preparation of radiopharmaceuticals under the responsibility of a radiopharmacist. The article on care pathway coordination was removed. According to the Senate committee: just over 3,000 patients received radionuclide therapy in 2024 in the new indications, 81 facilities in 2026, supply covering 40% of needs."
+   },
+   "action": {
+    "fr": "Aucune action : le texte n'est pas définitivement adopté. Suivre son examen à l'Assemblée nationale. Texte français, sans valeur contraignante en Suisse.",
+    "en": "No action: the bill has not been finally adopted. Follow its examination by the National Assembly. French text, not binding in Switzerland."
+   },
+   "access": "full",
+   "added": "2026-12-31T05:56:21+01:00"
   }
  ]
 }

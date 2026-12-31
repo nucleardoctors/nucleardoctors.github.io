@@ -5,8 +5,15 @@
   <link>https://nucleardoctors.github.io/veille-mn/?lang=en</link>
   <description>New portal entries: nuclear medicine guidelines, directives and documents. Summaries are generated automatically and must be validated before any clinical use.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:57:15 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 04:56:21 GMT</lastBuildDate>
   <atom:link href="https://nucleardoctors.github.io/veille-mn/feed-en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+   <title>France: bill on therapeutic nuclear medicine in oncology, passed by the Senate</title>
+   <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=fr-ppl-riv-2026</link>
+   <guid isPermaLink="false">fr-ppl-riv-2026@2026-12-31T05:56:21+01:00</guid>
+   <pubDate>Thu, 31 Dec 2026 04:56:21 GMT</pubDate>
+   <description>&lt;p&gt;Passed at first reading by the Senate on 13 October 2026 and sent the same day to the National Assembly (no. 3297). It is not a law in force: the Senate file, updated on 24 November 2026, shows no examination by the Assembly. Content: five-year national nuclear medicine plan proposed by INCa; optional early referral to ASNR by sponsors and investigators of research using radioactive substances; advanced practice for radiographers working in nuclear medicine; conditions for practising as, and using the title of, medical physicist; hospital preparation of radiopharmaceuticals under the responsibility of a radiopharmacist. The article on care pathway coordination was removed. According to the Senate committee: just over 3,000 patients received radionuclide therapy in 2024 in the new indications, 81 facilities in 2026, supply covering 40% of needs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; No action: the bill has not been finally adopted. Follow its examination by the National Assembly. French text, not binding in Switzerland.&lt;/p&gt;&lt;p&gt;Sénat / Assemblée nationale, 2026-10-13 · &lt;a href="https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3297.html"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Wrong radiopharmaceutical in 12 patients: mix-up between 123I and 123I-MIBG (Aix-Pertuis)</title>
    <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=fr-asnr-aix-i123-mibg-2026</link>
@@ -349,13 +356,6 @@
    <guid isPermaLink="false">asnc-f18-lab-2025@2026-12-22T06:15:00+01:00</guid>
    <pubDate>Tue, 22 Dec 2026 05:14:58 GMT</pubDate>
    <description>&lt;p&gt;Article not read (journal page inaccessible). According to an AuntMinnie news article of 4 June 2025, it covers radiation, clinical, protocol and interpretation aspects of F-18 perfusion tracers, for the whole nuclear cardiology team. Recommendations not summarised.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; Read the full document before introducing an F-18 perfusion tracer.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Entry based on title only&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ASNC – J Nucl Cardiol (information statement), 2025 · &lt;a href="https://www.journalofnuclearcardiology.org/article/S1071-3581(25)00104-7/fulltext"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Radioligand therapy: CHOP 2026 codes matched to substances (version 1.0)</title>
-   <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=sgnm-chop-rlt-2026</link>
-   <guid isPermaLink="false">sgnm-chop-rlt-2026@2026-12-22T06:15:00+01:00</guid>
-   <pubDate>Tue, 22 Dec 2026 05:14:57 GMT</pubDate>
-   <description>&lt;p&gt;Table (in German) for CHOP subcategory 92.2A, valid from 1 Jan 2026. Codes distinguish the target and the mode of manufacture (compounded or industrial product). Examples: compounded [177Lu]Lu-DOTATOC, 92.2A.11; Lutathera, 92.2A.12; compounded somatostatin antagonists ([161Tb]Tb-DOTA-LM3, [177Lu]Lu-satoreotide tetraxetan), 92.2A.13; compounded [177Lu]Lu-PSMA-I&amp;amp;T, 92.2A.15; Pluvicto and [225Ac]Ac-PSMA-617, 92.2A.16. Codes are also provided for FAP ligands (.17/.18) and antibodies (.21/.22).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; Check with the coding department that each radioligand used is mapped to the correct code, distinguishing compounded from industrial products. The table covers CHOP 2026: for stays from 2027 onwards, check the codes in the CHOP catalogue then in force.&lt;/p&gt;&lt;p&gt;SGNM – CHOP-Codes, 2026-01-22 · &lt;a href="https://nuklearmedizin.ch/wp-content/uploads/2026/01/2026_01_22_Radioligandentherapie_Gegenueberstellung_CHOP-Codes_2026.pdf"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

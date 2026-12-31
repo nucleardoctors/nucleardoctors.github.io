@@ -5,8 +5,15 @@
   <link>https://nucleardoctors.github.io/veille-mn/?lang=fr</link>
   <description>Nouvelles fiches du portail : guidelines, directives et documents de médecine nucléaire. Résumés générés automatiquement, à valider avant toute application clinique.</description>
   <language>fr</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:57:15 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 04:56:21 GMT</lastBuildDate>
   <atom:link href="https://nucleardoctors.github.io/veille-mn/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+   <title>France : proposition de loi sur la médecine nucléaire thérapeutique en oncologie, adoptée par le Sénat</title>
+   <link>https://nucleardoctors.github.io/veille-mn/?lang=fr&amp;fiche=fr-ppl-riv-2026</link>
+   <guid isPermaLink="false">fr-ppl-riv-2026@2026-12-31T05:56:21+01:00</guid>
+   <pubDate>Thu, 31 Dec 2026 04:56:21 GMT</pubDate>
+   <description>&lt;p&gt;Texte adopté en première lecture par le Sénat le 13 octobre 2026 et transmis le même jour à l'Assemblée nationale (n° 3297). Ce n'est pas une loi en vigueur : le dossier du Sénat, à jour au 24 novembre 2026, n'indique aucun examen par l'Assemblée. Contenu : plan national quinquennal de médecine nucléaire proposé par l'INCa ; saisine anticipée, facultative, de l'ASNR par les promoteurs et investigateurs de recherches utilisant des substances radioactives ; pratique avancée pour les manipulateurs exerçant en médecine nucléaire ; conditions d'exercice et titre de physicien médical ; préparation hospitalière des radiopharmaceutiques sous la responsabilité d'un radiopharmacien. L'article sur la coordination du parcours de soins a été supprimé. Selon la commission du Sénat : un peu plus de 3 000 patients traités par RIV en 2024 dans les nouvelles indications, 81 structures en 2026, offre couvrant 40 % des besoins.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce qu'il faut faire désormais :&lt;/strong&gt; Aucune action : le texte n'est pas définitivement adopté. Suivre son examen à l'Assemblée nationale. Texte français, sans valeur contraignante en Suisse.&lt;/p&gt;&lt;p&gt;Sénat / Assemblée nationale, 2026-10-13 · &lt;a href="https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3297.html"&gt;Ouvrir la source&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Erreur de radiopharmaceutique chez 12 patients : confusion entre 123I et 123I-MIBG (Aix-Pertuis)</title>
    <link>https://nucleardoctors.github.io/veille-mn/?lang=fr&amp;fiche=fr-asnr-aix-i123-mibg-2026</link>
@@ -349,13 +356,6 @@
    <guid isPermaLink="false">asnc-f18-lab-2025@2026-12-22T06:15:00+01:00</guid>
    <pubDate>Tue, 22 Dec 2026 05:14:58 GMT</pubDate>
    <description>&lt;p&gt;Article non lu (page du journal inaccessible). D'après un article de presse d'AuntMinnie du 4.6.2025, il couvre les aspects de radiation, cliniques, de protocole et d'interprétation des traceurs de perfusion au 18F, à l'intention de toute l'équipe de cardiologie nucléaire. Recommandations non résumées.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce qu'il faut faire désormais :&lt;/strong&gt; Lire le document complet avant d'introduire un traceur de perfusion au 18F.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fiche basée sur le titre seul&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ASNC – J Nucl Cardiol (information statement), 2025 · &lt;a href="https://www.journalofnuclearcardiology.org/article/S1071-3581(25)00104-7/fulltext"&gt;Ouvrir la source&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Thérapie par radioligands : correspondance entre codes CHOP 2026 et substances (version 1.0)</title>
-   <link>https://nucleardoctors.github.io/veille-mn/?lang=fr&amp;fiche=sgnm-chop-rlt-2026</link>
-   <guid isPermaLink="false">sgnm-chop-rlt-2026@2026-12-22T06:15:00+01:00</guid>
-   <pubDate>Tue, 22 Dec 2026 05:14:57 GMT</pubDate>
-   <description>&lt;p&gt;Tableau (en allemand) de la sous-catégorie CHOP 92.2A, valable dès le 1.1.2026. Les codes distinguent la cible et le mode de fabrication (préparation magistrale ou produit industriel). Exemples : [177Lu]Lu-DOTATOC magistral, 92.2A.11 ; Lutathera, 92.2A.12 ; antagonistes de la somatostatine magistraux ([161Tb]Tb-DOTA-LM3, [177Lu]Lu-satoréotide tétraxétan), 92.2A.13 ; [177Lu]Lu-PSMA-I&amp;amp;T magistral, 92.2A.15 ; Pluvicto et [225Ac]Ac-PSMA-617, 92.2A.16. Codes également prévus pour les ligands FAP (.17/.18) et les anticorps (.21/.22).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce qu'il faut faire désormais :&lt;/strong&gt; Vérifier avec le service de codage que chaque radioligand utilisé est associé au bon code, en distinguant préparation magistrale et produit industriel. Le tableau porte sur CHOP 2026 : pour les séjours dès 2027, contrôler les codes dans le catalogue CHOP en vigueur.&lt;/p&gt;&lt;p&gt;SGNM – CHOP-Codes, 2026-01-22 · &lt;a href="https://nuklearmedizin.ch/wp-content/uploads/2026/01/2026_01_22_Radioligandentherapie_Gegenueberstellung_CHOP-Codes_2026.pdf"&gt;Ouvrir la source&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

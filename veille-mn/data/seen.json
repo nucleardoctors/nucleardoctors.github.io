@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "seen": [
   "10.1007/s00259-024-06858-9",
   "10.1007/s00259-024-06915-3",
@@ -399,6 +399,10 @@
   "pmid:43189606",
   "pmid:43245583",
   "pmid:43244730",
-  "pmid:43249251"
+  "pmid:43249251",
+  "https://www.senat.fr/dossier-legislatif/ppl25-527.html",
+  "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3297.html",
+  "https://www.senat.fr/rap/l26-016/l26-0161.pdf",
+  "https://www.senat.fr/lessentiel/ppl25-527.pdf"
  ]
 }
