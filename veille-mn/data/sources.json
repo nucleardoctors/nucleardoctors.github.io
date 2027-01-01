@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sources": [
   {
    "id": "eanm-gl",
@@ -414,6 +414,14 @@
    "name": "EDQM – Pharmacopée européenne, actualités",
    "category": "radiopharmacy",
    "url": "https://www.edqm.eu/en/newsroom-pheur",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "ansm-cq",
+   "name": "ANSM – contrôle de qualité (médecine nucléaire, scanners)",
+   "category": "france",
+   "url": "https://ansm.sante.fr/documents/reference/maintenance-et-controle-qualite-des-dispositifs-medicaux/controle-des-installations-de-medecine-nucleaire-radiologie-dentaire-radiodiagnostic-radiotherapie-externe-scanographie-osteodensitometrie",
    "method": "diff",
    "verified": true
   }

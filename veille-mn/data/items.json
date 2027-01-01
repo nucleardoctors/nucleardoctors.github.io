@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:56:21+01:00",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "pm-43132521",
@@ -2568,6 +2568,48 @@
    },
    "access": "full",
    "added": "2026-12-31T05:56:21+01:00"
+  },
+  {
+   "id": "fr-ansm-cq-scanners-2026",
+   "date": "2026-12-09",
+   "category": "france",
+   "source": "ANSM",
+   "url": "https://ansm.sante.fr/actualites/decision-du-09-12-2026-fixant-les-modalites-du-controle-de-qualite-des-tomodensitometres",
+   "title": {
+    "fr": "ANSM : nouvelles règles de contrôle de qualité des scanners, y compris ceux des TEP/TDM et TEMP/TDM (décision du 9 décembre 2026)",
+    "en": "ANSM: new quality control rules for CT scanners, including those of PET/CT and SPECT/CT systems (decision of 9 December 2026)"
+   },
+   "summary": {
+    "fr": "Publiée le 10 décembre 2026, en vigueur le 19 juin 2027. Elle abroge la décision du 18 décembre 2025 et, à cette date, celle du 22 novembre 2007. Les scanners couplés à une TEP ou une TEMP sont explicitement dans le champ, avec pour définition l'usage de repérage et de correction d'atténuation en médecine nucléaire. Contrôle interne trimestriel (± 15 jours) ; contrôle externe annuel (± 1 mois) par un organisme accrédité, avec audit du contrôle interne. Nombre CT de l'eau : écart admis de ± 7 UH ; au-delà de 25 UH, non-conformité grave avec arrêt de l'exploitation. Bruit : écart à la référence limité à la plus grande des deux valeurs, 0,2 UH ou 10 %. Images conservées en DICOM natif jusqu'au contrôle externe suivant. Pour les installations existantes, premier contrôle externe 12 mois après le dernier réalisé selon la décision de 2007 (± 1 mois).",
+    "en": "Published on 10 December 2026, in force on 19 June 2027. It repeals the decision of 18 December 2025 and, on that date, the one of 22 November 2007. CT scanners coupled to PET or SPECT are explicitly in scope, defined by their use for localisation and attenuation correction in nuclear medicine. Quarterly internal control (± 15 days); annual external control (± 1 month) by an accredited body, including an audit of the internal control. Water CT number: tolerance of ± 7 HU; beyond 25 HU, serious non-conformity and operation must stop. Noise: deviation from reference limited to the larger of 0.2 HU or 10%. Images kept in native DICOM until the next external control. For existing systems, the first external control is due 12 months after the last one performed under the 2007 decision (± 1 month)."
+   },
+   "action": {
+    "fr": "Aucune obligation : texte français, non contraignant en Suisse, où la directive OFSP R-08-08 traite du contrôle de la qualité des scanners. Utilisable comme point de comparaison pour le contrôle de la partie TDM des appareils hybrides.",
+    "en": "No obligation: French text, not binding in Switzerland, where FOPH directive R-08-08 covers CT quality control. Can serve as a comparison point for the control of the CT part of hybrid systems."
+   },
+   "access": "full",
+   "added": "2027-01-01T05:56:53+01:00"
+  },
+  {
+   "id": "fr-ansm-cq-mn-revision-2026",
+   "date": "2026-06-09",
+   "category": "france",
+   "source": "ANSM – Comité contrôle de qualité des dispositifs médicaux",
+   "url": "https://ansm.sante.fr/uploads/2026/09/09/20260609-cr-csp-cqdm-revision-de-la-decision-de-medecine-nucleaire.pdf",
+   "title": {
+    "fr": "ANSM : révision en cours du contrôle de qualité des gamma-caméras et activimètres (point d'étape de juin 2026)",
+    "en": "ANSM: ongoing revision of quality control for gamma cameras and activity meters (June 2026 progress report)"
+   },
+   "summary": {
+    "fr": "Diaporama du comité du 9 juin 2026, mis en ligne le 9 septembre 2026. Ce n'est pas un texte adopté : la décision du 25 novembre 2008 reste en vigueur, avec son guide d'application V2 de juin 2026, qui exclut les caméras à semi-conducteurs (CZT) et les activimètres dédiés aux émetteurs bêta plus. La révision traite des gamma-caméras, CZT comprises, des activimètres et des automates de préparation et d'injection. Activimètres : lors d'un changement de géométrie, seuil de 5 % au test de fidélité pour décider d'un réétalonnage ; un certificat d'usine pourrait entraîner des écarts de réponse allant jusqu'à environ 6 %. Le Rb-82 et les microsphères d'Y-90 sont signalés comme les principales exceptions à la possibilité d'étalonnage. Le groupe de travail s'est réuni de nouveau le 4 novembre 2026 sur les activimètres ; compte rendu non trouvé. Durée de la période transitoire non fixée. Limite de lecture : tableaux en partie illisibles, périmètre TEP et critères d'acceptation non établis.",
+    "en": "Slides from the committee meeting of 9 June 2026, posted on 9 September 2026. This is not an adopted text: the decision of 25 November 2008 remains in force, with its application guide V2 of June 2026, which excludes semiconductor (CZT) cameras and activity meters dedicated to beta-plus emitters. The revision covers gamma cameras, including CZT, activity meters, and automated dispensing and injection systems. Activity meters: when geometry changes, 5% threshold in the reproducibility test to decide on recalibration; a factory certificate could lead to response deviations of up to about 6%. Rb-82 and Y-90 microspheres are reported as the main exceptions to the possibility of calibration. The working group met again on 4 November 2026 on activity meters; no minutes found. Length of the transition period not set. Reading limits: tables partly illegible, PET scope and acceptance criteria not established."
+   },
+   "action": {
+    "fr": "Aucune action : révision non adoptée et texte français, non contraignant en Suisse, où s'appliquent les directives OFSP sur les caméras et les activimètres. Suivre la décision finale de l'ANSM.",
+    "en": "No action: the revision has not been adopted and is a French text, not binding in Switzerland, where the FOPH directives on cameras and activity meters apply. Follow ANSM's final decision."
+   },
+   "access": "full",
+   "added": "2027-01-01T05:56:53+01:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "seen": [
   "10.1007/s00259-024-06858-9",
   "10.1007/s00259-024-06915-3",
@@ -403,6 +403,13 @@
   "https://www.senat.fr/dossier-legislatif/ppl25-527.html",
   "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3297.html",
   "https://www.senat.fr/rap/l26-016/l26-0161.pdf",
-  "https://www.senat.fr/lessentiel/ppl25-527.pdf"
+  "https://www.senat.fr/lessentiel/ppl25-527.pdf",
+  "https://ansm.sante.fr/actualites/decision-du-09-12-2026-fixant-les-modalites-du-controle-de-qualite-des-tomodensitometres",
+  "https://ansm.sante.fr/uploads/2026/12/10/20261209-decision-tomodensitometrie-annexes.pdf",
+  "https://ansm.sante.fr/uploads/2026/09/09/20260609-cr-csp-cqdm-revision-de-la-decision-de-medecine-nucleaire.pdf",
+  "https://ansm.sante.fr/uploads/2026/06/16/20260616-cqdm-guide-application-medecine-nucleaire-ga-mnu-08-v2.pdf",
+  "https://ansm.sante.fr/uploads/2026/06/24/20260204-cr-csp-cqdm-medecine-nucleaire.pdf",
+  "https://ansm.sante.fr/uploads/2026/11/03/20261104-odj-csp-cqdm-gt-mnu.pdf",
+  "pmid:43258751"
  ]
 }

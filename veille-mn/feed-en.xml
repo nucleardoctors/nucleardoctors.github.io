@@ -5,8 +5,22 @@
   <link>https://nucleardoctors.github.io/veille-mn/?lang=en</link>
   <description>New portal entries: nuclear medicine guidelines, directives and documents. Summaries are generated automatically and must be validated before any clinical use.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 04:56:21 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 04:56:53 GMT</lastBuildDate>
   <atom:link href="https://nucleardoctors.github.io/veille-mn/feed-en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+   <title>ANSM: new quality control rules for CT scanners, including those of PET/CT and SPECT/CT systems (decision of 9 December 2026)</title>
+   <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=fr-ansm-cq-scanners-2026</link>
+   <guid isPermaLink="false">fr-ansm-cq-scanners-2026@2027-01-01T05:56:53+01:00</guid>
+   <pubDate>Fri, 01 Jan 2027 04:56:53 GMT</pubDate>
+   <description>&lt;p&gt;Published on 10 December 2026, in force on 19 June 2027. It repeals the decision of 18 December 2025 and, on that date, the one of 22 November 2007. CT scanners coupled to PET or SPECT are explicitly in scope, defined by their use for localisation and attenuation correction in nuclear medicine. Quarterly internal control (± 15 days); annual external control (± 1 month) by an accredited body, including an audit of the internal control. Water CT number: tolerance of ± 7 HU; beyond 25 HU, serious non-conformity and operation must stop. Noise: deviation from reference limited to the larger of 0.2 HU or 10%. Images kept in native DICOM until the next external control. For existing systems, the first external control is due 12 months after the last one performed under the 2007 decision (± 1 month).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; No obligation: French text, not binding in Switzerland, where FOPH directive R-08-08 covers CT quality control. Can serve as a comparison point for the control of the CT part of hybrid systems.&lt;/p&gt;&lt;p&gt;ANSM, 2026-12-09 · &lt;a href="https://ansm.sante.fr/actualites/decision-du-09-12-2026-fixant-les-modalites-du-controle-de-qualite-des-tomodensitometres"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>ANSM: ongoing revision of quality control for gamma cameras and activity meters (June 2026 progress report)</title>
+   <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=fr-ansm-cq-mn-revision-2026</link>
+   <guid isPermaLink="false">fr-ansm-cq-mn-revision-2026@2027-01-01T05:56:53+01:00</guid>
+   <pubDate>Fri, 01 Jan 2027 04:56:52 GMT</pubDate>
+   <description>&lt;p&gt;Slides from the committee meeting of 9 June 2026, posted on 9 September 2026. This is not an adopted text: the decision of 25 November 2008 remains in force, with its application guide V2 of June 2026, which excludes semiconductor (CZT) cameras and activity meters dedicated to beta-plus emitters. The revision covers gamma cameras, including CZT, activity meters, and automated dispensing and injection systems. Activity meters: when geometry changes, 5% threshold in the reproducibility test to decide on recalibration; a factory certificate could lead to response deviations of up to about 6%. Rb-82 and Y-90 microspheres are reported as the main exceptions to the possibility of calibration. The working group met again on 4 November 2026 on activity meters; no minutes found. Length of the transition period not set. Reading limits: tables partly illegible, PET scope and acceptance criteria not established.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; No action: the revision has not been adopted and is a French text, not binding in Switzerland, where the FOPH directives on cameras and activity meters apply. Follow ANSM's final decision.&lt;/p&gt;&lt;p&gt;ANSM – Comité contrôle de qualité des dispositifs médicaux, 2026-06-09 · &lt;a href="https://ansm.sante.fr/uploads/2026/09/09/20260609-cr-csp-cqdm-revision-de-la-decision-de-medecine-nucleaire.pdf"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>France: bill on therapeutic nuclear medicine in oncology, passed by the Senate</title>
    <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=fr-ppl-riv-2026</link>
@@ -342,20 +356,6 @@
    <guid isPermaLink="false">snmmi-auc-mbi-2025@2026-12-22T06:15:00+01:00</guid>
    <pubDate>Tue, 22 Dec 2026 05:15:00 GMT</pubDate>
    <description>&lt;p&gt;SNMMI workgroup with ACR, ACNM, SBI, ASBrS, ASCO and EANM; posted on the SNMMI website on 31 Jan 2025, published in JNMT on 26 Aug 2025. Appropriate: supplemental screening after mammography in dense breasts, high (8) or average/intermediate risk (7); neoadjuvant response monitoring (7); MBI-guided biopsy (7). May be appropriate: initial local staging (6), suspicious clinical finding with negative mammogram and ultrasound (6), indeterminate imaging (6), surveillance after breast cancer (5), unknown primary breast cancer (5), technically limited mammogram (5), non-dense breasts at high risk (4), discordant biopsy (4). Rarely appropriate: non-dense breasts at average/intermediate risk (3), risk stratification (3), standalone screening (2). Standard activity cited: 240–300 MBq; 600–800 MBq for guided biopsy.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; In departments performing MBI: align indications with these scores, do not offer it as standalone screening, and compare local activity with the 240–300 MBq cited. For other departments the document requires no change.&lt;/p&gt;&lt;p&gt;SNMMI – J Nucl Med Technol (AUC), 2025-08-26 · &lt;a href="https://doi.org/10.2967/jnmt.125.270865"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Updated appropriate use criteria for PET myocardial perfusion imaging, version 2.0</title>
-   <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=snmmi-auc-pet-mpi-2-2025</link>
-   <guid isPermaLink="false">snmmi-auc-pet-mpi-2-2025@2026-12-22T06:15:00+01:00</guid>
-   <pubDate>Tue, 22 Dec 2026 05:14:59 GMT</pubDate>
-   <description>&lt;p&gt;SNMMI document with ACC, ASNC, CCS, CSCNCTI, SCCT, AHA, ACP and EANM. Partially read: the PDF could only be read up to the start of section 8. According to the JNM editorial (doi 10.2967/jnumed.124.269154), FDA approval of 18F-flurpiridaz does not affect the existing (2020) criteria; the information was added to the introduction. The systematic review ends in November 2017. Example scores: symptomatic patient with intermediate or high pretest probability, appropriate (7–9); heart failure with reduced ejection fraction, appropriate (7–9); rest PET for cardiac sarcoidosis, appropriate (9); symptomatic diabetic or obese patient with normal SPECT, appropriate (8); asymptomatic diabetic or obese patient with negative exercise ECG, rarely appropriate (1).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; No change of indication expected if the 2020 criteria are already applied. In centres performing perfusion PET, consult the full scenario table before changing a pathway.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Summary based on abstract only&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SNMMI – AUC (site SNMMI), 2025-02-05 · &lt;a href="https://snmmi.org/Web/Clinical-Practice/Appropriate-Use-Criteria/Articles/Updated_Appropriate-Use-Criteria-for-PET-Myocardial-Perfusion-Imaging_2"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Laboratory considerations on the use of F-18 myocardial perfusion imaging radiotracers: an ASNC information statement</title>
-   <link>https://nucleardoctors.github.io/veille-mn/?lang=en&amp;fiche=asnc-f18-lab-2025</link>
-   <guid isPermaLink="false">asnc-f18-lab-2025@2026-12-22T06:15:00+01:00</guid>
-   <pubDate>Tue, 22 Dec 2026 05:14:58 GMT</pubDate>
-   <description>&lt;p&gt;Article not read (journal page inaccessible). According to an AuntMinnie news article of 4 June 2025, it covers radiation, clinical, protocol and interpretation aspects of F-18 perfusion tracers, for the whole nuclear cardiology team. Recommendations not summarised.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What to do from now on:&lt;/strong&gt; Read the full document before introducing an F-18 perfusion tracer.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Entry based on title only&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ASNC – J Nucl Cardiol (information statement), 2025 · &lt;a href="https://www.journalofnuclearcardiology.org/article/S1071-3581(25)00104-7/fulltext"&gt;Open source&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
