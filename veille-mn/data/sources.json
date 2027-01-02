@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sources": [
   {
    "id": "eanm-gl",
@@ -422,6 +422,14 @@
    "name": "ANSM – contrôle de qualité (médecine nucléaire, scanners)",
    "category": "france",
    "url": "https://ansm.sante.fr/documents/reference/maintenance-et-controle-qualite-des-dispositifs-medicaux/controle-des-installations-de-medecine-nucleaire-radiologie-dentaire-radiodiagnostic-radiotherapie-externe-scanographie-osteodensitometrie",
+   "method": "diff",
+   "verified": true
+  },
+  {
+   "id": "opas-annexe1",
+   "name": "OFSP / BAG – OPAS annexe 1, prestations prises en charge (ch. 9.4 médecine nucléaire)",
+   "category": "swiss",
+   "url": "https://www.bag.admin.ch/de/anhang-1-der-krankenpflege-leistungsverordnung-klv",
    "method": "diff",
    "verified": true
   }

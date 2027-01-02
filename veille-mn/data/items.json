@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "pm-43132521",
@@ -2610,6 +2610,27 @@
    },
    "access": "full",
    "added": "2027-01-01T05:56:53+01:00"
+  },
+  {
+   "id": "opas-annexe1-lu-psma-2027",
+   "date": "2027-01-01",
+   "category": "swiss",
+   "source": "OFSP / DFI – OPAS annexe 1, ch. 9.4, commentaire du 27.11.2026 (RO 2026 790)",
+   "url": "https://www.bag.admin.ch/dam/de/sd-web/ls8ABB-lb8I9/Kommentar%20zu%20den%20%C3%84nderungen%20des%20Anh.%201%20KLV_per%201.%20Januar%202027.pdf",
+   "title": {
+    "fr": "OPAS au 1er janvier 2027 : prise en charge de la thérapie 177Lu-PSMA prolongée jusqu'au 30 juin 2030, toujours « en évaluation »",
+    "en": "Swiss KLV/OPAS as of 1 January 2027: coverage of 177Lu-PSMA therapy extended to 30 June 2030, still “in evaluation”"
+   },
+   "summary": {
+    "fr": "Publié par l'OFSP le 23 décembre 2026, en vigueur le 1er janvier 2027. La prise en charge par l'assurance obligatoire, en place depuis le 1er juillet 2024, devait prendre fin le 31 décembre 2026. Conditions de la liste en vigueur, toutes requises : cancer de la prostate métastatique résistant à la castration, progressif et PSMA-positif ; inhibition préalable de la voie du récepteur aux androgènes ; chimiothérapie à base de taxane déjà reçue ou non indiquée. Maximum 6 cycles ; au-delà, garantie spéciale préalable de l'assureur, qui tient compte de l'avis du médecin-conseil. Le commentaire ne décrit pas d'autre changement que le délai. Motif : questions ouvertes sur l'efficacité comparative, résultats d'études attendus de façon échelonnée entre 2026 et 2029, suivi du nombre de cas et de la tarification SwissDRG. Nouveau bilan intermédiaire dès les premières données. Le commentaire précise que la thérapie est réalisée en stationnaire pour des raisons de radioprotection. L'entrée TEP renvoie toujours aux directives cliniques SGNM du 1er avril 2026. Documents lus en allemand.",
+    "en": "Published by the FOPH on 23 December 2026, in force on 1 January 2027. Coverage by mandatory health insurance, in place since 1 July 2024, was due to end on 31 December 2026. Conditions in the current list, all required: progressive, PSMA-positive, metastatic castration-resistant prostate cancer; prior androgen receptor pathway inhibition; taxane-based chemotherapy already given or not indicated. Maximum 6 cycles; beyond that, prior special cost approval from the insurer, which considers its medical adviser's assessment. The commentary describes no change other than the deadline. Reason: open questions on comparative effectiveness, study results expected in stages between 2026 and 2029, monitoring of case numbers and SwissDRG tariffs. A further interim review will follow once first data are available. The commentary states that the therapy is given as an inpatient treatment for radiation protection reasons. The PET entry still refers to the SGNM clinical guidelines of 1 April 2026. Documents read in German."
+   },
+   "action": {
+    "fr": "Poursuivre la facturation du 177Lu-PSMA à l'assurance obligatoire après le 31 décembre 2026, dans les mêmes conditions. Documenter dans chaque dossier la positivité PSMA, la progression, le traitement antérieur par inhibiteur de la voie des androgènes et la chimiothérapie par taxane, ou la raison pour laquelle elle n'est pas indiquée. Demander la garantie spéciale de l'assureur avant un 7e cycle. Noter l'échéance du 30 juin 2030 : la prise en charge reste provisoire.",
+    "en": "Continue billing 177Lu-PSMA to mandatory health insurance after 31 December 2026, under the same conditions. Document in each file PSMA positivity, progression, prior androgen pathway inhibitor treatment, and taxane chemotherapy or the reason it is not indicated. Request the insurer's special cost approval before a 7th cycle. Note the 30 June 2030 deadline: coverage remains provisional."
+   },
+   "access": "full",
+   "added": "2027-01-02T05:56:48+01:00"
   }
  ]
 }
